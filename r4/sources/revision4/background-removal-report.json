@@ -1,0 +1,880 @@
+{
+  "revision_audited": 4,
+  "checked_at_utc": "2026-12-01T20:39:29.283119+00:00",
+  "status": "pass",
+  "issues": [],
+  "finding": "The visible pale pink patch behind the right side of the Project Management section is a decorative, empty fuchsia blur div inherited from the case template. It is not part of any photograph or platform export.",
+  "counting_policy": "Scan actual empty and non-empty main-content elements matching the four specifically authorized decoration families. Verify the previous HTML DOM independently against the baseline recommendation. The actual remaining DOM must contain zero matching elements and the DOM removal delta must equal the original baseline. The builder's explicit neutralizer counter is diagnostic only because earlier gallery or section rebuilds can remove elements too.",
+  "languages": {
+    "DE": {
+      "expected_removed": 95,
+      "baseline_recommendation": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "baseline_dom_counts": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "remaining_counts": {
+        "fuchsia_blur": 0,
+        "purple_photo_circle": 0,
+        "violet_blur": 0,
+        "pale_violet_radial": 0
+      },
+      "removed_by_family": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "remaining_total": 0,
+      "removed_total": 95,
+      "builder_report_removed_total": 95,
+      "builder_counter_scope": "Explicit neutralizer pass only; other rebuild operations can remove decorations earlier.",
+      "builder_counter_status": "matches_dom",
+      "dom_removed_minus_builder_counter": 0,
+      "removal_verification_basis": "Original baseline DOM minus actual remaining decoration-family elements, including non-empty elements.",
+      "footer_classes_unchanged": true,
+      "pages_with_changed_footer_classes": []
+    },
+    "EN": {
+      "expected_removed": 95,
+      "baseline_recommendation": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "baseline_dom_counts": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "remaining_counts": {
+        "fuchsia_blur": 0,
+        "purple_photo_circle": 0,
+        "violet_blur": 0,
+        "pale_violet_radial": 0
+      },
+      "removed_by_family": {
+        "fuchsia_blur": 38,
+        "purple_photo_circle": 19,
+        "violet_blur": 19,
+        "pale_violet_radial": 19
+      },
+      "remaining_total": 0,
+      "removed_total": 95,
+      "builder_report_removed_total": 95,
+      "builder_counter_scope": "Explicit neutralizer pass only; other rebuild operations can remove decorations earlier.",
+      "builder_counter_status": "matches_dom",
+      "dom_removed_minus_builder_counter": 0,
+      "removal_verification_basis": "Original baseline DOM minus actual remaining decoration-family elements, including non-empty elements.",
+      "footer_classes_unchanged": true,
+      "pages_with_changed_footer_classes": []
+    }
+  },
+  "remaining_elements": [],
+  "pages": [
+    {
+      "language": "DE",
+      "page": "01",
+      "slug": "home",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "02",
+      "slug": "higherd-way",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "03",
+      "slug": "project-controls",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "04",
+      "slug": "decision-workflows",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "05",
+      "slug": "solutions",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "06",
+      "slug": "project-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "07",
+      "slug": "project-intelligence",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "08",
+      "slug": "workforce-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "09",
+      "slug": "workforce-intelligence",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "10",
+      "slug": "digital-construction-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "11",
+      "slug": "bim-plan-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "12",
+      "slug": "workflow-automation",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "13",
+      "slug": "connected-project-systems",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "14",
+      "slug": "engineering-recruiting",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "15",
+      "slug": "digital-teams",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "16",
+      "slug": "talent-matching",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "17",
+      "slug": "our-work",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "18",
+      "slug": "signature-plan-process",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "19",
+      "slug": "ai-complex-projects",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "20",
+      "slug": "strategic-personal-planning",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "21",
+      "slug": "matching-key-components",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "22",
+      "slug": "business-impact",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "23",
+      "slug": "project-workflow-performance",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "24",
+      "slug": "workforce-matching-performance",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "25",
+      "slug": "contact",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "26",
+      "slug": "privacy",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "DE",
+      "page": "27",
+      "slug": "terms",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "01",
+      "slug": "home",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "02",
+      "slug": "higherd-way",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "03",
+      "slug": "project-controls",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "04",
+      "slug": "decision-workflows",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "05",
+      "slug": "solutions",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "06",
+      "slug": "project-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "07",
+      "slug": "project-intelligence",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "08",
+      "slug": "workforce-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "09",
+      "slug": "workforce-intelligence",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "10",
+      "slug": "digital-construction-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "11",
+      "slug": "bim-plan-management",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "12",
+      "slug": "workflow-automation",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "13",
+      "slug": "connected-project-systems",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "14",
+      "slug": "engineering-recruiting",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "15",
+      "slug": "digital-teams",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "16",
+      "slug": "talent-matching",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "17",
+      "slug": "our-work",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "18",
+      "slug": "signature-plan-process",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "19",
+      "slug": "ai-complex-projects",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "20",
+      "slug": "strategic-personal-planning",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "21",
+      "slug": "matching-key-components",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "22",
+      "slug": "business-impact",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "23",
+      "slug": "project-workflow-performance",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "24",
+      "slug": "workforce-matching-performance",
+      "previous_count": 5,
+      "remaining_count": 0,
+      "removed_count": 5,
+      "previous_by_family": {
+        "fuchsia_blur": 2,
+        "purple_photo_circle": 1,
+        "violet_blur": 1,
+        "pale_violet_radial": 1
+      },
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "25",
+      "slug": "contact",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "26",
+      "slug": "privacy",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    },
+    {
+      "language": "EN",
+      "page": "27",
+      "slug": "terms",
+      "previous_count": 0,
+      "remaining_count": 0,
+      "removed_count": 0,
+      "previous_by_family": {},
+      "remaining_by_family": {},
+      "footer_classes_unchanged": true
+    }
+  ],
+  "source_image_bytes_preserved": true,
+  "preserve_requirements": [
+    "Original primary button/link/logo colours",
+    "Dark purple/red footer gradient",
+    "Original blue/green page-top gradient unless separately requested",
+    "Original Higherd AI blue background",
+    "Source platform screenshot pixels and their purple/pink UI colours",
+    "Cream category cards",
+    "Gallery readability gradients"
+  ],
+  "limits": "This is a DOM and source-byte audit. Responsive crop/readability and visual appearance require rendered-page inspection; the audit does not claim screenshot-level verification."
+}

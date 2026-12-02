@@ -1,0 +1,867 @@
+{
+  "title": "Revision 3 · Native platform image inventory",
+  "audited_date": "2026-12-01",
+  "scope": "Additional native platform views beyond Revision 2 registry, plus one better native replacement. No source design or website-builder edits.",
+  "counts": {
+    "candidate_assets": 15,
+    "additional_distinct_motifs": 14,
+    "native_replacements_not_counted_as_new": 1
+  },
+  "contact_sheet": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/platform-image-contact.jpg",
+  "existing_registry_contact_sheet": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-existing-contact.jpg",
+  "assets": {
+    "uc06_requirement": {
+      "id": "uc06_requirement",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc06_requirement.png",
+      "relative_path": "revision3/assets/platform-exports/uc06_requirement.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1588
+      ],
+      "sha256": "645ec97cb8613adfc0ff351685c4742e31943727c114ca9eab3e61f8e7d04ca9",
+      "language": "EN",
+      "actual_ui_context": "Engineering work-package requirements, role details, required skills, time frame and project context.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9285:129",
+        "frameName": "UC06-01 • FINAL • Protection & Control Commissioning Engineer • Higherd Original",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9285-129",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Anforderungen für ein Engineering-Arbeitspaket · illustrative Daten",
+        "EN": "Higherd product demo · Engineering work-package requirements · illustrative data"
+      },
+      "alt": {
+        "DE": "Anforderungen für ein Engineering-Arbeitspaket. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Engineering work-package requirements. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "14",
+        "16",
+        "21"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC06 requirement definition",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "uc06_hiring_review": {
+      "id": "uc06_hiring_review",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc06_hiring_review.png",
+      "relative_path": "revision3/assets/platform-exports/uc06_hiring_review.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1588
+      ],
+      "sha256": "034971926abccf2738b8918bbf7e5466f3e4af27774d0eb4e883cc8f4f4aee89",
+      "language": "EN",
+      "actual_ui_context": "Human-owned hiring review with qualifications, availability, team contribution, decision conditions, audit and approval actions.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9272:1972",
+        "frameName": "UC06 · 06 Authorized Hiring Review · WP-EL-042 · DEMO",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9272-1972",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Dokumentierte Einstellungsprüfung · illustrative Daten",
+        "EN": "Higherd product demo · Documented hiring review · illustrative data"
+      },
+      "alt": {
+        "DE": "Dokumentierte Einstellungsprüfung. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Documented hiring review. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "16",
+        "21",
+        "24"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC06 hiring review",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "uc06_shortlist": {
+      "id": "uc06_shortlist",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc06_shortlist.png",
+      "relative_path": "revision3/assets/platform-exports/uc06_shortlist.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1588
+      ],
+      "sha256": "6c874d5736423126b64ed81b89f081bf6eed5299e62b0042b2d96d0bf920d7a5",
+      "language": "EN",
+      "actual_ui_context": "Side-by-side candidate shortlist with technical evidence, availability, open questions and review status.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9272:1605",
+        "frameName": "UC06 · 05 Decision-Ready Shortlist · WP-EL-042 · DEMO",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9272-1605",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Kandidatenvergleich und Shortlist · illustrative Daten",
+        "EN": "Higherd product demo · Candidate comparison and shortlist · illustrative data"
+      },
+      "alt": {
+        "DE": "Kandidatenvergleich und Shortlist. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Candidate comparison and shortlist. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "14",
+        "16",
+        "21"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC06 shortlist",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "uc06_candidate_discovery": {
+      "id": "uc06_candidate_discovery",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc06_candidate_discovery.png",
+      "relative_path": "revision3/assets/platform-exports/uc06_candidate_discovery.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1588
+      ],
+      "sha256": "86e1fb7d40304a13723d8d79cb9df3181dda3ab172066b3aab0f5d62df895eee",
+      "language": "EN",
+      "actual_ui_context": "Candidate search filters and three specialist discovery results for the converter protection-engineering work package.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9272:871",
+        "frameName": "UC06 · 03 Candidate Discovery · WP-EL-042 · DEMO",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9272-871",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Suche nach Engineering-Fachkräften · illustrative Daten",
+        "EN": "Higherd product demo · Engineering candidate discovery · illustrative data"
+      },
+      "alt": {
+        "DE": "Suche nach Engineering-Fachkräften. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Engineering candidate discovery. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "14",
+        "16",
+        "21"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC06 candidate discovery",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "uc06_evidence_assessment": {
+      "id": "uc06_evidence_assessment",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc06_evidence_assessment.png",
+      "relative_path": "revision3/assets/platform-exports/uc06_evidence_assessment.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1588
+      ],
+      "sha256": "a24bea0ee508eed0af90b5bf16c3c1fd4ba651d8cb51e75ae21290847ea21a95",
+      "language": "EN",
+      "actual_ui_context": "Evidence review for one candidate, required qualifications, unresolved verification questions and expected team WoW contribution.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9272:1238",
+        "frameName": "UC06 · 04 Candidate Evidence Assessment · WP-EL-042 · DEMO",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9272-1238",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Prüfung der Kandidatennachweise und Teamwirkung · illustrative Daten",
+        "EN": "Higherd product demo · Candidate evidence and team contribution · illustrative data"
+      },
+      "alt": {
+        "DE": "Prüfung der Kandidatennachweise und Teamwirkung. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Candidate evidence and team contribution. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "16",
+        "21",
+        "24"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC06 evidence assessment",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "wi_project_alignment": {
+      "id": "wi_project_alignment",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_project_alignment.png",
+      "relative_path": "revision3/assets/platform-exports/wi_project_alignment.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1688
+      ],
+      "sha256": "e810f216534f6b1cabe649fe8c4677cbcbdc7de7d0e55915a3c91bdf86147196",
+      "language": "EN",
+      "actual_ui_context": "Converter-project alignment drill-down with commissioning capability gaps, alternatives, six WoW dimensions and decision checkpoints.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9252:1168",
+        "frameName": "HIGHERD V7 | Alignment • Project Drilldown | DEMO DATA",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9252-1168",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Projektbezogene Workforce-Ausrichtung · illustrative Daten",
+        "EN": "Higherd product demo · Project-level workforce alignment · illustrative data"
+      },
+      "alt": {
+        "DE": "Projektbezogene Workforce-Ausrichtung. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Project-level workforce alignment. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "20",
+        "21",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI project alignment",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "wi_enterprise_overview": {
+      "id": "wi_enterprise_overview",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_enterprise_overview.png",
+      "relative_path": "revision3/assets/platform-exports/wi_enterprise_overview.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1688
+      ],
+      "sha256": "d5bf4f94a3959f19255d7807c38c304fc0a7d5fce57e61e8fbc0a41c8e73d243",
+      "language": "EN",
+      "actual_ui_context": "Enterprise/company dashboard showing workforce readiness, six WoW dimensions, transformation programmes, business commitments and management priorities.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9252:436",
+        "frameName": "HIGHERD V7 | Dashboard • Enterprise Overview | DEMO DATA",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9252-436",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Unternehmensübersicht zu Workforce und Transformation · illustrative Daten",
+        "EN": "Higherd product demo · Enterprise workforce and transformation overview · illustrative data"
+      },
+      "alt": {
+        "DE": "Unternehmensübersicht zu Workforce und Transformation. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Enterprise workforce and transformation overview. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "01",
+        "05",
+        "09",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI enterprise overview",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "wi_scenario_baseline": {
+      "id": "wi_scenario_baseline",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_scenario_baseline.png",
+      "relative_path": "revision3/assets/platform-exports/wi_scenario_baseline.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1600,
+        1544
+      ],
+      "sha256": "e9a34295f542e8e71720e1713966075817bc2f036887c3f5c3ef54219b97b57f",
+      "language": "EN",
+      "actual_ui_context": "Scenario-planning baseline with development, redeployment and contract inputs, capability coverage, WoW alignment and illustrative business assumptions.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9440:15029",
+        "frameName": "HIGHERD · Scenario baseline",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9440-15029",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Ausgangslage für die Workforce-Szenarioplanung · illustrative Daten",
+        "EN": "Higherd product demo · Workforce scenario baseline · illustrative data"
+      },
+      "alt": {
+        "DE": "Ausgangslage für die Workforce-Szenarioplanung. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Workforce scenario baseline. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "20",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI scenario baseline",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "A complete authored scenario-planning workflow step. The 1,000-worker scope, gap coverage and monetary values are illustrative model inputs/outcomes, not validated forecasts."
+      ]
+    },
+    "wi_workforce_measures": {
+      "id": "wi_workforce_measures",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_workforce_measures.png",
+      "relative_path": "revision3/assets/platform-exports/wi_workforce_measures.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1688
+      ],
+      "sha256": "4ca7f674a3ccb53992f2b6a674dd1d04e6f963767db1b14c5d119ce029377f76",
+      "language": "EN",
+      "actual_ui_context": "Enterprise workforce decisions: proposed development/redeployment/hiring measures, ownership, approval sequence and decision register.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9252:802",
+        "frameName": "HIGHERD V7 | Decisions • Workforce Measures | DEMO DATA",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9252-802",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Workforce-Maßnahmen und Entscheidungsregister · illustrative Daten",
+        "EN": "Higherd product demo · Workforce measures and decision register · illustrative data"
+      },
+      "alt": {
+        "DE": "Workforce-Maßnahmen und Entscheidungsregister. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Workforce measures and decision register. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "20",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI workforce measures",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "uc07_job_board": {
+      "id": "uc07_job_board",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc07_job_board.png",
+      "relative_path": "revision3/assets/platform-exports/uc07_job_board.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1250
+      ],
+      "sha256": "a497e0a7fdaf35f6fced961ffc867e42e94de9186538a3e68a7b5914c0eaa3a9",
+      "language": "EN",
+      "actual_ui_context": "Six job cards across automation, project support, civil/structural engineering, construction management and BIM, linking roles to requirements and talent.",
+      "source": {
+        "fileKey": "AcwV9esYjKbAfhZFI8Omjl",
+        "nodeId": "1523:15639",
+        "frameName": "UC07 / Job Board / CRM layout",
+        "figmaUrl": "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1523-15639",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Job Board mit Rollen und Talentzugang · illustrative Daten",
+        "EN": "Higherd product demo · Job board with roles and talent access · illustrative data"
+      },
+      "alt": {
+        "DE": "Job Board mit Rollen und Talentzugang. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Job board with roles and talent access. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "14",
+        "15",
+        "16",
+        "19"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC07 job board",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases."
+      ]
+    },
+    "wi_scenario_handoff": {
+      "id": "wi_scenario_handoff",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_scenario_handoff.png",
+      "relative_path": "revision3/assets/platform-exports/wi_scenario_handoff.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1600,
+        1617
+      ],
+      "sha256": "d19d30f2a097ba96f7d7a0a9a113e9711f5762070d5ab0edc06023caf0056224",
+      "language": "EN",
+      "actual_ui_context": "Saved scenario record with selected workforce mix, assumption/validation register, business case and named human decision handoff.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9440:16339",
+        "frameName": "HIGHERD · Saved scenario and decision handoff",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9440-16339",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Gespeichertes Workforce-Szenario und Entscheidungsübergabe · illustrative Daten",
+        "EN": "Higherd product demo · Saved workforce scenario and decision handoff · illustrative data"
+      },
+      "alt": {
+        "DE": "Gespeichertes Workforce-Szenario und Entscheidungsübergabe. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Saved workforce scenario and decision handoff. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "20",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI scenario handoff",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "A complete authored scenario-planning workflow step. The 1,000-worker scope, gap coverage and monetary values are illustrative model inputs/outcomes, not validated forecasts."
+      ]
+    },
+    "wi_scenario_comparison": {
+      "id": "wi_scenario_comparison",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/wi_scenario_comparison.png",
+      "relative_path": "revision3/assets/platform-exports/wi_scenario_comparison.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1600,
+        1555
+      ],
+      "sha256": "1ef0fb1d74dd74d5417a4cdd64fdf2dfe8fccf45797ade533c8ed3ba696f110d",
+      "language": "EN",
+      "actual_ui_context": "Three complete workforce scenarios compared side by side, with a selected option, alternatives, trade-offs and assumptions.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9440:15918",
+        "frameName": "HIGHERD · Compare workforce scenarios",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9440-15918",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Vergleich von Workforce-Szenarien · illustrative Daten",
+        "EN": "Higherd product demo · Workforce scenario comparison · illustrative data"
+      },
+      "alt": {
+        "DE": "Vergleich von Workforce-Szenarien. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Workforce scenario comparison. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "20",
+        "24"
+      ],
+      "recommended_stream": "Workforce Intelligence",
+      "motif_id": "WI scenario comparison",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "A complete authored scenario-planning workflow step. The 1,000-worker scope, gap coverage and monetary values are illustrative model inputs/outcomes, not validated forecasts."
+      ]
+    },
+    "uc07_job_requirements": {
+      "id": "uc07_job_requirements",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc07_job_requirements.png",
+      "relative_path": "revision3/assets/platform-exports/uc07_job_requirements.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        2220
+      ],
+      "sha256": "4f46357e126d07cb4769ca6ae93dfd4b9c2e00a76aa1191bf46c55f4c49583b8",
+      "language": "EN",
+      "actual_ui_context": "Full native Power Platform Developer requirements page, with task/general skills, role details, tools, language gates, evidence and engagement. The same requirements page already appears inside railtile.jpg.",
+      "source": {
+        "fileKey": "AcwV9esYjKbAfhZFI8Omjl",
+        "nodeId": "1462:12676",
+        "frameName": "UC07 · Job requirements · Power Platform Developer",
+        "figmaUrl": "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1462-12676",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Vollständiges Rollenprofil für Power-Platform-Entwicklung · illustrative Daten",
+        "EN": "Higherd product demo · Full Power Platform Developer role requirements · illustrative data"
+      },
+      "alt": {
+        "DE": "Vollständiges Rollenprofil für Power-Platform-Entwicklung. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Full Power Platform Developer role requirements. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "14",
+        "15",
+        "16",
+        "19"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC07 Power Platform requirements",
+      "new_distinct_motif": false,
+      "relation_to_existing_registry": "native replacement for an embedded existing motif",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "Do not count this as an extra unique image beside railtile.jpg: railtile embeds this same requirements screen. Prefer this full native source as the replacement."
+      ],
+      "same_underlying_motif_as": [
+        "railtile"
+      ]
+    },
+    "uc04_client_approval": {
+      "id": "uc04_client_approval",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/platform-exports/uc04_client_approval.png",
+      "relative_path": "revision3/assets/platform-exports/uc04_client_approval.png",
+      "kind": "product_screen",
+      "dimensions": [
+        1920,
+        1219
+      ],
+      "sha256": "a2d9c3cb035192c2a55ad7ba28cce63563ae6bb096c8dbaf06d887e2ae50e90c",
+      "language": "EN",
+      "actual_ui_context": "WF01a drawing workflow, Frankfurt Central Station Level B, revision B client-approval step after review evidence and supervision checks.",
+      "source": {
+        "fileKey": "dah6UGzLUFAuWsfg4cIcfQ",
+        "nodeId": "9816:113132",
+        "frameName": "05 · Step 06 · Client approval",
+        "figmaUrl": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9816-113132",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Index B im Freigabeschritt der Bauherrschaft · illustrative Daten",
+        "EN": "Higherd product demo · Revision B at the client-approval step · illustrative data"
+      },
+      "alt": {
+        "DE": "Index B im Freigabeschritt der Bauherrschaft. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Revision B at the client-approval step. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "04",
+        "11",
+        "18",
+        "23"
+      ],
+      "recommended_stream": "Project Intelligence / Decision Workflows",
+      "motif_id": "UC04 client approval",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "Use as UC04 case evidence or an approval-process product view. The source header carries a demo superadmin role; this is a client drawing-approval workflow, not an administration/permissions page."
+      ]
+    },
+    "uc07_higherd_ai_answer": {
+      "id": "uc07_higherd_ai_answer",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision2/assets/uc07_higherd_ai_answer.png",
+      "relative_path": "revision2/assets/uc07_higherd_ai_answer.png",
+      "kind": "product_screen",
+      "dimensions": [
+        390,
+        772
+      ],
+      "sha256": "7639042845c2f137144516edf507c9dc3790608fba2b30364174554f8ca1ac96",
+      "language": "EN",
+      "actual_ui_context": "Complete Higherd AI mobile answer to the UC07 workforce workshop: the 148-person register, illustrative 15 FTE gap and two proposed role briefs, with Higherd AI next actions.",
+      "source": {
+        "fileKey": "AcwV9esYjKbAfhZFI8Omjl",
+        "nodeId": "1715:78",
+        "frameName": "UC07 · Voice · AI answer",
+        "figmaUrl": "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1715-78",
+        "exportMethod": "Native Figma download_assets render. Original source pixels; no redraw, recolouring, cropping or compositing.",
+        "metadata_record": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/platform-native-export-metadata.json"
+      },
+      "caption": {
+        "DE": "Higherd Produktdemo · Higherd AI erläutert den Personalbedarf aus dem Workshop · illustrative Daten",
+        "EN": "Higherd product demo · Higherd AI explains the workshop staffing need · illustrative data"
+      },
+      "alt": {
+        "DE": "Higherd AI erläutert den Personalbedarf aus dem Workshop. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+        "EN": "Higherd AI explains the workshop staffing need. Native Higherd product view with illustrative demo data."
+      },
+      "truth_classification": "existing_product_demo_ui",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "fit": "contain",
+      "object_position": "50% 50%",
+      "crop_instruction": "Contain the full native frame; preserve headings, status, labels and source colour palette. Never stretch or hide demo context.",
+      "recommended_page_ids": [
+        "09",
+        "15",
+        "19",
+        "20"
+      ],
+      "recommended_stream": "Workforce product / recruiting evidence",
+      "motif_id": "UC07 Higherd AI answer",
+      "new_distinct_motif": true,
+      "relation_to_existing_registry": "additional distinct authored workflow view",
+      "exact_hash_matches_in_registry": [],
+      "limitations": [
+        "Illustrative scenario interface, not evidence of measured client results.",
+        "Source interface language is English; preserve native UI pixels for both website languages.",
+        "Use once per language by preference, never more than twice across all content slots and aliases.",
+        "Portrait answer screen. Keep the whole frame readable; do not crop it into a landscape card."
+      ]
+    }
+  },
+  "preferred_enterprise_dashboard": "wi_enterprise_overview",
+  "retire_from_existing_registry": [
+    {
+      "id": "higherd_ai_panel",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision2/assets/uc07_higherd_ai_full_work.png",
+      "reason": "Visible lower-right button still reads Talk to sara now despite Higherd AI heading. Fails the requested current Higherd AI branding. Use uc07_higherd_ai_answer or another verified current source."
+    }
+  ],
+  "same_motif_groups_in_existing_registry": [
+    {
+      "ids": [
+        "register",
+        "uc04_register"
+      ],
+      "reason": "Same native Document Hub frame, resized/reencoded. Normalized mean absolute RGB difference 0.375/255."
+    },
+    {
+      "ids": [
+        "bim",
+        "uc04_review_b"
+      ],
+      "reason": "Same native revision-B review-evidence workflow, resized/reencoded. Normalized mean absolute RGB difference 0.771/255."
+    },
+    {
+      "ids": [
+        "release",
+        "uc04_release"
+      ],
+      "reason": "Same native released-issue register, resized/reencoded. Normalized mean absolute RGB difference 0.382/255."
+    },
+    {
+      "ids": [
+        "uc09_current_team",
+        "wi_barometer"
+      ],
+      "reason": "Exact same source PNG and SHA256."
+    },
+    {
+      "ids": [
+        "railtile",
+        "uc07_job_requirements"
+      ],
+      "reason": "The older website crop embeds this same requirements page. The native full frame improves resolution and removes the surrounding website panel; it is not an extra unique motif."
+    }
+  ],
+  "excluded_as_additional_motifs": [
+    "Catalogue embedded crops/reencodings of existing workflow, requirements, candidate, capacity and matching views.",
+    "UC07 working-student requirements alternative, all-requirement-card layouts and simple conversation-state variants: not needed to inflate distinct-view count.",
+    "Internal settings, permissions, source configuration and administration screens as public hero imagery.",
+    "Screens carrying Vitena AI or Sara branding.",
+    "Older enterprise/UC06 variant frames where a later selected native frame provides the same workflow."
+  ],
+  "policy": {
+    "max_uses_per_language": 2,
+    "preferred_uses_per_language": 1,
+    "counting_unit": "Distinct content motif, including aliases, reencoded images and embedded/cropped copies. Each semantic workflow step here is authored separately; no variants were generated for quota padding.",
+    "presentation": "Native source screenshots are product evidence. Workforce Management service leads should still use people; Project Management/Project Intelligence leads should use relevant project imagery."
+  }
+}

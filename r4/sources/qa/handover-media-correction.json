@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01",
+  "page": "21",
+  "role": "evidence",
+  "old_asset": "uc6report",
+  "new_asset": "uc06_shortlist",
+  "reason": "uc6projection is an existing viewport of uc6report; enforce two uses of the underlying source.",
+  "image_bytes_modified": false,
+  "statistics": {
+    "placements_per_language": 142,
+    "unique_assets": 96,
+    "visual_families": 88,
+    "max_family_uses": 2,
+    "project_assets_used": 39
+  }
+}

@@ -1,0 +1,103 @@
+HIGHERD - QUELLENVERZEICHNIS / 15.11.2026
+Projektumfang: Vitena_Clients_Projects_Product_Mapping_2026-11-15.pdf (freigegebene Bestandsliste).
+KML-Kamerawinkel und Entfernungen sind Gestaltungsvorschläge.
+
+02 HKW Charlottenburg
+OSM way 4763495; Standort mit BEW-Genehmigungsunterlagen abgeglichen.
+https://mapcarta.com/de/W4763495
+10.07.2026: Bodenfoto des Rückbaus. Kein Luftbild.
+Genehmigungsstand 2026: https://www.berlin.de/lagetsi/aktuelles/bekanntmachungen/artikel.1651332.php
+Rückbau-Foto und Lizenz: https://commons.wikimedia.org/wiki/File:Kraftwerk_Charlottenburg_Berlin-Charlottenburg_2026-07-10_02.jpg
+
+03 BalWin4
+Bildausschnitt näherungsweise aus öffentlichem DJI-Foto abgeleitet; Kamera selbst exakt in EXIF: 53.415377, 8.473130. Kein vermessener Anlagenmittelpunkt.
+https://www.convis.com/portfolio-item/konverterstationen-balwin4-lanwin1-unterweser/
+14.04.2025, 16:29:50 laut EXIF. Nicht aktueller Baustand November 2026.
+Drohnenfoto / Projektbezug: https://www.convis.com/portfolio-item/konverterstationen-balwin4-lanwin1-unterweser/
+Behördlicher Trassen- und Standortbezug: https://www.strassenbau.niedersachsen.de/startseite/aufgaben/planfeststellung/aktuelle_grossere_verfahren/525-kv-dc-leitung-nor-9-3-balwin4-abschnitt-landtrasse-konverterstation-unterweser-bis-anlandungspunkt-dornumergrode-237332.html
+
+04 LanWin1
+Gleiche Baufeld-Referenz wie BalWin4; eigener Anlagenmittelpunkt noch nicht zugewiesen.
+https://www.convis.com/portfolio-item/konverterstationen-balwin4-lanwin1-unterweser/
+Gemeinsame Drohnenreferenz: 14.04.2025 laut EXIF.
+Gemeinsames Baufeld: https://www.convis.com/portfolio-item/konverterstationen-balwin4-lanwin1-unterweser/
+Parallele Vorhaben: https://www.strassenbau.niedersachsen.de/startseite/aufgaben/planfeststellung/aktuelle_grossere_verfahren/525-kv-dc-leitung-nor-9-3-balwin4-abschnitt-landtrasse-konverterstation-unterweser-bis-anlandungspunkt-dornumergrode-237332.html
+
+05 Digitale Schiene / SLP Coburg
+OSM-Bahnhofspunkt, kein bestätigter DSTW-Gebäudepin.
+https://mapcarta.com/de/36292482
+Aktuelles Earth-Bilddatum noch nicht geprüft.
+DB: Schnellläuferprogramm / Coburg: https://digitale-schiene-deutschland.de/de/projekte/Schnelllaeuferprogramm
+Alstom: Projektmeldung: https://www.alstom.com/de/press-releases-news/2021/3/alstoms-zukunftsweisende-technik-macht-deutschlands-schienen-fit-fuer
+
+06 Südlink Würzburg - Göttingen
+Kein willkürlicher Mittelpunkt für die gesamte Strecke gesetzt.
+
+Quellen belegen Bauaktivität in Südniedersachsen und Bayern; keine verifizierte aktuelle Aufnahme des eigenen Abschnitts.
+TransnetBW: Südniedersachsen: https://www.transnetbw.de/de/newsroom/news/suedlink-geht-auch-in-suedniedersachsen-in-den-bau
+TransnetBW: Bayern: https://www.transnetbw.de/de/newsroom/news/baustart-fur-suedlink-in-bayern
+
+07 Riederwaldtunnel
+AD Erlenbruch als geographischer Einstieg in den Westportalbereich.
+https://de.wikipedia.org/wiki/Autobahndreieck_Erlenbruch
+Projektvideo 09.01.2026 als Bauzustandsreferenz; Earth-Bilddatum offen.
+Offizielles Projekt: https://www.autobahn.de/planen-bauen/projekt/a-66-riederwaldtunnel
+Westportal: Stand Januar 2026: https://www.tunnelriederwald.de/aktuelles/einblicke-zu-den-laufenden-vorarbeiten-im-bereich-des-westlichen-tunnelportals/
+
+08 Rheinstraßenbrücke
+Veröffentlichte Brückenkoordinaten.
+https://de.wikipedia.org/wiki/Rheinstra%C3%9Fenbr%C3%BCcke
+Städtische Projektseite mit Stand 2026; dortige KI-Zukunftsbilder sind keine Bestandsfotos.
+Stadt Darmstadt: Neubauprojekt: https://www.darmstadt.de/leben/mobilitaet/massnahmen-und-projekte/neubau-rheinstrassenbruecke
+
+09 Cassellastraße / Fechenheim
+OSM-Straßenanker. Exakten Querungspunkt im Luftbild nachzentrieren; Leistungsabschnitt noch abgleichen.
+https://nominatim.openstreetmap.org/search?q=Cassellastra%C3%9Fe%2C%20Frankfurt%20am%20Main&format=jsonv2
+DB-Bauinformation April 2026; kein aktuelles Luftbild exportiert.
+DB: Bauarbeiten Fechenheim 2026: https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Nordmainische-S-Bahn-Bauarbeiten-in-Fechenheim-im-Fruehsommer-13799114
+Lokales Projektportal: https://frankfurter-osten.de/
+
+10 Autobahndreieck Funkturm
+Veröffentlichte Koordinaten des Autobahndreiecks.
+https://de.wikipedia.org/wiki/Autobahndreieck_Funkturm
+DEGES-Luftbild ohne bestätigtes Aufnahmedatum. Ringbahnbrücke 2025 abgebrochen; 2026 Ersatzneubau.
+DEGES: Dreieck Funkturm: https://www.deges.de/projekte/projekt/a-100-a-115-umbau-des-autobahndreiecks-funkturm/
+DEGES: Ersatzneubau Ringbahnbrücke: https://www.deges.de/projekte/projekt/a-100-ersatzneubau-der-ringbahnbruecke/
+
+11 Amazon LEJ5
+Bundesnetzagentur-MaStR: Standort der LEJ5-Dach-PV-Anlage, dient als Hallenanker.
+https://www.marktstammdatenregister.de/MaStR/Einheit/Detail/IndexOeffentlich/9448780
+Registereintrag zuletzt 21.07.2025 aktualisiert; kein Nachweis eines aktuellen Fotos oder bereits installierter PV.
+Bundesnetzagentur: LEJ5-Standort: https://www.marktstammdatenregister.de/MaStR/Einheit/Detail/IndexOeffentlich/9448780
+
+12 Amazon BRE4
+OSM node 9166942867, Adresse durch öffentliches LAVES-Verzeichnis gegengeprüft.
+https://mapcarta.com/de/N9166942867
+Keine bestätigte aktuelle Luftaufnahme exportiert.
+LAVES: Standortverzeichnis: https://www.laves.niedersachsen.de/download/43215
+OSM-Standort: https://mapcarta.com/de/N9166942867
+
+13 Hamburg - Hannover / PRA1
+Projektname aus freigegebener Bestandsliste; kein eindeutiger öffentlicher Standortbeleg für PRA1 gefunden.
+
+Nicht zugeordnet.
+
+14 Stuttgart 21
+OSM-Hauptbahnhofspunkt als Kontext; zusätzliche Originalkameraposition aus öffentlichem Drohnenfoto.
+https://www.its-projekt.de/bahnprojekt/aktuelle-bilder/
+22.04.2026 laut EXIF; Quellenseite nennt April 2026.
+Projektfotos mit Datierung: https://www.its-projekt.de/bahnprojekt/aktuelle-bilder/
+
+15 Frankenschnellweg
+Veröffentlichte Koordinaten der Kreuzung; Einstieg in den mittleren Projektabschnitt.
+https://de.wikipedia.org/wiki/Rothenburger_Stra%C3%9Fe_(N%C3%BCrnberg)
+Städtischer Projektstand: Arbeiten im Westen ab Februar 2027 vorgesehen; kein heutiger fertiger Tunnel.
+Stadt Nürnberg: Abschnitte und Bauablauf: https://www.nuernberg.de/internet/soer_nbg/fsw_start.html
+Planunterlagen: https://www.nuernberg.de/internet/soer_nbg/erg_plafe.html
+
+16 Gateway Gardens
+OSM node 6919719639; Stationsadresse durch DB bestätigt.
+https://mapcarta.com/de/N6919719639
+DB-Stationsdaten Stand 26.10.2026; jüngste Bildaufnahme noch nicht verifiziert.
+DB: Stationsstand 2026: https://www.dbinfrago.com/web/bahnhoefe/leistungen/stationsnutzung/stationshalt/stationsausstattung/Frankfurt-am-Main-Gateway-Gardens-12675874
+DB Engineering: Projekt: https://db-engineering-consulting.com/de/projects/gateway-gardens-frankfurt-main/

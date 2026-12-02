@@ -1,0 +1,75 @@
+{
+  "createdAtUtc": "2026-12-01T16:06:28.993590+00:00",
+  "quote": {
+    "EN": {
+      "text": "If a case makes you think of your own project, I’d like to hear from you.",
+      "status": "verbatim excerpt from existing catalogue welcome"
+    },
+    "DE": {
+      "text": "Wenn Sie bei einem Beispiel an Ihr eigenes Projekt denken, freue ich mich, von Ihnen zu hören.",
+      "status": "editorial translation of the sourced English quote"
+    },
+    "author": "Vitena Xhori",
+    "role": "Owner & CEO",
+    "sourceFile": "full-website/assets/sources/Higherd_EN_A3_Catalogue.pdf",
+    "sourcePdfPage": 2,
+    "fullSourceParagraph": "I put this catalogue together for people responsible for rail, energy and infrastructure projects. If a case makes you think of your own project, I’d like to hear from you.",
+    "placement": "Quote / editorial bridge. Place Follow Vitena alongside this quotation and author, not in the Higherd AI product block."
+  },
+  "followVitena": {
+    "EN": "Follow Vitena on LinkedIn",
+    "DE": "Vitena auf LinkedIn folgen",
+    "url": "https://de.linkedin.com/in/vitenaxhori",
+    "sourceFile": "full-website/reference/home/inventory.json",
+    "sourceLinkXpaths": [
+      "/html/body/main/div/section[4]/div[8]/div/div[1]/div/a[2]",
+      "/html/body/main/div/section[6]/div/div/div[1]/a"
+    ],
+    "destinationType": "Verified public LinkedIn profile, replacing the original article destination for Follow Vitena.",
+    "legacyArticleUrl": "https://www.linkedin.com/pulse/strategische-personalplanung-warum-mehr-personal-nicht-vitena-uci-g51ae",
+    "urlVerification": {
+      "method": "Parent agent /root verified through web search against an actual LinkedIn search result.",
+      "verifiedUrl": "https://de.linkedin.com/in/vitenaxhori",
+      "recordedAtUtc": "2026-12-01T16:19:50.132325+00:00",
+      "note": "This child records the parent verification; it did not independently browse the profile. Original quote and author are unchanged."
+    },
+    "originalArticleProvenance": {
+      "url": "https://www.linkedin.com/pulse/strategische-personalplanung-warum-mehr-personal-nicht-vitena-uci-g51ae",
+      "sourceFile": "full-website/reference/home/inventory.json",
+      "sourceLinkXpaths": [
+        "/html/body/main/div/section[4]/div[8]/div/div[1]/div/a[2]",
+        "/html/body/main/div/section[6]/div/div/div[1]/a"
+      ]
+    }
+  },
+  "brand": {
+    "preferred": "Higherd AI",
+    "userCorrection": "Replace Vitena Intelligence with Higherd AI; keep Vitena as the human quote author.",
+    "replaceProductTerms": [
+      "Vitena Intelligence",
+      "VITENA INTELLIGENCE",
+      "Vitena AI",
+      "VITENA AI"
+    ],
+    "doNotReplace": [
+      "Vitena Xhori",
+      "Follow Vitena",
+      "Vitena auf LinkedIn folgen"
+    ],
+    "applyTo": [
+      "visible page copy",
+      "product headings",
+      "CTA labels",
+      "product avatar captions and alt text",
+      "page metadata"
+    ],
+    "existingNewerEvidence": {
+      "sourceFile": "full-website/assets/sources/Higherd_EN_A3_Catalogue.pdf",
+      "sourcePdfPage": 13,
+      "exactText": [
+        "Open UC07 with Higherd AI",
+        "Higherd AI shows where approvals stall. Workshop findings inform roles for automation and PMO."
+      ]
+    }
+  }
+}

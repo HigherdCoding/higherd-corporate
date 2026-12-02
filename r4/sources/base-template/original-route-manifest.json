@@ -1,0 +1,400 @@
+{
+  "origin": "https://hgwebsite.netlify.app",
+  "captured_at": "2026-12-01T13:14:41.543575+00:00",
+  "summary": {
+    "canonical_pages": 27,
+    "available": 21,
+    "unavailable": [
+      {
+        "slug": "solutions",
+        "route": "/solutions",
+        "http_status": 404,
+        "planned": true,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "slug": "ai-complex-projects",
+        "route": "/our-work/ai-use-in-complex-projects",
+        "http_status": 404,
+        "planned": null,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "slug": "strategic-personal-planning",
+        "route": "/our-work/strategic-personal-planning",
+        "http_status": 404,
+        "planned": null,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "slug": "matching-key-components",
+        "route": "/our-work/matching-key-components",
+        "http_status": 404,
+        "planned": null,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "slug": "privacy",
+        "route": "/privacy",
+        "http_status": 404,
+        "planned": null,
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "slug": "terms",
+        "route": "/terms",
+        "http_status": 404,
+        "planned": null,
+        "error": "HTTP Error 404: Not Found"
+      }
+    ],
+    "asset_errors": []
+  },
+  "pages": [
+    {
+      "id": "01",
+      "slug": "home",
+      "route": "/",
+      "url": "https://hgwebsite.netlify.app/",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "The Higherd Way"
+      ],
+      "planned": null
+    },
+    {
+      "id": "02",
+      "slug": "higherd-way",
+      "route": "/higherd-way",
+      "url": "https://hgwebsite.netlify.app/higherd-way",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "The Higherd Way"
+      ],
+      "planned": true
+    },
+    {
+      "id": "03",
+      "slug": "project-controls",
+      "route": "/higherd-way/project-controls",
+      "url": "https://hgwebsite.netlify.app/higherd-way/project-controls",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Project Controls"
+      ],
+      "planned": null
+    },
+    {
+      "id": "04",
+      "slug": "decision-workflows",
+      "route": "/higherd-way/decision-workflow",
+      "url": "https://hgwebsite.netlify.app/higherd-way/decision-workflow",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Decision Workflow"
+      ],
+      "planned": null
+    },
+    {
+      "id": "05",
+      "slug": "solutions",
+      "route": "/solutions",
+      "url": "https://hgwebsite.netlify.app/solutions",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Oops! Lost somewhere?"
+      ],
+      "planned": true
+    },
+    {
+      "id": "06",
+      "slug": "project-management",
+      "route": "/solution-category/hpm",
+      "url": "https://hgwebsite.netlify.app/solution-category/hpm",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Higherd Project Management"
+      ],
+      "planned": null
+    },
+    {
+      "id": "07",
+      "slug": "project-intelligence",
+      "route": "/solution-category/hpi",
+      "url": "https://hgwebsite.netlify.app/solution-category/hpi",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Higherd Project Intelligence"
+      ],
+      "planned": null
+    },
+    {
+      "id": "08",
+      "slug": "workforce-management",
+      "route": "/solution-category/hwm",
+      "url": "https://hgwebsite.netlify.app/solution-category/hwm",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Higherd Workforce Management"
+      ],
+      "planned": null
+    },
+    {
+      "id": "09",
+      "slug": "workforce-intelligence",
+      "route": "/solution-category/hwi",
+      "url": "https://hgwebsite.netlify.app/solution-category/hwi",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Higherd Workforce Intelligence"
+      ],
+      "planned": null
+    },
+    {
+      "id": "10",
+      "slug": "digital-construction-management",
+      "route": "/solution/digital-construction-management",
+      "url": "https://hgwebsite.netlify.app/solution/digital-construction-management",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Digital Construction Management"
+      ],
+      "planned": null
+    },
+    {
+      "id": "11",
+      "slug": "bim-plan-management",
+      "route": "/solution/bim-plan-management",
+      "url": "https://hgwebsite.netlify.app/solution/bim-plan-management",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "BIM & Plan Management"
+      ],
+      "planned": null
+    },
+    {
+      "id": "12",
+      "slug": "workflow-automation",
+      "route": "/solution/workflow-automation",
+      "url": "https://hgwebsite.netlify.app/solution/workflow-automation",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Workflow Automation"
+      ],
+      "planned": null
+    },
+    {
+      "id": "13",
+      "slug": "connected-project-systems",
+      "route": "/solution/connected-project-systems",
+      "url": "https://hgwebsite.netlify.app/solution/connected-project-systems",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Connected Project Systems"
+      ],
+      "planned": null
+    },
+    {
+      "id": "14",
+      "slug": "engineering-recruiting",
+      "route": "/solution/engineering-recruiting-and-headhunting",
+      "url": "https://hgwebsite.netlify.app/solution/engineering-recruiting-and-headhunting",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Engineering Recruiting & Headhunting"
+      ],
+      "planned": null
+    },
+    {
+      "id": "15",
+      "slug": "digital-teams",
+      "route": "/solution/digital-teams-as-a-service",
+      "url": "https://hgwebsite.netlify.app/solution/digital-teams-as-a-service",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Digital Teams as a Service"
+      ],
+      "planned": null
+    },
+    {
+      "id": "16",
+      "slug": "talent-matching",
+      "route": "/solution/talent-matching-platform",
+      "url": "https://hgwebsite.netlify.app/solution/talent-matching-platform",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Talent Matching Platform"
+      ],
+      "planned": null
+    },
+    {
+      "id": "17",
+      "slug": "our-work",
+      "route": "/our-work",
+      "url": "https://hgwebsite.netlify.app/our-work",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "From our work"
+      ],
+      "planned": true
+    },
+    {
+      "id": "18",
+      "slug": "signature-plan-process",
+      "route": "/our-work/signature-and-plan-process-management",
+      "url": "https://hgwebsite.netlify.app/our-work/signature-and-plan-process-management",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Signature and Plan Process Management"
+      ],
+      "planned": null
+    },
+    {
+      "id": "19",
+      "slug": "ai-complex-projects",
+      "route": "/our-work/ai-use-in-complex-projects",
+      "url": "https://hgwebsite.netlify.app/our-work/ai-use-in-complex-projects",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [],
+      "planned": null
+    },
+    {
+      "id": "20",
+      "slug": "strategic-personal-planning",
+      "route": "/our-work/strategic-personal-planning",
+      "url": "https://hgwebsite.netlify.app/our-work/strategic-personal-planning",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [],
+      "planned": null
+    },
+    {
+      "id": "21",
+      "slug": "matching-key-components",
+      "route": "/our-work/matching-key-components",
+      "url": "https://hgwebsite.netlify.app/our-work/matching-key-components",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [],
+      "planned": null
+    },
+    {
+      "id": "22",
+      "slug": "business-impact",
+      "route": "/business-impact",
+      "url": "https://hgwebsite.netlify.app/business-impact",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Business impact"
+      ],
+      "planned": true
+    },
+    {
+      "id": "23",
+      "slug": "project-workflow-performance",
+      "route": "/business-impact/project-and-workflow-performance",
+      "url": "https://hgwebsite.netlify.app/business-impact/project-and-workflow-performance",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Project & Workflow Performance"
+      ],
+      "planned": true
+    },
+    {
+      "id": "24",
+      "slug": "workforce-matching-performance",
+      "route": "/business-impact/workforce-and-matching-performance",
+      "url": "https://hgwebsite.netlify.app/business-impact/workforce-and-matching-performance",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Workforce & Matching Performance"
+      ],
+      "planned": true
+    },
+    {
+      "id": "25",
+      "slug": "contact",
+      "route": "/contact",
+      "url": "https://hgwebsite.netlify.app/contact",
+      "http_status": 200,
+      "available": true,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Contact our sales team"
+      ],
+      "planned": null
+    },
+    {
+      "id": "26",
+      "slug": "privacy",
+      "route": "/privacy",
+      "url": "https://hgwebsite.netlify.app/privacy",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Oops! Lost somewhere?"
+      ],
+      "planned": null
+    },
+    {
+      "id": "27",
+      "slug": "terms",
+      "route": "/terms",
+      "url": "https://hgwebsite.netlify.app/terms",
+      "http_status": 404,
+      "available": false,
+      "captured_at": "2026-12-01T13:14:41.543575+00:00",
+      "h1": [
+        "Oops! Lost somewhere?"
+      ],
+      "planned": null
+    }
+  ]
+}

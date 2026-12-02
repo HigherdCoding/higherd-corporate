@@ -1,0 +1,1834 @@
+{
+  "version": "2026-12-01-revision3-project-inventory",
+  "status": "Complete: native project masters, source photograph originals and Library candidates visually inspected and deduplicated.",
+  "assets": {
+    "portal": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_01_Main_Staggered_Portals_BIM.png",
+      "relative_path": "assets/sharepoint-masters/UC01_01_Main_Staggered_Portals_BIM.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · illustratives Portalkonzept",
+        "EN": "Frankenschnellweg · illustrative portal concept"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · illustratives Portalkonzept",
+        "EN": "Frankenschnellweg · illustrative portal concept"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_01_Main_Staggered_Portals_BIM.png",
+        "file": "UC01_01_Main_Staggered_Portals_BIM.png",
+        "modified": "2026-11-18T11:12:31Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "43d6c4d8da4a6b210757c618be641a7970574ca7a1fbade83e838f89b3e8c59d",
+      "id": "portal",
+      "project": "Frankenschnellweg Nürnberg",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "portal",
+      "existing_registry": true
+    },
+    "hbf": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankfurt Hbf · konzeptioneller Schnitt",
+        "EN": "Frankfurt Hbf · conceptual section"
+      },
+      "alt": {
+        "DE": "Frankfurt Hbf · konzeptioneller Schnitt",
+        "EN": "Frankfurt Hbf · conceptual section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "file": "01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "No B1 level designation."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "76448458d9725823c98e7a95d73b4eed39b0ff021603b48975a9b444e6b14c14",
+      "id": "hbf",
+      "project": "Frankfurt Hauptbahnhof",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "hbf",
+      "existing_registry": true
+    },
+    "rail": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Coburg · konzeptioneller Gebäudeschnitt",
+        "EN": "Coburg · conceptual building section"
+      },
+      "alt": {
+        "DE": "Coburg · konzeptioneller Gebäudeschnitt",
+        "EN": "Coburg · conceptual building section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "file": "05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "b537ca4dee9b285d25ee59e50a35d2227858f0a6a96384cb6a287c16c165cca8",
+      "id": "rail",
+      "project": "ESTW Coburg",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "rail",
+      "existing_registry": true
+    },
+    "converter": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Unterweser · konzeptioneller Anlagenschnitt",
+        "EN": "Unterweser · conceptual converter section"
+      },
+      "alt": {
+        "DE": "Unterweser · konzeptioneller Anlagenschnitt",
+        "EN": "Unterweser · conceptual converter section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "file": "03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Shared Unterweser context. Schematic arrangement and construction stage; no independently verified dimensions for separate plants."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "6a4f98a864de7144a4aa5cb5c2d81b1ef9624507601defff596229fabc4361b4",
+      "id": "converter",
+      "project": "BalWin4 / Unterweser",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "converter",
+      "existing_registry": true
+    },
+    "s21": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Bahn-/Straßenquerung · illustrative Gesamtansicht",
+        "EN": "Rail/road crossing · illustrative whole view"
+      },
+      "alt": {
+        "DE": "Bahn-/Straßenquerung · illustrative Gesamtansicht",
+        "EN": "Rail/road crossing · illustrative whole view"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "file": "01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "modified": "2026-11-18T09:37:38Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "5dd8317cd91c5713e5b3c9fe09777db23faaa326a982ec7a194b14032bdc5218",
+      "id": "s21",
+      "project": "S21 Blendschutzwände A8 / Wendlingen",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "s21",
+      "existing_registry": true
+    },
+    "canopy": {
+      "id": "canopy",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/01_UC09_Gateway_Gardens_Canopy_BIM.png",
+      "relative_path": "revision3/assets/project-masters/01_UC09_Gateway_Gardens_Canopy_BIM.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Gateway Gardens · konzeptionelle Gesamtansicht",
+        "EN": "Gateway Gardens · conceptual overall view"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · konzeptionelle Gesamtansicht",
+        "EN": "Gateway Gardens · conceptual overall view"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "canopy",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/05_Website_Galerie_4_Bilder/01_UC09_Gateway_Gardens_Canopy_BIM.png",
+        "file": "01_UC09_Gateway_Gardens_Canopy_BIM.png",
+        "file_id": "file_000000009e8081f48c992d58c0b1c1de",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3349434,
+      "sha256": "7b6c31ea082dab81a983f9947dfec9400c4168c788b236d0a7fae7a238587c0a",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ],
+      "replaces_lower_quality_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/canopy.jpg",
+      "existing_registry": true
+    },
+    "plant": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Charlottenburg · konzeptioneller Anlagenschnitt",
+        "EN": "Charlottenburg · conceptual plant section"
+      },
+      "alt": {
+        "DE": "Charlottenburg · konzeptioneller Anlagenschnitt",
+        "EN": "Charlottenburg · conceptual plant section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "file": "02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "7f0ed35be8744690ca94f2cf0c87b3d3ce340bf8085333bf3c87a97e84937a75",
+      "id": "plant",
+      "project": "BEW Charlottenburg",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "plant",
+      "existing_registry": true
+    },
+    "cable": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "SuedLink-Kontext · illustrative Trasse",
+        "EN": "SuedLink context · illustrative route"
+      },
+      "alt": {
+        "DE": "SuedLink-Kontext · illustrative Trasse",
+        "EN": "SuedLink context · illustrative route"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "file": "06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Exact user project segment not verified."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "628004c5216815a84e548a6c0c5db26800fd1bd9d6840e862d43608a895a30e0",
+      "id": "cable",
+      "project": "SuedLink",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "cable",
+      "existing_registry": true
+    },
+    "hbf_whole": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankfurt Hbf · illustrative Gesamtansicht",
+        "EN": "Frankfurt Hbf · illustrative whole view"
+      },
+      "alt": {
+        "DE": "Frankfurt Hbf · illustrative Gesamtansicht",
+        "EN": "Frankfurt Hbf · illustrative whole view"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "file": "01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "No B1 level designation."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "9447076e91d717f11a3a44ad29e2dc757891b3e6e4951a95db1e6c6bad6816c7",
+      "id": "hbf_whole",
+      "project": "Frankfurt Hauptbahnhof",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "hbf",
+      "existing_registry": true
+    },
+    "converter_construction": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Unterweser · illustrativer Bauzustand",
+        "EN": "Unterweser · illustrative construction stage"
+      },
+      "alt": {
+        "DE": "Unterweser · illustrativer Bauzustand",
+        "EN": "Unterweser · illustrative construction stage"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "file": "04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Shared Unterweser context. Schematic arrangement and construction stage; no independently verified dimensions for separate plants."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "d431618e4ffd064e33a085baeb8b1f6a5d4df21681376e0cb28d2ab25d55436c",
+      "id": "converter_construction",
+      "project": "LanWin1 / Unterweser",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "converter_construction",
+      "existing_registry": true
+    },
+    "funkturm": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Funkturm · konzeptioneller Tragwerksschnitt",
+        "EN": "Funkturm · conceptual structural section"
+      },
+      "alt": {
+        "DE": "Funkturm · konzeptioneller Tragwerksschnitt",
+        "EN": "Funkturm · conceptual structural section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "file": "10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "16907db5ebbac6c74c4e9f78b242067da9fd7e2ce62ce676817f0453c1740e98",
+      "id": "funkturm",
+      "project": "Autobahndreieck Funkturm Berlin",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "funkturm",
+      "existing_registry": true
+    },
+    "portal_wide": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · illustratives Tunnelkonzept",
+        "EN": "Frankenschnellweg · illustrative tunnel concept"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · illustratives Tunnelkonzept",
+        "EN": "Frankenschnellweg · illustrative tunnel concept"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "file": "15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "2862a90851fc5dc2ca2071f1f4bcc0a618d65cee7c27fdb6c360baffaf648ee9",
+      "id": "portal_wide",
+      "project": "Frankenschnellweg Nürnberg",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "portal_wide",
+      "existing_registry": true
+    },
+    "portal_cut": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+      "relative_path": "assets/sharepoint-masters/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · konzeptioneller Stützwandschnitt",
+        "EN": "Frankenschnellweg · conceptual retaining-wall section"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · konzeptioneller Stützwandschnitt",
+        "EN": "Frankenschnellweg · conceptual retaining-wall section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "file": "UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "modified": "2026-11-18T11:12:32Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1671,
+        941
+      ],
+      "sha256": "74459ea4a38c2003a6882f1b8f0cd13ea7f3db891a66527172de43af6a846c45",
+      "id": "portal_cut",
+      "project": "Frankenschnellweg Nürnberg",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "portal",
+      "existing_registry": true
+    },
+    "s21_perspective": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Blendschutzwand · illustrative Perspektive",
+        "EN": "Glare-protection wall · illustrative perspective"
+      },
+      "alt": {
+        "DE": "Blendschutzwand · illustrative Perspektive",
+        "EN": "Glare-protection wall · illustrative perspective"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "file": "02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "modified": "2026-11-18T09:37:42Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "92f66d52fdf386a491bc96815349bbb0515be292b13f641d257f847cdd9d6810",
+      "id": "s21_perspective",
+      "project": "S21 Blendschutzwände A8 / Wendlingen",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "s21_perspective",
+      "existing_registry": true
+    },
+    "s21_section": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Blendschutzwand · konzeptioneller Schnitt",
+        "EN": "Glare-protection wall · conceptual section"
+      },
+      "alt": {
+        "DE": "Blendschutzwand · konzeptioneller Schnitt",
+        "EN": "Glare-protection wall · conceptual section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "file": "03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-18T09:37:47Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "65ec13638a50008b10cb8d152f9e0a79400c558b3ff6a50e594a880682e86932",
+      "id": "s21_section",
+      "project": "S21 Blendschutzwände A8 / Wendlingen",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "s21_perspective",
+      "existing_registry": true
+    },
+    "photo_hbf": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_hbf.jpeg",
+      "relative_path": "assets/media/photo_hbf.jpeg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Frankfurt Hauptbahnhof · Projektkontext",
+        "EN": "Frankfurt Central Station · project context"
+      },
+      "alt": {
+        "DE": "Frankfurt Hauptbahnhof · Projektkontext",
+        "EN": "Frankfurt Central Station · project context"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          4
+        ],
+        "pdf_xref": 72,
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_(Main)_Hauptbahnhof.jpg",
+        "credit_as_printed_in_catalogue": "Nicolas Vigier, 2018 · CC0",
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Historical context photograph, not proof of Higherd work or measured client result. Preserve the catalogue credit."
+      ],
+      "dimensions": [
+        720,
+        699
+      ],
+      "sha256": "d6570b39a8dfccc106c0c4238fb7ab837e9d85812d15c84a91b18c76d36113ab",
+      "credit": "Nicolas Vigier, 2018 · CC0",
+      "id": "photo_hbf",
+      "project": "Frankfurt Hauptbahnhof",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "photo_hbf",
+      "existing_registry": true
+    },
+    "photo_plant": {
+      "id": "photo_plant",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/references/Charlottenburg_2026-07-10_LeonhardLenz_CC0.jpg",
+      "relative_path": "revision3/assets/project-source-pack/Higherd_Projektansichten/references/Charlottenburg_2026-07-10_LeonhardLenz_CC0.jpg",
+      "kind": "photo",
+      "project": "BEW Charlottenburg",
+      "caption": {
+        "DE": "Charlottenburg · historischer Projektkontext",
+        "EN": "Charlottenburg · historical project context"
+      },
+      "alt": {
+        "DE": "Charlottenburg · historischer Projektkontext",
+        "EN": "Charlottenburg · historical project context"
+      },
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "photo_plant",
+      "source": {
+        "file": "Charlottenburg_2026-07-10_LeonhardLenz_CC0.jpg",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Kraftwerk_Charlottenburg_Berlin-Charlottenburg_2026-07-10_02.jpg",
+        "source_pack": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/README.txt",
+        "source_register": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/Quellen.txt"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions and credits; natural context crop only. Do not use as proof of Higherd delivery or a current construction state.",
+      "dimensions": [
+        1280,
+        852
+      ],
+      "bytes": 457874,
+      "sha256": "0595c4d9192d30f0df7ee51b1efba4db9015b1d3e7c33736cef538f38537c9c2",
+      "credit": "Leonhard Lenz / Wikimedia Commons · CC0 1.0 · 10.07.2026",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Historical context photograph. Acquisition/publication date and source credit must remain accurate."
+      ],
+      "license": "CC0 1.0",
+      "source_date": "2026-07-10",
+      "replaces_lower_quality_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_plant.jpeg",
+      "existing_registry": true
+    },
+    "photo_gateway": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_gateway.jpeg",
+      "relative_path": "assets/media/photo_gateway.jpeg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Projektkontext",
+        "EN": "Gateway Gardens · project context"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Projektkontext",
+        "EN": "Gateway Gardens · project context"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          11
+        ],
+        "pdf_xref": 262,
+        "photo_url": "https://commons.wikimedia.org/wiki/File:20191215-gateway-gardens-station-platforms-eastwards.jpg",
+        "credit_as_printed_in_catalogue": "Paul Sladen, 2019 · CC0",
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Historical context photograph, not proof of Higherd work or measured client result. Preserve the catalogue credit."
+      ],
+      "dimensions": [
+        720,
+        480
+      ],
+      "sha256": "09e3222b628980ab27d7d0935c5af4e4cf8fce2d60cf426ff207e878ca4a321d",
+      "credit": "Paul Sladen, 2019 · CC0",
+      "id": "photo_gateway",
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "photo_gateway",
+      "existing_registry": true
+    },
+    "riederwald": {
+      "id": "riederwald",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/07_Higherd_Riederwaldtunnel_Frankfurt_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/07_Higherd_Riederwaldtunnel_Frankfurt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Riederwaldtunnel · konzeptioneller Schnitt",
+        "EN": "Riederwald tunnel · conceptual section"
+      },
+      "alt": {
+        "DE": "Riederwaldtunnel · konzeptioneller Schnitt",
+        "EN": "Riederwald tunnel · conceptual section"
+      },
+      "project": "Riederwaldtunnel Frankfurt",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "riederwald",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/07_Higherd_Riederwaldtunnel_Frankfurt_Konzept.png",
+        "file": "07_Higherd_Riederwaldtunnel_Frankfurt_Konzept.png",
+        "file_id": "file_00000000d6bc81f498eb86324eeaeea2"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3715465,
+      "sha256": "5102943e39969627d0fc86afeef37f41a265fc52f43197edb058d8e753ef28e9",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "darmstadt_bridge": {
+      "id": "darmstadt_bridge",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/08_Higherd_Rheinstrassenbruecke_Darmstadt_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/08_Higherd_Rheinstrassenbruecke_Darmstadt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Rheinstraßenbrücke · konzeptioneller Schnitt",
+        "EN": "Rheinstraßenbrücke · conceptual section"
+      },
+      "alt": {
+        "DE": "Rheinstraßenbrücke · konzeptioneller Schnitt",
+        "EN": "Rheinstraßenbrücke · conceptual section"
+      },
+      "project": "Rheinstraßenbrücke Darmstadt",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "darmstadt_bridge",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/08_Higherd_Rheinstrassenbruecke_Darmstadt_Konzept.png",
+        "file": "08_Higherd_Rheinstrassenbruecke_Darmstadt_Konzept.png",
+        "file_id": "file_00000000ea6c8210ae116e6725964cd7"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3494105,
+      "sha256": "da356c72bbfba0ba51db0efe527df57852ef2ac945f7d98446afab9e182378bf",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery.",
+        "Photo-derived context references the previous bridge; section geometry is illustrative, not verified new-build design."
+      ]
+    },
+    "cassella_crossing": {
+      "id": "cassella_crossing",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/09_Higherd_Cassellastrasse_Fechenheim_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/09_Higherd_Cassellastrasse_Fechenheim_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Cassellastraße · konzeptioneller Bahnübergang",
+        "EN": "Cassellastraße · conceptual level crossing"
+      },
+      "alt": {
+        "DE": "Cassellastraße · konzeptioneller Bahnübergang",
+        "EN": "Cassellastraße · conceptual level crossing"
+      },
+      "project": "Cassellastraße Fechenheim",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "cassella_crossing",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/09_Higherd_Cassellastrasse_Fechenheim_Konzept.png",
+        "file": "09_Higherd_Cassellastrasse_Fechenheim_Konzept.png",
+        "file_id": "file_00000000125481f4af4b895d48839e4f"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3244853,
+      "sha256": "9bff1183421334f87dd28776f4b3916cfe3a7ec0ab89cae6f3f26247b2cd34e7",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery.",
+        "Shows the existing level-crossing context; do not describe an unverified future overpass."
+      ]
+    },
+    "logistics_gera": {
+      "id": "logistics_gera",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/11_Higherd_Amazon_LEJ5_Gera_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/11_Higherd_Amazon_LEJ5_Gera_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Logistikstandort Gera · konzeptioneller Schnitt",
+        "EN": "Gera logistics site · conceptual section"
+      },
+      "alt": {
+        "DE": "Logistikstandort Gera · konzeptioneller Schnitt",
+        "EN": "Gera logistics site · conceptual section"
+      },
+      "project": "Amazon LEJ5 Gera",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "logistics_gera",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/11_Higherd_Amazon_LEJ5_Gera_Konzept.png",
+        "file": "11_Higherd_Amazon_LEJ5_Gera_Konzept.png",
+        "file_id": "file_00000000394481f48208d5d68bc49bb5"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2959336,
+      "sha256": "1e4450c5e412676a2e7e80c656a9ba6abeb73c2c1c9493363f81927bdaf75400",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery.",
+        "LEJ5 is Gera, not Leipzig."
+      ]
+    },
+    "logistics_achim": {
+      "id": "logistics_achim",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/12_Higherd_Amazon_BRE4_Achim_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/12_Higherd_Amazon_BRE4_Achim_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Logistikstandort Achim · konzeptioneller Schnitt",
+        "EN": "Achim logistics site · conceptual section"
+      },
+      "alt": {
+        "DE": "Logistikstandort Achim · konzeptioneller Schnitt",
+        "EN": "Achim logistics site · conceptual section"
+      },
+      "project": "Amazon BRE4 Achim",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "logistics_achim",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/12_Higherd_Amazon_BRE4_Achim_Konzept.png",
+        "file": "12_Higherd_Amazon_BRE4_Achim_Konzept.png",
+        "file_id": "file_00000000351881f48ed649a2dd1df595"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 2495252,
+      "sha256": "4d1902d966651db988721df998911aef1c88b0200e96554c6af6b2630f30a8b4",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "rail_hamburg_hannover": {
+      "id": "rail_hamburg_hannover",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/13_Higherd_Hamburg_Hannover_PRA1_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/13_Higherd_Hamburg_Hannover_PRA1_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Hamburg–Hannover · konzeptioneller Gleisschnitt",
+        "EN": "Hamburg–Hannover · conceptual track section"
+      },
+      "alt": {
+        "DE": "Hamburg–Hannover · konzeptioneller Gleisschnitt",
+        "EN": "Hamburg–Hannover · conceptual track section"
+      },
+      "project": "Hamburg–Hannover PRA1",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "rail_hamburg_hannover",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/13_Higherd_Hamburg_Hannover_PRA1_Konzept.png",
+        "file": "13_Higherd_Hamburg_Hannover_PRA1_Konzept.png",
+        "file_id": "file_000000005db081f49ffd1a8f05683fc5"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3798485,
+      "sha256": "4d7b24a81ee9f330024ceaabea523b87b7c53df50ed146809cf837077ea60efb",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "transformer_detail": {
+      "id": "transformer_detail",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/03_Higherd_Transformator_Detailschnitt_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/03_Higherd_Transformator_Detailschnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Transformator · konzeptioneller Detailschnitt",
+        "EN": "Transformer · conceptual detail section"
+      },
+      "alt": {
+        "DE": "Transformator · konzeptioneller Detailschnitt",
+        "EN": "Transformer · conceptual detail section"
+      },
+      "project": "Unterweser / Transformator",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "transformer_detail",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Energie%20BIM%20Konzepte/03_Higherd_Transformator_Detailschnitt_Konzept.png",
+        "file": "03_Higherd_Transformator_Detailschnitt_Konzept.png",
+        "file_id": "file_00000000edf481f4bb2262d071bcb82f"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3119251,
+      "sha256": "8ee2589bd13c8cee9aa4d3af16c0c3bef1b326fea626c7599e3e921abd4d2da3",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "switchgear_gallery": {
+      "id": "switchgear_gallery",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/04_Higherd_Schaltanlage_Kabelgalerie_BIM-Schnitt_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/04_Higherd_Schaltanlage_Kabelgalerie_BIM-Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Schaltanlage und Kabelgalerie · konzeptioneller Schnitt",
+        "EN": "Switchgear and cable gallery · conceptual section"
+      },
+      "alt": {
+        "DE": "Schaltanlage und Kabelgalerie · konzeptioneller Schnitt",
+        "EN": "Switchgear and cable gallery · conceptual section"
+      },
+      "project": "Unterweser / Schaltanlage",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "switchgear_gallery",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Energie%20BIM%20Konzepte/04_Higherd_Schaltanlage_Kabelgalerie_BIM-Schnitt_Konzept.png",
+        "file": "04_Higherd_Schaltanlage_Kabelgalerie_BIM-Schnitt_Konzept.png",
+        "file_id": "file_0000000006a88210b2e373373f4bbb66"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1670,
+        941
+      ],
+      "bytes": 2641696,
+      "sha256": "dcace864c47cbece707fa66e81e5b82a32a59fc5ae62fc272a345b3382192595",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "converter_foundations": {
+      "id": "converter_foundations",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/06_Higherd_Konverter_Fundamente_Hochblick_Konzept.png",
+      "relative_path": "revision3/assets/project-masters/06_Higherd_Konverter_Fundamente_Hochblick_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Konverterfundamente · konzeptioneller Überblick",
+        "EN": "Converter foundations · conceptual overview"
+      },
+      "alt": {
+        "DE": "Konverterfundamente · konzeptioneller Überblick",
+        "EN": "Converter foundations · conceptual overview"
+      },
+      "project": "Unterweser / Konverterfundamente",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "converter_foundations",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Energie%20BIM%20Konzepte/06_Higherd_Konverter_Fundamente_Hochblick_Konzept.png",
+        "file": "06_Higherd_Konverter_Fundamente_Hochblick_Konzept.png",
+        "file_id": "file_0000000007548210927b3281524abdd9"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3369005,
+      "sha256": "1ce544b8300269d321e9bd7248f8daa04a39ca81e639ec8d91a7121f4f51206b",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "gateway_station_photo": {
+      "id": "gateway_station_photo",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/01_UC09_Gateway_Gardens_Realaufnahme_2020-01-24_Clic.jpg",
+      "relative_path": "revision3/assets/project-masters/01_UC09_Gateway_Gardens_Realaufnahme_2020-01-24_Clic.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · historische Bahnsteigaufnahme",
+        "EN": "Gateway Gardens · historical platform photograph"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · historische Bahnsteigaufnahme",
+        "EN": "Gateway Gardens · historical platform photograph"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_station_photo",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/01_Realfotos/01_UC09_Gateway_Gardens_Realaufnahme_2020-01-24_Clic.jpg",
+        "file": "01_UC09_Gateway_Gardens_Realaufnahme_2020-01-24_Clic.jpg",
+        "file_id": "file_00000000acd88210864f00cff7e5145d",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Bahnhof_Frankfurt_Gateway_Gardens_2001241253.jpg"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "bytes": 2597296,
+      "sha256": "9d50ad83446ea16d464f3306c4ce7ed4136dc4f9322b73be9ddc470ee86d4bbf",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [],
+      "credit": "Clic / Wikimedia Commons · CC BY-SA 4.0 · 24.01.2020",
+      "license": "CC BY-SA 4.0",
+      "source_date": "2020-01-24"
+    },
+    "gateway_canopy_photo_close": {
+      "id": "gateway_canopy_photo_close",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/01_UC09_Real_Photo_Published_2026-10-29_Schmittchen.jpg",
+      "relative_path": "revision3/assets/project-masters/01_UC09_Real_Photo_Published_2026-10-29_Schmittchen.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Dachmontage, Detail",
+        "EN": "Gateway Gardens · canopy assembly detail"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Dachmontage, Detail",
+        "EN": "Gateway Gardens · canopy assembly detail"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_canopy_photo_close",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/01_Realfotos/01_UC09_Real_Photo_Published_2026-10-29_Schmittchen.jpg",
+        "file": "01_UC09_Real_Photo_Published_2026-10-29_Schmittchen.jpg",
+        "file_id": "file_0000000089948210bf8c18cb5ee439f4",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+        "photo_url": "https://www.deutsches-architekturforum.de/thread/741-gateway-gardens-neues-stadtviertel-am-flughafen/?postID=806019"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1480,
+        1273
+      ],
+      "bytes": 1193774,
+      "sha256": "e51242794198734f79d176f7c72c1bbfda6e36e1be7bdaf5784d980c2b94b2f9",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [],
+      "credit": "Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026",
+      "source_date": "2026-10-29 (publication)",
+      "public_reuse_status": "Source archive limits these third-party photographs to research/design reference; public website licence not verified.",
+      "design_review_only": true
+    },
+    "gateway_canopy_photo_mid": {
+      "id": "gateway_canopy_photo_mid",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/UC09_Real_Photo_6754_Published_2026-10-29_Schmittchen.jpg",
+      "relative_path": "revision3/assets/project-masters/UC09_Real_Photo_6754_Published_2026-10-29_Schmittchen.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Dachmontage",
+        "EN": "Gateway Gardens · canopy assembly"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Dachmontage",
+        "EN": "Gateway Gardens · canopy assembly"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_canopy_photo_mid",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/01_Realfotos/UC09_Real_Photo_6754_Published_2026-10-29_Schmittchen.jpg",
+        "file": "UC09_Real_Photo_6754_Published_2026-10-29_Schmittchen.jpg",
+        "file_id": "file_00000000f5888210904363967814f860",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+        "photo_url": "https://www.deutsches-architekturforum.de/thread/741-gateway-gardens-neues-stadtviertel-am-flughafen/?postID=806019"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1480,
+        1358
+      ],
+      "bytes": 1296803,
+      "sha256": "bab8c0ccebd1f3f1c0e9490f2eba0b78eed73f94d46708339f3dcd6e58072751",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [],
+      "credit": "Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026",
+      "source_date": "2026-10-29 (publication)",
+      "public_reuse_status": "Source archive limits these third-party photographs to research/design reference; public website licence not verified.",
+      "design_review_only": true
+    },
+    "gateway_canopy_photo_wide": {
+      "id": "gateway_canopy_photo_wide",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/UC09_Real_Photo_6755_Published_2026-10-29_Schmittchen.jpg",
+      "relative_path": "revision3/assets/project-masters/UC09_Real_Photo_6755_Published_2026-10-29_Schmittchen.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Baustellenübersicht",
+        "EN": "Gateway Gardens · construction site overview"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Baustellenübersicht",
+        "EN": "Gateway Gardens · construction site overview"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_canopy_photo_wide",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/01_Realfotos/UC09_Real_Photo_6755_Published_2026-10-29_Schmittchen.jpg",
+        "file": "UC09_Real_Photo_6755_Published_2026-10-29_Schmittchen.jpg",
+        "file_id": "file_00000000bbac81f49c16e29f1d0bc509",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+        "photo_url": "https://www.deutsches-architekturforum.de/thread/741-gateway-gardens-neues-stadtviertel-am-flughafen/?postID=806019"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1480,
+        1283
+      ],
+      "bytes": 1235308,
+      "sha256": "cea583e148b4eb327a8dbc5f95bc231955e468a97849ea4702533312afe4fb70",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [],
+      "credit": "Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026",
+      "source_date": "2026-10-29 (publication)",
+      "public_reuse_status": "Source archive limits these third-party photographs to research/design reference; public website licence not verified.",
+      "design_review_only": true
+    },
+    "gateway_cutaway": {
+      "id": "gateway_cutaway",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/UC09_Gateway_Gardens_BIM_Schnitt_Freigegeben.png",
+      "relative_path": "revision3/assets/project-masters/UC09_Gateway_Gardens_BIM_Schnitt_Freigegeben.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Gateway Gardens · konzeptioneller Schnitt",
+        "EN": "Gateway Gardens · conceptual section"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · konzeptioneller Schnitt",
+        "EN": "Gateway Gardens · conceptual section"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "canopy",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/03_BIM_Schnitt/UC09_Gateway_Gardens_BIM_Schnitt_Freigegeben.png",
+        "file": "UC09_Gateway_Gardens_BIM_Schnitt_Freigegeben.png",
+        "file_id": "file_00000000447c8210852327ef4be09b80",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3330274,
+      "sha256": "621e3a6f6f6105fc0cd0ac89d896a83c5fb2ce5e48f09b2a05daa8cd0995e039",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ]
+    },
+    "gateway_tunnel_section": {
+      "id": "gateway_tunnel_section",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/02_UC09_Gateway_Gardens_Tunnel_BIM_Section.png",
+      "relative_path": "revision3/assets/project-masters/02_UC09_Gateway_Gardens_Tunnel_BIM_Section.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Gateway Gardens · illustrativer Tunnelschnitt",
+        "EN": "Gateway Gardens · illustrative tunnel section"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · illustrativer Tunnelschnitt",
+        "EN": "Gateway Gardens · illustrative tunnel section"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_station_photo",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/05_Website_Galerie_4_Bilder/02_UC09_Gateway_Gardens_Tunnel_BIM_Section.png",
+        "file": "02_UC09_Gateway_Gardens_Tunnel_BIM_Section.png",
+        "file_id": "file_00000000366481f4a55f02f5bb544b75",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 3081921,
+      "sha256": "5a1d6698b8008e05c49566428db60cefa9bc073a683308b27274258d2322ae23",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Existing AI-assisted project concept; not a measured model, approved plan or proof of Higherd delivery."
+      ],
+      "credit": "Clic / Wikimedia Commons · CC BY-SA 4.0 · AI-assisted adaptation for Higherd",
+      "license": "CC BY-SA 4.0"
+    },
+    "gateway_district_aerial": {
+      "id": "gateway_district_aerial",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/03_UC09_Gateway_Gardens_Full_Project_Real_Aerial.jpg",
+      "relative_path": "revision3/assets/project-masters/03_UC09_Gateway_Gardens_Full_Project_Real_Aerial.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Luftbild des Quartiers",
+        "EN": "Gateway Gardens · aerial view of the district"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Luftbild des Quartiers",
+        "EN": "Gateway Gardens · aerial view of the district"
+      },
+      "project": "Gateway Gardens",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_district_aerial",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/05_Website_Galerie_4_Bilder/03_UC09_Gateway_Gardens_Full_Project_Real_Aerial.jpg",
+        "file": "03_UC09_Gateway_Gardens_Full_Project_Real_Aerial.jpg",
+        "file_id": "file_0000000071b882439b41bafe8bc575f3",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1800,
+        1013
+      ],
+      "bytes": 1845919,
+      "sha256": "57701713e02e829e1722762766495a12c9eb03fee8892d770882136abc43ff1d",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Real historical aerial photograph; acquisition date unverified. Do not caption as a current 2026 construction state."
+      ],
+      "credit": "Fraport",
+      "public_reuse_status": "Existing approved-design-review gallery source; public website reuse rights not cleared by the source task.",
+      "design_review_only": true
+    },
+    "gateway_airport_aerial": {
+      "id": "gateway_airport_aerial",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/04_UC09_Gateway_Gardens_Frankfurt_Airport_Real_Aerial.jpg",
+      "relative_path": "revision3/assets/project-masters/04_UC09_Gateway_Gardens_Frankfurt_Airport_Real_Aerial.jpg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens und Flughafen Frankfurt · Luftbild",
+        "EN": "Gateway Gardens and Frankfurt Airport · aerial view"
+      },
+      "alt": {
+        "DE": "Gateway Gardens und Flughafen Frankfurt · Luftbild",
+        "EN": "Gateway Gardens and Frankfurt Airport · aerial view"
+      },
+      "project": "Gateway Gardens / Frankfurt Airport",
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "gateway_airport_aerial",
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Gateway%20Gardens/05_Website_Galerie_4_Bilder/04_UC09_Gateway_Gardens_Frankfurt_Airport_Real_Aerial.jpg",
+        "file": "04_UC09_Gateway_Gardens_Frankfurt_Airport_Real_Aerial.jpg",
+        "file_id": "file_000000003cd081f4b9f1e0d61b1c28ff",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+        "gallery_source_document": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions. Show the full view for project concepts and sections. Do not stretch, recolor or count crops as independent assets.",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "bytes": 1811584,
+      "sha256": "70a2a806ab3c51a1800902b8fbce7180836fd0667c8d0bf015b2ee9681c4a89c",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Real historical aerial photograph; acquisition date unverified. Do not caption as a current 2026 construction state."
+      ],
+      "credit": "Fraport",
+      "public_reuse_status": "Existing approved-design-review gallery source; public website reuse rights not cleared by the source task.",
+      "design_review_only": true
+    },
+    "converter_site_context": {
+      "id": "converter_site_context",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/Converter Station Under Construction.png",
+      "relative_path": "revision3/assets/project-library/Converter Station Under Construction.png",
+      "kind": "photo",
+      "visual_type": "existing_AI_photographic_illustration",
+      "project": "Converter station · generic construction context",
+      "caption": {
+        "DE": "Konverterstation · illustrative Baustellenszene",
+        "EN": "Converter station · illustrative site scene"
+      },
+      "alt": {
+        "DE": "Konverterstation · illustrative Baustellenszene",
+        "EN": "Converter station · illustrative site scene"
+      },
+      "human_presence": "incidental_workers",
+      "people_focused": false,
+      "visual_family_id": "converter_site_context",
+      "source": {
+        "library_file_id": "libfile_2528f8bc7f388191a048b41b737b655f",
+        "file_id": "file_00000000f26c8210b38aac818dfba7f2",
+        "original_filename": "Converter Station Under Construction.png",
+        "created_at": "2026-11-01T22:38:18.208832Z",
+        "library_model_generated": true
+      },
+      "truth_classification": "existing_AI_created_illustrative_project_scene",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions and natural colors; maintain the engineering environment and incidental workers. Do not claim a named client project. Portrait native source: prefer a portrait slot, or contain the complete image in landscape placement.",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "bytes": 2762487,
+      "sha256": "e0d3a8121dc6bbee8d89aa1c49d9d2b569feaed2160804c7727c8106cc65e1e4",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "contain",
+      "limitations": [
+        "Pre-existing AI-created photograph-style illustration, not documentary project or employee photography.",
+        "No verified Higherd client, project location or individual identity; use only as general engineering context."
+      ],
+      "preferred_aspect": "portrait"
+    },
+    "rail_viaduct_context": {
+      "id": "rail_viaduct_context",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/Marketing Ops/Railway Viaduct Construction Inspection.png",
+      "relative_path": "revision3/assets/project-library/Marketing Ops/Railway Viaduct Construction Inspection.png",
+      "kind": "photo",
+      "visual_type": "existing_AI_photographic_illustration",
+      "project": "Rail infrastructure · generic viaduct construction context",
+      "caption": {
+        "DE": "Bahnbau · illustrative Baustellenszene",
+        "EN": "Rail construction · illustrative site scene"
+      },
+      "alt": {
+        "DE": "Bahnbau · illustrative Baustellenszene",
+        "EN": "Rail construction · illustrative site scene"
+      },
+      "human_presence": "incidental_workers",
+      "people_focused": false,
+      "visual_family_id": "rail_viaduct_context",
+      "source": {
+        "library_file_id": "libfile_fde3_f-5d33ea8a7aa08191a39f02c727c603e0_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_000000007218820eb0a8272064e20005",
+        "original_filename": "Railway Viaduct Construction Inspection.png",
+        "created_at": "2026-10-14T13:26:15.651023Z",
+        "library_model_generated": true
+      },
+      "truth_classification": "existing_AI_created_illustrative_project_scene",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions and natural colors; maintain the engineering environment and incidental workers. Do not claim a named client project.",
+      "dimensions": [
+        1586,
+        992
+      ],
+      "bytes": 2901971,
+      "sha256": "8dafff40526197d045474a0e5a034e868ca936bbfffa1eda774e708014119a2f",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Pre-existing AI-created photograph-style illustration, not documentary project or employee photography.",
+        "No verified Higherd client, project location or individual identity; use only as general engineering context."
+      ]
+    },
+    "photo_funkturm": {
+      "id": "photo_funkturm",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/references/Funkturm_Referenz_DEGES.jpg",
+      "relative_path": "revision3/assets/project-source-pack/Higherd_Projektansichten/references/Funkturm_Referenz_DEGES.jpg",
+      "kind": "photo",
+      "project": "Autobahndreieck Funkturm Berlin",
+      "caption": {
+        "DE": "Dreieck Funkturm · reales Luftbild",
+        "EN": "Funkturm interchange · real aerial photograph"
+      },
+      "alt": {
+        "DE": "Dreieck Funkturm · reales Luftbild",
+        "EN": "Funkturm interchange · real aerial photograph"
+      },
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "funkturm",
+      "source": {
+        "file": "Funkturm_Referenz_DEGES.jpg",
+        "photo_url": "https://www.deges.de/projekte/projekt/a-100-a-115-umbau-des-autobahndreiecks-funkturm/",
+        "source_pack": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/README.txt",
+        "source_register": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/Quellen.txt"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions and credits; natural context crop only. Do not use as proof of Higherd delivery or a current construction state.",
+      "dimensions": [
+        1192,
+        671
+      ],
+      "bytes": 316900,
+      "sha256": "97daff2e3e7d1ad3b8d26a4b95973f6ad6dfca881bb87f6d669e84d9c80c60ec",
+      "credit": "DEGES / Hajo Dietz",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Historical context photograph. Acquisition/publication date and source credit must remain accurate."
+      ],
+      "design_review_only": true,
+      "public_reuse_status": "Source archive explicitly limits this third-party photo to internal visual review; public website usage rights not documented.",
+      "source_date": "unknown"
+    },
+    "photo_unterweser": {
+      "id": "photo_unterweser",
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/references/Unterweser_Referenz_TenneT.jpg",
+      "relative_path": "revision3/assets/project-source-pack/Higherd_Projektansichten/references/Unterweser_Referenz_TenneT.jpg",
+      "kind": "photo",
+      "project": "Unterweser · BalWin4 / LanWin1 shared construction field",
+      "caption": {
+        "DE": "Unterweser · Baufeld im April 2025",
+        "EN": "Unterweser · construction field in April 2025"
+      },
+      "alt": {
+        "DE": "Unterweser · Baufeld im April 2025",
+        "EN": "Unterweser · construction field in April 2025"
+      },
+      "human_presence": "incidental_or_none",
+      "people_focused": false,
+      "visual_family_id": "unterweser_site_aerial",
+      "source": {
+        "file": "Unterweser_Referenz_TenneT.jpg",
+        "photo_url": "https://www.convis.com/portfolio-item/konverterstationen-balwin4-lanwin1-unterweser/",
+        "source_pack": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/README.txt",
+        "source_register": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/Quellen.txt"
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "recovered_this_revision": true,
+      "visually_verified": true,
+      "crop_instruction": "Preserve source proportions and credits; natural context crop only. Do not use as proof of Higherd delivery or a current construction state.",
+      "dimensions": [
+        2547,
+        1160
+      ],
+      "bytes": 450836,
+      "sha256": "284361c3931d2bbe19773f0a9c96b9a89bb2626e0d6ca38177062f0c30f62cc4",
+      "credit": "TenneT / convis · 14.04.2025",
+      "preferred_streams": [
+        "Project Management",
+        "Project Intelligence"
+      ],
+      "fit": "cover",
+      "limitations": [
+        "Historical context photograph. Acquisition/publication date and source credit must remain accurate."
+      ],
+      "design_review_only": true,
+      "public_reuse_status": "Source archive explicitly limits this third-party photo to internal visual review; public website usage rights not documented.",
+      "source_date": "2025-04-14"
+    }
+  },
+  "asset_count": 39,
+  "new_asset_ids": [
+    "riederwald",
+    "darmstadt_bridge",
+    "cassella_crossing",
+    "logistics_gera",
+    "logistics_achim",
+    "rail_hamburg_hannover",
+    "transformer_detail",
+    "switchgear_gallery",
+    "converter_foundations",
+    "gateway_station_photo",
+    "gateway_canopy_photo_close",
+    "gateway_canopy_photo_mid",
+    "gateway_canopy_photo_wide",
+    "gateway_cutaway",
+    "gateway_tunnel_section",
+    "gateway_district_aerial",
+    "gateway_airport_aerial",
+    "converter_site_context",
+    "rail_viaduct_context",
+    "photo_funkturm",
+    "photo_unterweser"
+  ],
+  "upgraded_existing_ids": [
+    "canopy",
+    "photo_plant"
+  ],
+  "duplicate_groups": [
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/01_Higherd_Charlottenburg_Kraftwerk_BIM-Schnitt_Konzept.png",
+      "canonical_asset_id": "plant",
+      "reason": "Identical native master under alternate project filename"
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/02_Higherd_Unterweser_Konverter_BIM-Schnitt_Konzept.png",
+      "canonical_asset_id": "converter",
+      "reason": "Identical native master under alternate project filename"
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/05_Higherd_Konverter_Rohbau_Seitenansicht_Konzept.png",
+      "canonical_asset_id": "converter_construction",
+      "reason": "Identical native master under alternate project filename"
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/canopy.jpg",
+      "canonical_asset_id": "canopy",
+      "reason": "Same approved canopy image in lower-resolution JPEG; use recovered native PNG"
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_plant.jpeg",
+      "canonical_asset_id": "photo_plant",
+      "reason": "Catalogue crop of the same photograph; recovered source has more environment and higher pixel dimensions."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/Gateway Gardens station roof reconstruction.png",
+      "reason": "Earlier overhead / map-reference montage; approved native canopy and cutaway are available. Not used to inflate distinct image count."
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/River Bridge Under Construction at Sunset.png",
+      "reason": "Generic unidentified bridge in cinematic sunset treatment; not an established Higherd project, does not fit natural project image philosophy."
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/Marketing Ops/Golden Hour Rail Construction Site.png",
+      "reason": "Cinematic lighting variant of generic rail construction setting; natural-light canonical view preferred."
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-library/Marketing Ops/Railway Construction Beneath Elevated Viaducts.png",
+      "canonical_asset_id": "rail_viaduct_context",
+      "reason": "Near-identical scene variant of selected Railway Viaduct Construction Inspection; count both as one family if alternate used."
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/references/Stuttgart21_April2026_ArnimKilgus.jpg",
+      "reason": "Station photograph is explicitly superseded by user correction to S21 glare-protection walls; do not use as UC05 project motif."
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/recovered/Higherd_DE_A3_kompakt__xref_273.jpeg",
+      "reason": "Older low-resolution isolated beige interlocking concept fragment with baked white fade; final native Coburg context master is preferred. Full native original not recovered."
+    }
+  ],
+  "rules": {
+    "repeat_limit": 2,
+    "repeat_count_unit": "Content-image motif per language; crops and recompressed copies count as the same image. Prefer one use.",
+    "visual_family_note": "Related original whole/section views retain separate asset IDs, but family IDs flag near-identical compositions for allocation restraint.",
+    "service_projects": "Project Management and Project Intelligence lead with project/context imagery. Workforce Management is handled by the people asset inventory.",
+    "truth": "Concept images retain short illustrative captions. Real photographs retain credits and source date status."
+  },
+  "source_documents": [
+    "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/README.txt",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/Quellen.txt"
+  ],
+  "contact_sheets": [
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/native-project-contact-1.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/native-project-contact-2.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/native-project-contact-3.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/library-project-contact.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/project-source-photo-contact.jpg"
+  ],
+  "excluded_people_crops": [
+    "site_person",
+    "site_team"
+  ],
+  "note": "Existing site_person/site_team catalogue fragments derive from existing people imagery and must not inflate unique image counts. No source pixels were edited or newly generated.",
+  "final_contact_sheets": [
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/final-project-contact-1.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/final-project-contact-2.jpg",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision3/inventory/final-project-contact-3.jpg"
+  ],
+  "design_review_only_ids": [
+    "gateway_canopy_photo_close",
+    "gateway_canopy_photo_mid",
+    "gateway_canopy_photo_wide",
+    "gateway_district_aerial",
+    "gateway_airport_aerial",
+    "photo_funkturm",
+    "photo_unterweser"
+  ],
+  "classification_counts": {
+    "existing_AI_created_illustrative_project_scene": 2,
+    "existing_illustrative_project_concept": 26,
+    "real_project_context_photograph": 11
+  }
+}

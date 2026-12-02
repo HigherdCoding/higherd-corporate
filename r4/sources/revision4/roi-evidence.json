@@ -1,0 +1,273 @@
+{
+  "status": "source_recovered",
+  "reviewed_at": "2026-12-01",
+  "scope": "Revision 4 Higherd website / PDF; read-only evidence recovery",
+  "conclusion": "The examined sources contain an explicit 800% net ROI modeling hurdle, an unsupported over-800% claim in private outreach, and a distinct estimated saving of at least 800 engineering hours per month. No measured customer ROI above 800% was identified in the examined sources.",
+  "recommended_prominent_treatment": "Use the 800% target prominently within an interactive, labeled Workforce Intelligence business-case scenario. Connect assumptions to a defined decision, total costs, attributable benefits and a subsequent measurement/recalibration step. Do not present the threshold as achieved customer performance.",
+  "sources": [
+    {
+      "key": "commercial_800",
+      "title": "Higherd_SHRM_02_Vision_2030_Commercial_Evidence(1).pdf",
+      "library_file_id": "libfile_d0632ac664f08191b594431f18881a32",
+      "file_id": "file_000000009f788210af7ffdee9204f0f6",
+      "link": "https://chatgpt.com/library?file_id=libfile_d0632ac664f08191b594431f18881a32&account_id=personal",
+      "source_date": "2026-11-02",
+      "pdf_page": 4,
+      "printed_page": "04",
+      "page_count": 7,
+      "verification": "Full Library text read of page 4",
+      "classification": "hypothetical buyer / software-related annual ROI scenario",
+      "associated_case": "Illustrative multinational buyer; not a named customer result",
+      "exact_quotes": [
+        "This is a hypothetical buyer case that illustrates how an enterprise sponsor can evaluate fees against attributable operational improvement.",
+        "At €10M verified annual gross benefit: 733% net ROI = (€10M – €1.2M) / €1.2M",
+        "An 800% net ROI threshold requires €10.8M attributable benefits on €1.2M cost. The illustrative benefits are not customer results."
+      ],
+      "inputs": {
+        "currency": "EUR",
+        "period": "annual",
+        "software_fee": 1000000,
+        "other_buyer_integration_operation_costs": 200000,
+        "total_buyer_cost": 1200000,
+        "illustrative_gross_benefit": 10000000,
+        "gross_benefit_required_for_800_percent": 10800000
+      },
+      "verified_arithmetic": {
+        "net_roi_percent_at_10m": 733.3333333333,
+        "net_roi_percent_at_10_8m": 800
+      },
+      "limitations": [
+        "Illustrative contract and benefits, not customer results.",
+        "If pilot or other attributable costs fall in the evaluation period, include them in the denominator.",
+        "A software-related ROI scenario does not establish ROI for an entire transformation programme."
+      ],
+      "public_use": "May inform an explicitly labeled model; no evidence here supporting a customer endorsement or realized ROI claim."
+    },
+    {
+      "key": "transformation_800",
+      "title": "Higherd_Market_Research_Usable_2026-11-01.pdf",
+      "library_file_id": "libfile_62896bf44fa08191834c18351e1b0da8",
+      "file_id": "file_00000000c26881f4a6f9652e0a1f7f40",
+      "link": "https://chatgpt.com/library?file_id=libfile_62896bf44fa08191834c18351e1b0da8&account_id=personal",
+      "source_date": "2026-11-01",
+      "pdf_pages": [
+        6,
+        7
+      ],
+      "page_count": 10,
+      "verification": "Full Library text read of pages 6–7",
+      "classification": "hypothetical transformation programme hurdle",
+      "associated_case": "Alstom learning-case context, explicitly not an observed Alstom result",
+      "exact_quotes": [
+        "Net ROI = (verified attributable programme benefits - total transformation investment) / total transformation investment.",
+        "An 800% net ROI requires nine times the customer’s full transformation investment in gross attributable benefits over the same evaluation period.",
+        "This is a hypothesis and hurdle, not an observed Alstom result.",
+        "The Higherd subscription is only one cost component; it is not the denominator for total customer transformation ROI.",
+        "For example, a hypothetical €20M three-year transformation investment would need €180M cumulative attributable benefits to show 800% undiscounted net ROI.",
+        "Discounting, timing, risk and benefits created by other programmes would reduce attributable value."
+      ],
+      "inputs": {
+        "currency": "EUR",
+        "period": "three years",
+        "full_transformation_investment": 20000000,
+        "cumulative_attributable_gross_benefits": 180000000
+      },
+      "verified_arithmetic": {
+        "undiscounted_net_roi_percent": 800
+      },
+      "alstom_page7_context": {
+        "reported_evidence": "Founder-reported 139 internal resource records and approximately 30 required for assessed scope; approximately 5,000 recorded hours; reported WoW changes Efficiency +50, Agility +45, L&D +10.",
+        "limits": "Record reconciliation is not 109 redundant jobs. Effort period/scope/cost attribution need confirmation. WoW units, before/after baseline and method need confirmation.",
+        "cost_scenario": "€13M internal + 15% external = €14.95M annual operating scope; founder-estimated, not audited savings.",
+        "public_use": "Do not convert the pilot discrepancy, founder estimates or company-level expenditure sensitivities into realized client savings or public customer ROI."
+      }
+    },
+    {
+      "key": "engineering_hours",
+      "title": "Higherd_EN_A3_Catalogue.pdf",
+      "library_file_id": "libfile_fde3_f-32da903297d08191ba8dffc35ba43045_ba89b855b3608191ad6ac3af199ff042",
+      "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/Higherd_EN_A3_Catalogue.pdf",
+      "link": "https://chatgpt.com/library?file_id=libfile_fde3_f-32da903297d08191ba8dffc35ba43045_ba89b855b3608191ad6ac3af199ff042&account_id=personal",
+      "source_modified_at": "2026-11-27T15:45:47.520918Z",
+      "pdf_page": 15,
+      "printed_page": "26",
+      "methodology_pdf_page": 18,
+      "verification": "Local PDF text extraction and page identification with PyMuPDF",
+      "classification": "estimated potential engineering capacity saving",
+      "associated_case": "Project Intelligence example; unnamed single project",
+      "exact_quotes": [
+        "At least 800 engineering hours per month",
+        "Estimated potential savings in one project. At the same usage level, that equals 9,600 hours per year.",
+        "We estimate the value of the engineering hours saved and compare it with one-off and ongoing costs."
+      ],
+      "inputs": {
+        "estimated_hours_per_month_at_least": 800,
+        "annualization_months": 12,
+        "annualized_estimated_hours": 9600
+      },
+      "missing_inputs": [
+        "Agreed loaded hourly rate",
+        "Actual adoption / utilization",
+        "Attribution evidence",
+        "One-off implementation costs",
+        "Ongoing operating costs",
+        "Measurement period and observed baseline/comparison"
+      ],
+      "limitations": [
+        "Hours are not a percentage.",
+        "Estimated capacity release is not automatically cash saved.",
+        "Do not conflate this 800-hour estimate with the 800% Workforce Intelligence business-case hurdle."
+      ]
+    },
+    {
+      "key": "german_catalogue",
+      "title": "Higherd_Produktkatalog_Buch_DE_A3.pdf",
+      "source_updated_at": "2026-11-26T07:46:51Z",
+      "url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Higherd%20Produktkatalog%20DE/Higherd_Produktkatalog_Buch_DE_A3.pdf?web=1",
+      "drive_id": "b!iYe1T4vObkyhAHhTk_B5ZyZeACxAs2REpHSuLBXMvZ7QzlxCsvugS6O1pmYC8rdo",
+      "item_id": "016FHN2K7OW234GXBU3ZDIK3HGOP5MAVDV",
+      "verification": "Full document fetched as extracted text from SharePoint; no 800% calculation found in that fetched text",
+      "exact_quotes": [
+        "Mindestens 800 Engineeringstunden pro Monat",
+        "Geschätztes Einsparpotenzial in einem einzigen Projekt. Bei gleichbleibender Nutzung entspricht das 9.600 Stunden pro Jahr."
+      ],
+      "classification": "Same estimated Project Intelligence capacity-saving claim"
+    },
+    {
+      "key": "private_over_800",
+      "title": "IMG_4052.png",
+      "library_file_id": "libfile_fde3_f-9ed5c19c3890819181d8608ac48149bd_ba89b855b3608191ad6ac3af199ff042",
+      "file_id": "file_00000000330c82108bae4a32c6a87bbe",
+      "source_created_at": "2026-11-21T10:27:05.456219Z",
+      "verification": "Library image-file read returned screenshot OCR",
+      "exact_claim": "ROI über 800%",
+      "associated_url": "https://www.hi-gherd.com/wi-demo-2026",
+      "associated_case": "Workforce Intelligence / Engineering Talent Matching outreach",
+      "classification": "Private founder outreach assertion, without a calculation",
+      "missing_inputs": [
+        "Benefit amount",
+        "Cost amount and full denominator",
+        "Measurement/evaluation period",
+        "Baseline",
+        "Attribution and realized-outcome evidence"
+      ],
+      "public_use": "Private correspondence. Do not place the screenshot, recipient identity, message transcript or implied endorsement on the public website or public PDF.",
+      "public_demo_check": "Direct web open was inaccessible; exact-URL/claim search returned no results. Demo ROI behavior has not been verified."
+    },
+    {
+      "key": "recalculation_loop",
+      "title": "Higherd_Branded_6_Month_Marketing_Strategy_Oct2026_Apr2027.pdf",
+      "library_file_id": "libfile_88ec831953e08191bd612c7fb2df36ee",
+      "link": "https://chatgpt.com/library?file_id=libfile_88ec831953e08191bd612c7fb2df36ee&account_id=personal",
+      "pdf_page": 12,
+      "printed_page": "12",
+      "page_count": 21,
+      "verification": "Full Library text read of page 12",
+      "exact_quotes": [
+        "One agent, multiple entrances, repeated ROI scenarios",
+        "Recalculate possible ROI with different assumptions.",
+        "Deterministic units/formulas, uncertainty ranges, test cases, version history.",
+        "Recalculation is a returning engagement signal, not proof of customer ROI."
+      ],
+      "intended_loop": [
+        "Higherd conversation",
+        "Alignment snapshot",
+        "ROI scenarios — change inputs and rerun",
+        "Review or nurture",
+        "Paid pilot — defined fee and measurable scope",
+        "Recalculate ROI as assumptions change"
+      ]
+    }
+  ],
+  "formulas": {
+    "net_roi_percent": "100 × (attributable gross benefit − total attributable cost) ÷ total attributable cost",
+    "benefit_required_for_target": "total attributable cost × (1 + target ROI percent / 100)",
+    "over_800_percent_condition": "attributable gross benefit > 9 × total attributable cost, within the same evaluation period",
+    "annual_engineering_capacity": "estimated monthly hours × 12; annualization assumes equal usage",
+    "engineering_benefit_scenario": "estimated hours saved × agreed loaded hourly value; label as scenario until observed and attributed",
+    "guardrails": [
+      "Cost must be positive.",
+      "Compare benefits and costs for the same scope and time period.",
+      "Do not add overlapping benefit categories twice.",
+      "Separate capacity released from evidenced cash savings.",
+      "Keep transformation-programme costs separate from a software-only calculation."
+    ]
+  },
+  "implementation_copy": {
+    "workforce_intelligence": {
+      "de": {
+        "eyebrow": "WIRKUNG VOR DER ENTSCHEIDUNG PRÜFEN",
+        "headline": "Was braucht es für mehr als 800% ROI?",
+        "body": "Verknüpfen Sie Ihre Personalentscheidung mit dem erwarteten Nutzen und den vollständigen Kosten. Ändern Sie die Annahmen, vergleichen Sie Szenarien und prüfen Sie nach der Umsetzung, was tatsächlich eingetreten ist.",
+        "metric_label": "800% Netto-ROI · Modellziel",
+        "metric_detail": "Bei 1,2 Mio. € jährlichen Gesamtkosten liegt die Schwelle bei 10,8 Mio. € zurechenbarem Jahresnutzen.",
+        "evidence_note": "Illustrative Modellrechnung; kein gemessenes Kundenergebnis.",
+        "cta": "Eigenen Business Case prüfen",
+        "feedback_label": "Ergebnis messen · Annahmen aktualisieren"
+      },
+      "en": {
+        "eyebrow": "TEST THE IMPACT BEFORE THE DECISION",
+        "headline": "What would it take to exceed 800% ROI?",
+        "body": "Connect the workforce decision to expected benefits and full costs. Change the assumptions, compare scenarios and check what actually happens after implementation.",
+        "metric_label": "800% net ROI · modeled target",
+        "metric_detail": "With €1.2M in total annual costs, the threshold is €10.8M in attributable annual benefits.",
+        "evidence_note": "Illustrative scenario; not a measured customer result.",
+        "cta": "Test your business case",
+        "feedback_label": "Measure the outcome · Update assumptions"
+      }
+    },
+    "project_intelligence": {
+      "de": {
+        "headline": "Mindestens 800 Engineeringstunden pro Monat",
+        "body": "Geschätztes Einsparpotenzial in einem Projekt. Bei gleicher Nutzung entspricht das 9.600 Stunden pro Jahr.",
+        "connection": "Zeigen Sie den Arbeitsschritt, der entfällt, die zugehörige Plattformansicht und die Stundenbasis. Im Pilot werden Ausgangswert und Ergebnis verglichen.",
+        "cta": "Projektbeispiel und Berechnung ansehen"
+      },
+      "en": {
+        "headline": "At least 800 engineering hours per month",
+        "body": "Estimated potential savings in one project. At the same usage level, that equals 9,600 hours per year.",
+        "connection": "Show the work removed, the associated platform view and the hours baseline. Compare the starting point and the observed result in the pilot.",
+        "cta": "See the project example and calculation"
+      }
+    }
+  },
+  "recommended_image_and_evidence_loops": {
+    "project": [
+      "Distinct real project/site photo establishes the operational problem",
+      "Matching plan/review/package platform view shows the intervention",
+      "Use-case output shows the changed handover or approved package",
+      "Quality, cost, time and lesson record explain measurable impact",
+      "Link back to the related service/product and apply the lesson to the next project"
+    ],
+    "workforce": [
+      "People/team image establishes the staffing context",
+      "Workforce Intelligence view shows the capability gap and decision options",
+      "Scenario view compares full costs and attributable benefits",
+      "Decision and implementation link the model to action",
+      "Observed outcomes feed back into assumptions and the next workforce decision"
+    ],
+    "constraints": [
+      "A photo or screenshot must earn its place by representing a stage of the same case.",
+      "Do not imply that unrelated photos are documentary evidence of the ROI.",
+      "Do not use the private outreach screenshot as a public proof asset."
+    ]
+  },
+  "claims_not_supported_by_examined_sources": [
+    "Higherd has delivered over 800% measured ROI for a named client.",
+    "Alstom achieved 800% ROI in the described pilot.",
+    "800 engineering hours saved means 800% ROI.",
+    "An eight-times gross benefit/cost ratio is 800% net ROI.",
+    "A company-wide spend sensitivity is verified savings caused by Higherd."
+  ],
+  "local_frontend_rule": {
+    "path": "/workspace/scratch/1bbf4bea68cf/full-website/work/Higherd_Website_Placement_and_Copy.txt",
+    "observed_text": "UC05 shows one source package producing two client formats. UC06 shows a two-FTE capability gap in eight weeks. UC09 models 39 hours for a new lead or 16 hours for an internal lead, with 23 left on the source project. These figures explain the decision. None is a client ROI result."
+  },
+  "gaps_remaining": [
+    "No measured ROI above 800% identified in examined sources.",
+    "The public Workforce Intelligence demo could not be opened by the web tool.",
+    "Private claim needs a dated project calculation and authorization for any named public case use."
+  ],
+  "source_handling": "Source documents were read only. No deep-research artifact, source file or builder was edited."
+}
+

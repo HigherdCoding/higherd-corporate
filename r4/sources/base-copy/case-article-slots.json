@@ -1,0 +1,840 @@
+{
+  "pages": {
+    "18": {
+      "EN": {
+        "sections": {
+          "1": [
+            "Signature and Plan Process Management",
+            "Project Management · Illustrative scenario"
+          ],
+          "2": [
+            "Frankfurt Hbf: a drawing ready for release",
+            "Frankfurt Hbf provides the project setting. Vitena Xhori led drawing coordination there as a freelancer. The revision A/B sequence below is an illustrative scenario showing how review evidence and release authority stay linked to one drawing issue."
+          ],
+          "3": [
+            "Which revision can the site use?",
+            "Revision A records a condition on maintenance access. When the designer submits revision B, the programme lead needs the technical response and site confirmation for that revision before deciding whether it can be released.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The programme lead makes the release decision",
+            "Technical reviewers assess the conditions. Site supervision confirms its checks. The programme lead reviews that evidence and records the authorised decision for the same revision, with any remaining restrictions.",
+            "Review the approval route"
+          ],
+          "5": [
+            "Keep one drawing decision traceable",
+            "Connect the revision, reviewers and release record at each step.",
+            "Register the drawing issue",
+            "Identify the drawing, revision and receipt date so each review starts from the same document.",
+            "Collect the review evidence",
+            "Keep the technical response and site confirmation linked to the revision they assess.",
+            "Make responsibility visible",
+            "Name the responsible reviewer, decision owner and deputy, with a due date for the next action.",
+            "Record the authorised release",
+            "The release record identifies the issue approved for use and preserves the previous revision."
+          ],
+          "6": [
+            "An illustrative release sequence",
+            "Before the decision",
+            "Revision A carries the maintenance access condition.",
+            "Revision B is waiting for its review responses.",
+            "The technical response must be checked.",
+            "Site confirmation is still required.",
+            "The person authorised to release must be identified.",
+            "After an authorised release",
+            "The decision is linked to the reviewed revision.",
+            "Revision B",
+            "Technical and site evidence stay with that issue.",
+            "Evidence",
+            "The site can identify the issue released for use.",
+            "Released",
+            "Revision A remains available as the previous issue.",
+            "The release record preserves the decision and owner.",
+            "Recorded"
+          ],
+          "7": [
+            "Revision B in the drawing register",
+            "Maintenance access M-04 on archived revision A",
+            "The issue released for construction"
+          ],
+          "8": [
+            "Who can release this revision?",
+            "Bring a revision and its open signatures. We’ll trace the approval path with you.",
+            "Discuss an approval"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "Unterschriften- und Planlaufmanagement",
+            "Project Management · Illustratives Szenario"
+          ],
+          "2": [
+            "Frankfurt Hbf: ein Plan vor der Freigabe",
+            "Frankfurt Hbf bildet den Projektkontext. Vitena Xhori leitete dort als Freelancerin die Plankoordination. Die folgende Abfolge mit Index A und B ist ein illustratives Szenario: Prüfbelege und Freigabezuständigkeit bleiben einem Planstand zugeordnet."
+          ],
+          "3": [
+            "Welcher Planstand gilt für die Baustelle?",
+            "Index A enthält eine Auflage zum Wartungszugang. Mit der Einreichung von Index B braucht die Programmleitung die Antwort der Fachprüfung und die Bestätigung der Bauüberwachung für diesen Stand, bevor sie über die Freigabe entscheidet.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Programmleitung entscheidet über die Freigabe",
+            "Die Fachprüfung bewertet die Auflagen. Die Bauüberwachung bestätigt ihre Prüfung. Die Programmleitung sichtet diese Nachweise und hält die autorisierte Entscheidung für denselben Planstand fest, einschließlich verbleibender Einschränkungen.",
+            "Freigabeweg ansehen"
+          ],
+          "5": [
+            "Eine Planentscheidung nachvollziehbar halten",
+            "Planstand, Prüfrollen und Freigabenachweis bleiben in jedem Schritt verbunden.",
+            "Planstand registrieren",
+            "Plannummer, Index und Eingangsdatum zeigen, auf welcher Unterlage die Prüfung beruht.",
+            "Prüfbelege zuordnen",
+            "Fachliche Antwort und Bestätigung der Bauüberwachung bleiben mit dem geprüften Index verbunden.",
+            "Verantwortung klären",
+            "Zuständige Prüfung, Entscheidungsverantwortliche, Vertretung und Fälligkeit werden benannt.",
+            "Freigabe dokumentieren",
+            "Der Freigabenachweis kennzeichnet den zur Nutzung freigegebenen Stand und erhält die Vorgängerversion."
+          ],
+          "6": [
+            "Eine illustrative Freigabeabfolge",
+            "Vor der Entscheidung",
+            "Index A enthält die Auflage zum Wartungszugang.",
+            "Für Index B stehen die Prüfantworten noch aus.",
+            "Die fachliche Antwort muss geprüft werden.",
+            "Die Bestätigung der Bauüberwachung wird benötigt.",
+            "Die freigabeberechtigte Person muss feststehen.",
+            "Nach autorisierter Freigabe",
+            "Die Entscheidung ist dem geprüften Planstand zugeordnet.",
+            "Index B",
+            "Fachliche und bauliche Nachweise bleiben beim Stand.",
+            "Nachweise",
+            "Die Baustelle erkennt den zur Nutzung freigegebenen Index.",
+            "Freigegeben",
+            "Index A bleibt als vorheriger Planstand verfügbar.",
+            "Der Nachweis erhält Entscheidung und Zuständigkeit.",
+            "Dokumentiert"
+          ],
+          "7": [
+            "Index B im Planregister",
+            "Wartungszugang M-04 im archivierten Index A",
+            "Der zur Ausführung freigegebene Planstand"
+          ],
+          "8": [
+            "Wer darf den Planstand freigeben?",
+            "Bringen Sie einen Planstand und die offenen Unterschriften mit. Gemeinsam prüfen wir den Freigabeweg.",
+            "Freigabe besprechen"
+          ]
+        }
+      }
+    },
+    "19": {
+      "EN": {
+        "sections": {
+          "1": [
+            "AI Use in Complex Projects",
+            "Illustrative railway scenario"
+          ],
+          "2": [
+            "When approvals pause during leave",
+            "In an illustrative railway electrification project, engineers keep chasing approvals while the project lead is away. Two distinct roles address the work: a developer sets up deputy routing, while a working student keeps decisions, owners and deadlines current."
+          ],
+          "3": [
+            "Two needs, two role briefs",
+            "AI can help prepare requirements and interview questions from the work described. The project lead checks those drafts, separates the two roles and reviews evidence against each requirement before making a hiring decision.",
+            "Define the approval-routing work for the developer.",
+            "Define action tracking and records for the working student.",
+            "Check evidence against the requirements of each role.",
+            "Confirm availability and who will cover the work."
+          ],
+          "4": [
+            "The project lead reviews both appointments",
+            "The project lead refines the role requirements and examines the evidence behind each recommendation. The dashboard brings both proposed appointments into view. The accountable person makes and records each hiring decision.",
+            "Review the two role briefs"
+          ],
+          "5": [
+            "From project work to a reasoned shortlist",
+            "Use AI-supported preparation while keeping requirements, evidence and decisions visible.",
+            "Turn work into criteria",
+            "Describe the recurring task, required skills and expected handover for each role.",
+            "Prepare focused questions",
+            "Use the requirement to draft an interview question, then have the hiring team review it.",
+            "Check each recommendation",
+            "Compare evidence with the agreed criteria and keep unresolved questions visible.",
+            "Record both decisions",
+            "Review the two appointments separately and retain the reasoning behind each choice."
+          ],
+          "6": [
+            "Two roles in an illustrative hiring flow",
+            "Before the role review",
+            "Approvals stall while the project lead is on leave.",
+            "Engineers chase decisions across several records.",
+            "Deputy routing needs a defined owner.",
+            "Action tracking needs regular attention.",
+            "One broad request hides two different kinds of work.",
+            "After reviewing the scenario",
+            "The developer role has its own requirement profile.",
+            "Role 1",
+            "The working student role has a separate brief.",
+            "Role 2",
+            "Evidence can be reviewed against each requirement.",
+            "Evidence",
+            "Availability and responsibility are checked for each role.",
+            "Both hiring decisions are recorded in the dashboard.",
+            "Decision"
+          ],
+          "7": [
+            "Turn a requirement into an interview question",
+            "Review evidence for each role requirement",
+            "Review both hiring decisions in the dashboard"
+          ],
+          "8": [
+            "Which decision needs better evidence?",
+            "Bring an open decision and the records your team currently uses to make it.",
+            "Discuss decision support"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "KI in komplexen Projekten",
+            "Illustratives Bahnszenario"
+          ],
+          "2": [
+            "Wenn Freigaben während des Urlaubs liegen bleiben",
+            "In einem illustrativen Bahnelektrifizierungsprojekt verfolgen Ingenieure offene Freigaben, während die Projektleitung abwesend ist. Zwei getrennte Rollen übernehmen die Aufgaben: Eine Entwicklungskraft richtet Vertretungswege ein; eine studentische Kraft hält Entscheidungen, Zuständige und Fristen aktuell."
+          ],
+          "3": [
+            "Zwei Aufgaben, zwei Rollenprofile",
+            "KI kann Anforderungen und Interviewfragen aus den beschriebenen Aufgaben vorbereiten. Die Projektleitung prüft diese Entwürfe, grenzt beide Rollen voneinander ab und sichtet die Nachweise je Anforderung, bevor sie über eine Besetzung entscheidet.",
+            "Freigabe- und Vertretungsabläufe für die Entwicklung klären.",
+            "Aufgabenverfolgung und Registerpflege getrennt beschreiben.",
+            "Nachweise an den Anforderungen jeder Rolle prüfen.",
+            "Verfügbarkeit und Vertretung für die Aufgaben klären."
+          ],
+          "4": [
+            "Die Projektleitung prüft beide Besetzungen",
+            "Die Projektleitung präzisiert die Anforderungen und prüft die Belege hinter jeder Empfehlung. Das Dashboard führt beide vorgeschlagenen Besetzungen zusammen. Die verantwortliche Person trifft und dokumentiert jede Personalentscheidung.",
+            "Beide Rollenprofile ansehen"
+          ],
+          "5": [
+            "Vom Arbeitspaket zur begründeten Auswahl",
+            "KI unterstützt die Vorbereitung. Anforderungen, Nachweise und Entscheidungen bleiben nachvollziehbar.",
+            "Aufgaben in Kriterien übersetzen",
+            "Wiederkehrende Aufgaben, nötige Fähigkeiten und die erwartete Übergabe werden je Rolle beschrieben.",
+            "Gezielte Fragen vorbereiten",
+            "Aus der Anforderung entsteht eine Interviewfrage, die das zuständige Team vor dem Gespräch prüft.",
+            "Empfehlungen prüfen",
+            "Die Nachweise werden mit den vereinbarten Kriterien verglichen; offene Fragen bleiben sichtbar.",
+            "Beide Entscheidungen festhalten",
+            "Die Besetzungen werden getrennt geprüft und mit ihrer jeweiligen Begründung dokumentiert."
+          ],
+          "6": [
+            "Zwei Rollen im illustrativen Auswahlprozess",
+            "Vor der Rollenklärung",
+            "Freigaben bleiben während des Urlaubs liegen.",
+            "Ingenieure verfolgen Entscheidungen in mehreren Registern.",
+            "Der Vertretungsablauf braucht eine zuständige Person.",
+            "Die Aufgabenliste braucht regelmäßige Pflege.",
+            "Eine breite Anfrage vermischt zwei verschiedene Aufgaben.",
+            "Nach der Prüfung im Szenario",
+            "Die Entwicklungsrolle hat ein eigenes Anforderungsprofil.",
+            "Rolle 1",
+            "Die studentische Unterstützung erhält einen eigenen Auftrag.",
+            "Rolle 2",
+            "Nachweise lassen sich je Anforderung prüfen.",
+            "Nachweise",
+            "Verfügbarkeit und Zuständigkeit werden je Rolle geklärt.",
+            "Beide Besetzungsentscheidungen stehen im Dashboard.",
+            "Entscheidung"
+          ],
+          "7": [
+            "Aus einer Anforderung wird eine Interviewfrage",
+            "Nachweise zu jeder Rollenanforderung prüfen",
+            "Beide Besetzungen im Dashboard prüfen"
+          ],
+          "8": [
+            "Wo fehlen Entscheidungsgrundlagen?",
+            "Bringen Sie eine offene Entscheidung und die Unterlagen mit, die Ihr Team dafür nutzt.",
+            "Entscheidung besprechen"
+          ]
+        }
+      }
+    },
+    "20": {
+      "EN": {
+        "sections": {
+          "1": [
+            "Strategic Workforce Planning",
+            "Workforce Management · Demo scenario"
+          ],
+          "2": [
+            "Gateway Gardens: shared team capacity",
+            "In the Gateway Gardens demo, eight people share work across projects. The department lead compares staffing options for project leadership and reviews their projected effect on six targets. The figures describe scenarios for a decision."
+          ],
+          "3": [
+            "One role, two capacity scenarios",
+            "A new lead is modelled at 39 hours per week. The internal option assigns 16 hours to the new responsibility and leaves 23 hours on the source project. The department lead compares the assumptions before sending an option for approval.",
+            "New lead: model 39 hours per week for the role.",
+            "Internal lead: allocate 16 hours per week to the role.",
+            "Keep the remaining 23 hours visible on the source project.",
+            "Review the projected effect against the same six targets."
+          ],
+          "4": [
+            "The department lead tests the trade-off",
+            "The department lead checks available capacity, existing commitments and the assumptions behind each option. The scenario comparison supports a staffing decision; observed team results are measured separately after implementation.",
+            "Compare the staffing options"
+          ],
+          "5": [
+            "Make the staffing assumptions visible",
+            "Follow the same route from current capacity to an agreed decision and follow-up.",
+            "Set the direction",
+            "Agree the project need and the targets the staffing decision should support.",
+            "Establish the baseline",
+            "Record current capacity and commitments before adding a new allocation.",
+            "Compare the two options",
+            "Use the same targets to examine the new lead and internal lead scenarios.",
+            "Decide and check the result",
+            "Send the selected option for approval, then review the agreed indicators after implementation."
+          ],
+          "6": [
+            "Two staffing options in the demo",
+            "Option A: a new lead",
+            "Model 39 hours per week for the new role.",
+            "Define the onboarding and handover requirements.",
+            "Check availability against the required start date.",
+            "Review the projected change across six targets.",
+            "Keep the forecast separate from observed results.",
+            "Option B: an internal lead",
+            "Allocate 16 hours per week to the leadership role.",
+            "16 h/week",
+            "Retain 23 hours per week on the source project.",
+            "23 h/week",
+            "Check capacity against existing commitments.",
+            "Capacity",
+            "Review the projected effect against the same targets.",
+            "Send the selected scenario for an accountable decision.",
+            "Scenario"
+          ],
+          "7": [
+            "Current team and shared capacity",
+            "New lead: 39 hours per week",
+            "Internal lead: 16 hours; 23 remain on the source project"
+          ],
+          "8": [
+            "Which staffing options are you weighing?",
+            "Bring a role, the capacity already available and the outcome you want to achieve.",
+            "Discuss your workforce plan"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "Strategische Personalplanung",
+            "Workforce Management · Demoszenario"
+          ],
+          "2": [
+            "Gateway Gardens: gemeinsame Teamkapazität",
+            "In der Gateway-Gardens-Demo arbeiten acht Menschen projektübergreifend. Die Abteilungsleitung vergleicht Besetzungsoptionen für die Projektleitung und deren modellierten Beitrag zu sechs Zielen. Die Zahlen beschreiben Entscheidungsszenarien."
+          ],
+          "3": [
+            "Eine Rolle, zwei Kapazitätsszenarien",
+            "Eine neue Leitung wird mit 39 Wochenstunden modelliert. Die interne Variante ordnet der neuen Aufgabe 16 Stunden zu; 23 Stunden bleiben im Herkunftsprojekt. Die Abteilungsleitung prüft die Annahmen, bevor sie eine Variante zur Freigabe weitergibt.",
+            "Neue Leitung: 39 Wochenstunden für die Rolle modellieren.",
+            "Interne Leitung: der Rolle 16 Wochenstunden zuordnen.",
+            "Die verbleibenden 23 Stunden im Herkunftsprojekt zeigen.",
+            "Beide Varianten an denselben sechs Zielen prüfen."
+          ],
+          "4": [
+            "Die Abteilungsleitung prüft die Abwägung",
+            "Die Abteilungsleitung prüft verfügbare Kapazität, bestehende Zusagen und die Annahmen beider Varianten. Der Szenarienvergleich unterstützt die Personalentscheidung. Tatsächliche Teamwerte werden nach der Umsetzung gesondert gemessen.",
+            "Besetzungsvarianten vergleichen"
+          ],
+          "5": [
+            "Annahmen zur Besetzung sichtbar machen",
+            "Von der vorhandenen Kapazität über die Entscheidung bis zur späteren Überprüfung.",
+            "Die Richtung festlegen",
+            "Projektbedarf und Ziele vereinbaren, zu denen die Personalentscheidung beitragen soll.",
+            "Den Ausgangswert erfassen",
+            "Aktuelle Kapazität und bestehende Verpflichtungen vor einer neuen Zuordnung festhalten.",
+            "Beide Optionen vergleichen",
+            "Neue und interne Leitung anhand derselben Ziele und nachvollziehbarer Annahmen prüfen.",
+            "Entscheiden und nachmessen",
+            "Die gewählte Variante zur Freigabe geben und vereinbarte Indikatoren nach der Umsetzung prüfen."
+          ],
+          "6": [
+            "Zwei Besetzungsoptionen in der Demo",
+            "Option A: neue Leitung",
+            "39 Wochenstunden für die neue Rolle modellieren.",
+            "Anforderungen an Einarbeitung und Übergabe festlegen.",
+            "Verfügbarkeit mit dem nötigen Starttermin abgleichen.",
+            "Die modellierte Veränderung an sechs Zielen prüfen.",
+            "Prognose und gemessene Ergebnisse getrennt halten.",
+            "Option B: interne Leitung",
+            "Der Leitungsaufgabe 16 Wochenstunden zuordnen.",
+            "16 Std./W.",
+            "23 Wochenstunden im Herkunftsprojekt belassen.",
+            "23 Std./W.",
+            "Kapazität mit bestehenden Zusagen abgleichen.",
+            "Kapazität",
+            "Den modellierten Beitrag zu denselben Zielen prüfen.",
+            "Die gewählte Variante zur Entscheidung weitergeben.",
+            "Szenario"
+          ],
+          "7": [
+            "Aktuelles Team und gemeinsame Kapazität",
+            "Neue Leitung: 39 Wochenstunden",
+            "Interne Leitung: 16 Stunden; 23 bleiben im Herkunftsprojekt"
+          ],
+          "8": [
+            "Welche Besetzung kommt infrage?",
+            "Bringen Sie eine Rolle, die verfügbare Kapazität und das Ziel Ihrer Personalplanung mit.",
+            "Personalplanung besprechen"
+          ]
+        }
+      }
+    },
+    "21": {
+      "EN": {
+        "sections": {
+          "1": [
+            "Matching Key Components",
+            "Workforce Intelligence · Demo scenario"
+          ],
+          "2": [
+            "Protection engineering for commissioning",
+            "The UC06 commissioning example needs two full-time equivalents in protection engineering within eight weeks. Work package WP-EL-042 connects the technical requirements with candidate evidence, availability and a projected view of how the team works."
+          ],
+          "3": [
+            "A shortlist must fit the actual work",
+            "The team first checks skills, then availability and the assumptions behind the team projection. A match score describes fit against the role. A projected team indicator answers a different question and needs its own definition.",
+            "Define the technical requirements of the work package.",
+            "Check start date and available working capacity.",
+            "Review evidence against each selection criterion.",
+            "Separate role fit from the projected effect on the team."
+          ],
+          "4": [
+            "The project lead and hiring team decide",
+            "The hiring team reviews the role profile, candidate evidence and availability against the capability gap. Modelled team effects support the discussion. The accountable person records the selection and the assumptions that still need checking.",
+            "Review the matching criteria"
+          ],
+          "5": [
+            "Follow the gap through to the decision",
+            "Keep work requirements, evidence and team projections distinct.",
+            "Start with the work package",
+            "Record the required skills, capacity and timing before reviewing candidates.",
+            "Inspect the skill evidence",
+            "Compare relevant experience with the technical requirements and identify unanswered questions.",
+            "Check practical availability",
+            "Review the start date and available capacity alongside skill fit.",
+            "Examine the team scenario",
+            "Read the projected effect on the agreed team indicator separately from the candidate match score."
+          ],
+          "6": [
+            "From capability gap to reviewed shortlist",
+            "Demo starting point",
+            "The work package needs two full-time equivalents.",
+            "The required capability is needed within eight weeks.",
+            "Technical requirements need supporting evidence.",
+            "Candidate availability still needs to be checked.",
+            "The team needs agreed selection criteria.",
+            "Reviewed decision scenario",
+            "The capability gap is linked to a role profile.",
+            "Role brief",
+            "Candidate evidence is visible against the requirements.",
+            "Evidence",
+            "Availability can be checked against the required date.",
+            "Timing",
+            "The projected team effect is shown separately from role fit.",
+            "The selection record explains the recommendation.",
+            "Decision"
+          ],
+          "7": [
+            "Work package and capability gap",
+            "Matching evidence and team assumptions",
+            "Projected effect on the team dashboard"
+          ],
+          "8": [
+            "Which skills matter for this role?",
+            "Bring a role brief. We’ll review which requirements need evidence and how to assess fit.",
+            "Discuss role requirements"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "Matching Key Components",
+            "Workforce Intelligence · Demoszenario"
+          ],
+          "2": [
+            "Schutztechnik für die Inbetriebnahme",
+            "Das UC06-Beispiel zur Inbetriebnahme benötigt innerhalb von acht Wochen zwei Vollzeitäquivalente in der Schutztechnik. Arbeitspaket WP-EL-042 verbindet die fachlichen Anforderungen mit Nachweisen, Verfügbarkeit und einer modellierten Sicht auf die Zusammenarbeit im Team."
+          ],
+          "3": [
+            "Eine Auswahlliste muss zur Aufgabe passen",
+            "Das Team prüft zuerst die Fähigkeiten, dann die Verfügbarkeit und die Annahmen hinter der Teamprojektion. Der Matchwert beschreibt die Passung zur Rolle. Ein modellierter Teamindikator beantwortet eine andere Frage und braucht eine eigene Definition.",
+            "Fachliche Anforderungen des Arbeitspakets festlegen.",
+            "Starttermin und verfügbare Arbeitskapazität prüfen.",
+            "Nachweise mit jedem Auswahlkriterium abgleichen.",
+            "Rollenpassung und modellierte Teamwirkung trennen."
+          ],
+          "4": [
+            "Projektleitung und Recruitingteam entscheiden",
+            "Das Team prüft Rollenprofil, Kandidatennachweise und Verfügbarkeit anhand der Kompetenzlücke. Modellierte Teamwirkungen unterstützen das Gespräch. Die verantwortliche Person dokumentiert die Auswahl und die Annahmen, die noch geprüft werden müssen.",
+            "Matchingkriterien prüfen"
+          ],
+          "5": [
+            "Von der Kompetenzlücke zur Entscheidung",
+            "Anforderungen, Nachweise und Teamprojektionen bleiben getrennt nachvollziehbar.",
+            "Beim Arbeitspaket beginnen",
+            "Benötigte Fähigkeiten, Kapazität und Termin festhalten, bevor Kandidaten geprüft werden.",
+            "Fachliche Nachweise prüfen",
+            "Relevante Erfahrung mit den Anforderungen vergleichen und offene Fragen benennen.",
+            "Verfügbarkeit abgleichen",
+            "Starttermin und verfügbare Kapazität zusätzlich zur fachlichen Passung prüfen.",
+            "Das Teamszenario betrachten",
+            "Den modellierten Beitrag zum vereinbarten Teamindikator getrennt vom Kandidaten-Matchwert lesen."
+          ],
+          "6": [
+            "Von der Lücke zur geprüften Auswahlliste",
+            "Ausgangslage in der Demo",
+            "Das Arbeitspaket benötigt zwei Vollzeitäquivalente.",
+            "Die Fähigkeit wird innerhalb von acht Wochen gebraucht.",
+            "Fachliche Anforderungen brauchen belastbare Nachweise.",
+            "Die Verfügbarkeit der Kandidaten ist noch zu prüfen.",
+            "Das Team braucht vereinbarte Auswahlkriterien.",
+            "Geprüftes Entscheidungsszenario",
+            "Die Kompetenzlücke ist mit einem Rollenprofil verbunden.",
+            "Rollenprofil",
+            "Nachweise stehen den jeweiligen Anforderungen gegenüber.",
+            "Nachweise",
+            "Verfügbarkeit lässt sich mit dem nötigen Termin abgleichen.",
+            "Termin",
+            "Die modellierte Teamwirkung steht getrennt neben der Passung.",
+            "Der Auswahlvermerk erklärt die Empfehlung.",
+            "Entscheidung"
+          ],
+          "7": [
+            "Arbeitspaket und Kompetenzlücke",
+            "Matchingnachweise und Teamannahmen",
+            "Modellierte Wirkung im Teamdashboard"
+          ],
+          "8": [
+            "Was muss die Fachkraft können?",
+            "Bringen Sie ein Rollenprofil mit. Gemeinsam klären wir, welche Anforderungen belegt werden müssen.",
+            "Rollenprofil besprechen"
+          ]
+        }
+      }
+    },
+    "23": {
+      "EN": {
+        "sections": {
+          "1": [
+            "Project & Workflow Performance",
+            "Business Impact · Measurement method"
+          ],
+          "2": [
+            "Start with a comparable package",
+            "Choose a recurring drawing or submission package and agree what counts as complete receipt, review and release. Record a baseline before changing the process. Compare equivalent package types over comparable periods."
+          ],
+          "3": [
+            "Define the measure before changing the process",
+            "Waiting for release and preparing a submission describe different kinds of time. Keep their definitions separate. A useful comparison also records the package type, review outcome and exceptions that could explain a change.",
+            "Define complete receipt and authorised release.",
+            "Record package type, revision, owner and return reasons.",
+            "Separate handling effort from elapsed waiting time.",
+            "Agree the period, eligible sample and exceptions."
+          ],
+          "4": [
+            "Agree a target and a measurement owner",
+            "The process owner validates the baseline and agrees a target before the pilot. Decide when to repeat the measurement, which packages are comparable and who will review the result and the next action.",
+            "Discuss your baseline"
+          ],
+          "5": [
+            "Four measures with clear definitions",
+            "Use consistent records to assess time, cost, quality and recurring problems.",
+            "Release-cycle time",
+            "Use the median time from complete receipt to release. Compare equivalent package types over comparable periods.",
+            "Preparation cost and ROI",
+            "Value logged handling hours at the agreed loaded rate. For ROI, divide verified monetary benefit minus implementation and operating costs by those same costs, using one period.",
+            "First-review quality",
+            "Divide packages accepted on first review by all reviewed packages. Record the reason for return and the revision.",
+            "Recurring return reasons",
+            "Count repeat return reasons per 100 comparable packages before and after a template change."
+          ],
+          "6": [
+            "Compare baseline and follow-up",
+            "Baseline",
+            "Define the eligible packages and measurement period.",
+            "Record the median time from complete receipt to release.",
+            "Log handling hours and the agreed loaded rate.",
+            "Record first-review acceptance and return reasons.",
+            "Document adoption, exceptions and data sources.",
+            "Follow-up",
+            "Repeat the definitions with comparable packages.",
+            "Same scope",
+            "Show observed values with dates and sample sizes.",
+            "Observed",
+            "Separate released capacity from evidenced cash savings.",
+            "Verified",
+            "Compare the result with the target and agree the next action.",
+            "Use verified benefits and costs from the same period for ROI.",
+            "Same period"
+          ],
+          "7": [
+            "Complete receipt and release timestamps",
+            "First-review outcomes and return reasons",
+            "Observed results with a sample and comparison period"
+          ],
+          "8": [
+            "Connect process measures with staffing decisions",
+            "The people behind delivery",
+            "Business Impact",
+            "Workforce & Matching Performance",
+            "Define role, capacity and team measures before comparing staffing options.",
+            "Explore workforce measures"
+          ],
+          "9": [
+            "What can your team measure today?",
+            "Bring one recurring task and the records needed to establish its baseline.",
+            "Discuss your baseline"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "Projekt- und Workflowleistung",
+            "Business Impact · Messmethode"
+          ],
+          "2": [
+            "Mit einem vergleichbaren Vorgang beginnen",
+            "Wählen Sie einen wiederkehrenden Plansatz oder eine Einreichung. Legen Sie vollständigen Eingang, Prüfung und Freigabe fest. Erfassen Sie vor der Änderung einen Ausgangswert und vergleichen Sie gleichartige Vorgänge in vergleichbaren Zeiträumen."
+          ],
+          "3": [
+            "Die Messgröße vor der Änderung festlegen",
+            "Die Wartezeit bis zur Freigabe und der Aufwand für die Vorbereitung beschreiben unterschiedliche Zeiten. Halten Sie beide Definitionen getrennt. Zur Bewertung gehören außerdem Vorgangsart, Prüfergebnis und Ausnahmen, die eine Veränderung erklären könnten.",
+            "Vollständigen Eingang und autorisierte Freigabe definieren.",
+            "Vorgangsart, Index, Zuständige und Rückgabegründe erfassen.",
+            "Bearbeitungsaufwand und verstrichene Wartezeit trennen.",
+            "Zeitraum, geeignete Stichprobe und Ausnahmen festlegen."
+          ],
+          "4": [
+            "Ziel und Messverantwortung vereinbaren",
+            "Die Prozessverantwortlichen prüfen den Ausgangswert und vereinbaren vor dem Pilot ein Ziel. Sie legen Messzeitpunkt, vergleichbare Vorgänge und die Person fest, die das Ergebnis bewertet und den nächsten Schritt entscheidet.",
+            "Ausgangswert besprechen"
+          ],
+          "5": [
+            "Vier Messgrößen mit klaren Definitionen",
+            "Einheitliche Aufzeichnungen machen Zeit, Kosten, Qualität und wiederkehrende Probleme prüfbar.",
+            "Zeit bis zur Freigabe",
+            "Median aus Freigabezeitpunkt minus vollständigem Eingang. Vorgänge gleicher Art in vergleichbaren Zeiträumen gegenüberstellen.",
+            "Vorbereitungsaufwand und ROI",
+            "Erfasste Stunden mit dem vereinbarten Vollkostensatz bewerten. Für den ROI den belegten monetären Nutzen abzüglich Einführungs- und Betriebskosten durch dieselben Kosten teilen; der Zeitraum bleibt gleich.",
+            "Qualität der ersten Prüfung",
+            "Beim ersten Prüflauf akzeptierte Pakete durch alle geprüften Pakete teilen. Rückgabegrund und Revision festhalten.",
+            "Wiederkehrende Rückgabegründe",
+            "Wiederkehrende Rückgabegründe je 100 vergleichbare Pakete vor und nach Anpassung der Vorlage erfassen."
+          ],
+          "6": [
+            "Ausgangswert und Nachmessung vergleichen",
+            "Ausgangswert",
+            "Geeignete Vorgänge und Messzeitraum festlegen.",
+            "Die mittlere Freigabezeit als Median erfassen.",
+            "Bearbeitungsstunden und vereinbarten Vollkostensatz erfassen.",
+            "Erstprüfungsquote und Rückgabegründe festhalten.",
+            "Nutzung, Ausnahmen und Datenquellen dokumentieren.",
+            "Nachmessung",
+            "Gleiche Definitionen auf vergleichbare Vorgänge anwenden.",
+            "Gleicher Umfang",
+            "Messwerte mit Datum und Stichprobengröße zeigen.",
+            "Gemessen",
+            "Freie Kapazität von belegter finanzieller Einsparung trennen.",
+            "Belegt",
+            "Ergebnis mit dem Ziel vergleichen und den nächsten Schritt klären.",
+            "Für den ROI belegten Nutzen und Kosten desselben Zeitraums nutzen.",
+            "Gleicher Zeitraum"
+          ],
+          "7": [
+            "Zeitpunkte von vollständigem Eingang und Freigabe",
+            "Erstprüfungen und dokumentierte Rückgabegründe",
+            "Messwerte mit Stichprobe und Vergleichszeitraum"
+          ],
+          "8": [
+            "Prozessmessung und Personalentscheidung verbinden",
+            "Die Menschen hinter der Umsetzung",
+            "Business Impact",
+            "Personal- und Matchingleistung",
+            "Rollen-, Kapazitäts- und Teamgrößen definieren, bevor Besetzungsoptionen verglichen werden.",
+            "Personalmessung ansehen"
+          ],
+          "9": [
+            "Was kann Ihr Team heute messen?",
+            "Bringen Sie einen wiederkehrenden Vorgang und die Unterlagen für seinen Ausgangswert mit.",
+            "Ausgangswert besprechen"
+          ]
+        }
+      }
+    },
+    "24": {
+      "EN": {
+        "sections": {
+          "1": [
+            "Workforce & Matching Performance",
+            "Business Impact · Measurement method"
+          ],
+          "2": [
+            "Start with the work and the team",
+            "Define the work package, required skills and capacity before comparing staffing options. Agree a North Star and calibrate the current values. Targets, modelled scenarios and observed results each need a clear definition and date."
+          ],
+          "3": [
+            "Keep different measures separate",
+            "A candidate match score describes fit against role requirements. A change in one Ways of Working dimension and the overall team barometer are different measures. Read each against its own baseline, target and method.",
+            "Define the role criteria and the evidence required.",
+            "Confirm available capacity, commitments and timing.",
+            "Identify projected values as scenario assumptions.",
+            "Date observed values and record the measurement method."
+          ],
+          "4": [
+            "Agree the decision and its owner",
+            "The project or department lead validates the assumptions and compares the available options. Agree which indicator will be checked after placement, when the review will happen and who decides whether the approach needs to change.",
+            "Discuss matching criteria"
+          ],
+          "5": [
+            "Measure what the decision can change",
+            "Agree indicators for efficiency, agility, learning and development, diversity, employee satisfaction and ESG.",
+            "Role fit",
+            "Review evidence against the agreed technical and role criteria. Keep the candidate match score separate from the team projection.",
+            "Available capacity",
+            "Record working hours, existing commitments and the earliest available start date before assigning work.",
+            "The team scenario",
+            "Show baseline, target and projected value separately for each agreed dimension, with the assumptions and date.",
+            "Observed follow-up",
+            "Remeasure the agreed team indicator after placement. Record the date, method and conditions before interpreting a change."
+          ],
+          "6": [
+            "From baseline to observed follow-up",
+            "Before the staffing decision",
+            "Define the work package and required skills.",
+            "Record current capacity and existing commitments.",
+            "Calibrate current values against the agreed targets.",
+            "Agree criteria, weights and evidence sources.",
+            "Name the decision owner and the review date.",
+            "After the agreed review period",
+            "Check actual role coverage and available working hours.",
+            "Observed",
+            "Remeasure the agreed team indicator with the same method.",
+            "Same method",
+            "Compare the baseline, target and dated observed result.",
+            "Comparable",
+            "Keep the modelled scenario separate from what was observed.",
+            "Agree whether to adjust, extend or stop the measure.",
+            "Follow-up"
+          ],
+          "7": [
+            "Work package, skills and capacity gap",
+            "Staffing scenarios and their assumptions",
+            "Dated follow-up against the agreed target"
+          ],
+          "8": [
+            "Connect people with project delivery",
+            "Review the project measures",
+            "Business Impact",
+            "Project & Workflow Performance",
+            "Track release cycles, preparation effort and first-review quality using comparable package definitions.",
+            "Explore project measures"
+          ],
+          "9": [
+            "Which workforce decision needs a baseline?",
+            "Bring a role, the available capacity and the team indicator you want to understand.",
+            "Discuss workforce measures"
+          ]
+        }
+      },
+      "DE": {
+        "sections": {
+          "1": [
+            "Personal- und Matchingleistung",
+            "Business Impact · Messmethode"
+          ],
+          "2": [
+            "Bei Aufgabe und Team beginnen",
+            "Definieren Sie Arbeitspaket, Fähigkeiten und Kapazitätsbedarf vor dem Vergleich von Besetzungsoptionen. Vereinbaren Sie ein gemeinsames Zielbild und prüfen Sie die Ausgangswerte. Ziel, modelliertes Szenario und gemessenes Ergebnis brauchen jeweils Definition und Datum."
+          ],
+          "3": [
+            "Unterschiedliche Messgrößen getrennt lesen",
+            "Ein Kandidaten-Matchwert beschreibt die Passung zu den Rollenanforderungen. Eine Veränderung in einer einzelnen Ways-of-Working-Dimension und das gesamte Teambarometer sind andere Größen. Jede wird anhand ihres eigenen Ausgangswerts, Ziels und Verfahrens bewertet.",
+            "Rollenkriterien und erforderliche Nachweise festlegen.",
+            "Verfügbare Kapazität, Zusagen und Termine prüfen.",
+            "Prognosen als Annahmen eines Szenarios kennzeichnen.",
+            "Messwerte datieren und das Messverfahren dokumentieren."
+          ],
+          "4": [
+            "Entscheidung und Verantwortung klären",
+            "Projekt- oder Abteilungsleitung prüft die Annahmen und vergleicht verfügbare Optionen. Gemeinsam legen Sie fest, welcher Indikator nach der Besetzung geprüft wird, wann die Überprüfung stattfindet und wer über eine Anpassung entscheidet.",
+            "Matchingkriterien besprechen"
+          ],
+          "5": [
+            "Messen, was die Entscheidung verändern kann",
+            "Indikatoren für Effizienz, Agilität, Lernen und Entwicklung, Vielfalt, Mitarbeiterzufriedenheit und ESG vereinbaren.",
+            "Passung zur Rolle",
+            "Nachweise anhand der vereinbarten fachlichen und rollenspezifischen Kriterien prüfen. Kandidaten-Matchwert und Teamprojektion getrennt halten.",
+            "Verfügbare Kapazität",
+            "Arbeitsstunden, bestehende Verpflichtungen und den frühesten Starttermin vor einer neuen Zuordnung erfassen.",
+            "Das Teamszenario",
+            "Ausgangswert, Ziel und modellierten Wert je Dimension getrennt zeigen, mit Annahmen und Datum.",
+            "Tatsächliche Nachmessung",
+            "Den vereinbarten Teamindikator nach der Besetzung erneut messen. Datum, Methode und Bedingungen vor der Bewertung festhalten."
+          ],
+          "6": [
+            "Vom Ausgangswert zur tatsächlichen Nachmessung",
+            "Vor der Personalentscheidung",
+            "Arbeitspaket und erforderliche Fähigkeiten definieren.",
+            "Aktuelle Kapazität und bestehende Zusagen erfassen.",
+            "Ausgangswerte anhand der vereinbarten Ziele prüfen.",
+            "Kriterien, Gewichtungen und Nachweisquellen vereinbaren.",
+            "Entscheidungsverantwortliche und Prüftermin benennen.",
+            "Nach dem vereinbarten Prüfzeitraum",
+            "Tatsächliche Rollenabdeckung und verfügbare Stunden prüfen.",
+            "Gemessen",
+            "Den vereinbarten Teamindikator mit gleicher Methode messen.",
+            "Gleiche Methode",
+            "Ausgangswert, Ziel und datiertes Ergebnis vergleichen.",
+            "Vergleichbar",
+            "Modelliertes Szenario und Beobachtung getrennt darstellen.",
+            "Über Anpassung, Erweiterung oder Beendigung entscheiden.",
+            "Nachprüfung"
+          ],
+          "7": [
+            "Arbeitspaket, Fähigkeiten und Kapazitätslücke",
+            "Besetzungsszenarien mit ihren Annahmen",
+            "Datierte Nachmessung am vereinbarten Ziel"
+          ],
+          "8": [
+            "Personal und Projektumsetzung verbinden",
+            "Die Projektmessgrößen prüfen",
+            "Business Impact",
+            "Projekt- und Workflowleistung",
+            "Freigabezeiten, Vorbereitungsaufwand und Erstprüfungsqualität an vergleichbaren Vorgängen erfassen.",
+            "Projektmessung ansehen"
+          ],
+          "9": [
+            "Welche Personalentscheidung braucht Messwerte?",
+            "Bringen Sie eine Rolle, die verfügbare Kapazität und den Teamindikator mit, den Sie verstehen möchten.",
+            "Personalmessung besprechen"
+          ]
+        }
+      }
+    }
+  }
+}

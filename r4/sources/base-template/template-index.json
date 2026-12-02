@@ -1,0 +1,1956 @@
+{
+  "home": [
+    {
+      "slug": "home",
+      "route": "/",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/home/local-static.html",
+      "h1": [
+        "The Higherd Way"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "The Higherd Way",
+          "xpath": "/html/body/main/div/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "See Higherd in action",
+          "xpath": "/html/body/main/div/section[2]",
+          "class": "relative overflow-hidden bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/div/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "High stakes. Low drama. Meet Vitena AI.",
+          "xpath": "/html/body/main/div/section[4]",
+          "class": "relative overflow-hidden lg:min-h-145"
+        },
+        {
+          "index": 5,
+          "label": "Explore Intelligent Solutions.",
+          "xpath": "/html/body/main/div/section[5]",
+          "class": "relative overflow-hidden py-20 sm:py-24"
+        },
+        {
+          "index": 6,
+          "label": "Section 6",
+          "xpath": "/html/body/main/div/section[6]",
+          "class": "overflow-hidden bg-white py-12 sm:py-16 md:py-20"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/div/section[1]/div/h1",
+          "tag": "h1",
+          "text": "The Higherd Way",
+          "class": "text-center text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl"
+        },
+        {
+          "xpath": "/html/body/main/div/section[2]/div[2]/header/h2",
+          "tag": "h2",
+          "text": "See Higherd in action",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/div/section[2]/div[2]/div[2]/div/div/div/div/div/h3",
+          "tag": "h3",
+          "text": "Home",
+          "class": "mt-1 text-xl font-bold text-slate-900"
+        },
+        {
+          "xpath": "/html/body/main/div/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/div/section[4]/div[8]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "High stakes. Low drama. Meet Vitena AI.",
+          "class": "playfair_display_20baa117-module__m9wcrG__className mt-6 text-4xl font-semibold leading-[1.12] tracking-tight text-[#1a2b4b] sm:text-5xl lg:text-[3.25rem] lg:leading-[1.08]"
+        },
+        {
+          "xpath": "/html/body/main/div/section[5]/div[2]/header/h2",
+          "tag": "h2",
+          "text": "Explore Intelligent Solutions.",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/div/section[5]/div[2]/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Book your demo",
+          "class": "mt-5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/div/section[5]/div[2]/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Take toour",
+          "class": "mt-5 text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl"
+        }
+      ],
+      "main_text_slots": 77,
+      "main_image_slots": 29
+    }
+  ],
+  "hub": [
+    {
+      "slug": "higherd-way",
+      "route": "/higherd-way",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/higherd-way/local-static.html",
+      "h1": [
+        "The Higherd Way"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "The Higherd Way",
+          "xpath": "/html/body/main/section",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/section/div/header/h1",
+          "tag": "h1",
+          "text": "The Higherd Way",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[1]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Project Controls",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[2]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Decision Workflow",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[3]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Workflow Automation",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[4]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "System Integration",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[5]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Engineering Recruiting",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[6]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Talent Matching",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[7]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Digital Construction Management",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[8]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Digital Teams as Service",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        }
+      ],
+      "main_text_slots": 18,
+      "main_image_slots": 8
+    },
+    {
+      "slug": "our-work",
+      "route": "/our-work",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/our-work/local-static.html",
+      "h1": [
+        "From our work"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "From our work",
+          "xpath": "/html/body/main/section",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/section/div/header/h1",
+          "tag": "h1",
+          "text": "From our work",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Signature and Plan Process Management",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        }
+      ],
+      "main_text_slots": 4,
+      "main_image_slots": 1
+    },
+    {
+      "slug": "business-impact",
+      "route": "/business-impact",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/business-impact/local-static.html",
+      "h1": [
+        "Business impact"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Business impact",
+          "xpath": "/html/body/main/section",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/section/div/header/h1",
+          "tag": "h1",
+          "text": "Business impact",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[1]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Project & Workflow Performance",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        },
+        {
+          "xpath": "/html/body/main/section/div/ul/li[2]/a/div[2]/h2",
+          "tag": "h2",
+          "text": "Workforce & Matching Performance",
+          "class": "mt-3 text-lg font-bold leading-snug text-white sm:text-xl"
+        }
+      ],
+      "main_text_slots": 6,
+      "main_image_slots": 2
+    }
+  ],
+  "service": [
+    {
+      "slug": "project-controls",
+      "route": "/higherd-way/project-controls",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/project-controls/local-static.html",
+      "h1": [
+        "Project Controls"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Project Controls",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "The Higherd approach",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Why Project Controls?",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Act with confidence using live project controls, grounded in delivery data across your portfolio.",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 6,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 7,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 8,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[8]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Project Controls",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "The Higherd approach",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Why Project Controls?",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Act with confidence using live project controls, grounded in delivery data across your portfolio.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Start quickly with ready-to-go workflow templates, built for construction and project teams.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Tap into a library of configurable controls, or customise workflows for complete flexibility.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Decision Workflow",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 32,
+      "main_image_slots": 21
+    },
+    {
+      "slug": "decision-workflows",
+      "route": "/higherd-way/decision-workflow",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/decision-workflows/local-static.html",
+      "h1": [
+        "Decision Workflow"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Decision Workflow",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "The Higherd approach",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Why Decision Workflow?",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Act with confidence using live project controls, grounded in delivery data across your portfolio.",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 6,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 7,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 8,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[8]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Decision Workflow",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "The Higherd approach",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Why Decision Workflow?",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Act with confidence using live project controls, grounded in delivery data across your portfolio.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Start quickly with ready-to-go workflow templates, built for construction and project teams.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Tap into a library of configurable controls, or customise workflows for complete flexibility.",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Project Controls",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 32,
+      "main_image_slots": 21
+    }
+  ],
+  "business-hub": [
+    {
+      "slug": "project-management",
+      "route": "/solution-category/hpm",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/project-management/local-static.html",
+      "h1": [
+        "Higherd Project Management"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Higherd Project Management",
+          "xpath": "/html/body/main/article/section",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section/div/header/h1",
+          "tag": "h1",
+          "text": "Higherd Project Management",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[1]/article/h2",
+          "tag": "h2",
+          "text": "Digital Construction Management",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[2]/article/h2",
+          "tag": "h2",
+          "text": "BIM & Plan Management",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 3,
+      "main_image_slots": 2
+    },
+    {
+      "slug": "project-intelligence",
+      "route": "/solution-category/hpi",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/project-intelligence/local-static.html",
+      "h1": [
+        "Higherd Project Intelligence"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Higherd Project Intelligence",
+          "xpath": "/html/body/main/article/section",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section/div/header/h1",
+          "tag": "h1",
+          "text": "Higherd Project Intelligence",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[1]/article/h2",
+          "tag": "h2",
+          "text": "Workflow Automation",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[2]/article/h2",
+          "tag": "h2",
+          "text": "Connected Project Systems",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 3,
+      "main_image_slots": 2
+    },
+    {
+      "slug": "workforce-management",
+      "route": "/solution-category/hwm",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/workforce-management/local-static.html",
+      "h1": [
+        "Higherd Workforce Management"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Higherd Workforce Management",
+          "xpath": "/html/body/main/article/section",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section/div/header/h1",
+          "tag": "h1",
+          "text": "Higherd Workforce Management",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[1]/article/h2",
+          "tag": "h2",
+          "text": "Engineering Recruiting & Headhunting",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a[2]/article/h2",
+          "tag": "h2",
+          "text": "Digital Teams as a Service",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 3,
+      "main_image_slots": 2
+    },
+    {
+      "slug": "workforce-intelligence",
+      "route": "/solution-category/hwi",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/workforce-intelligence/local-static.html",
+      "h1": [
+        "Higherd Workforce Intelligence"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Higherd Workforce Intelligence",
+          "xpath": "/html/body/main/article/section",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section/div/header/h1",
+          "tag": "h1",
+          "text": "Higherd Workforce Intelligence",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section/div/div/a/article/h2",
+          "tag": "h2",
+          "text": "Talent Matching Platform",
+          "class": "mt-4 text-xl font-bold leading-snug text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 2,
+      "main_image_slots": 1
+    }
+  ],
+  "solution": [
+    {
+      "slug": "digital-construction-management",
+      "route": "/solution/digital-construction-management",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/digital-construction-management/local-static.html",
+      "h1": [
+        "Digital Construction Management"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Digital Construction Management",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Digital Construction Management",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "BIM & Plan Management",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 37,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "bim-plan-management",
+      "route": "/solution/bim-plan-management",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/bim-plan-management/local-static.html",
+      "h1": [
+        "BIM & Plan Management"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "BIM & Plan Management",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "BIM & Plan Management",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Digital Construction Management",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 41,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "workflow-automation",
+      "route": "/solution/workflow-automation",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/workflow-automation/local-static.html",
+      "h1": [
+        "Workflow Automation"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Workflow Automation",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Workflow Automation",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Connected Project Systems",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 39,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "connected-project-systems",
+      "route": "/solution/connected-project-systems",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/connected-project-systems/local-static.html",
+      "h1": [
+        "Connected Project Systems"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Connected Project Systems",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Connected Project Systems",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Workflow Automation",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 35,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "engineering-recruiting",
+      "route": "/solution/engineering-recruiting-and-headhunting",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/engineering-recruiting/local-static.html",
+      "h1": [
+        "Engineering Recruiting & Headhunting"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Engineering Recruiting & Headhunting",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Engineering Recruiting & Headhunting",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Digital Teams as a Service",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 35,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "digital-teams",
+      "route": "/solution/digital-teams-as-a-service",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/digital-teams/local-static.html",
+      "h1": [
+        "Digital Teams as a Service"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Digital Teams as a Service",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Digital Teams as a Service",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Engineering Recruiting & Headhunting",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 35,
+      "main_image_slots": 23
+    },
+    {
+      "slug": "talent-matching",
+      "route": "/solution/talent-matching-platform",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/talent-matching/local-static.html",
+      "h1": [
+        "Talent Matching Platform"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Talent Matching Platform",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "Lorem Ipsum dolor sit amet gerit",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "Digital Solutions for smart people",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-slate-50 py-20 sm:py-24"
+        },
+        {
+          "index": 4,
+          "label": "Screenshot 1",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 6,
+          "label": "Our Clients",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "bg-white py-20 sm:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Talent Matching Platform",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Lorem Ipsum dolor sit amet gerit",
+          "class": "text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem]"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/header/h2",
+          "tag": "h2",
+          "text": "Digital Solutions for smart people",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/div/article/h3",
+          "tag": "h3",
+          "text": "Screenshot 1",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 max-w-3xl text-2xl sm:text-3xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[1]/h3",
+          "tag": "h3",
+          "text": "Screenshot 2",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div/div/article[2]/h3",
+          "tag": "h3",
+          "text": "Screenshot 3",
+          "class": "mt-3 font-bold tracking-tight text-slate-900 text-xl sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Workflow Automation",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Our Clients",
+          "class": "mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[7]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 35,
+      "main_image_slots": 23
+    }
+  ],
+  "case": [
+    {
+      "slug": "signature-plan-process",
+      "route": "/our-work/signature-and-plan-process-management",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/signature-plan-process/local-static.html",
+      "h1": [
+        "Signature and Plan Process Management"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Signature and Plan Process Management",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "The project environment",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "The challenge",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 4,
+          "label": "This is the heading for the role spot",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "relative overflow-hidden bg-[#f5f5f7] py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Higherd Solutions",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 6,
+          "label": "The Higherd business impact",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Section 7",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8"
+        },
+        {
+          "index": 8,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[8]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Signature and Plan Process Management",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "The project environment",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/div[2]/h2",
+          "tag": "h2",
+          "text": "The challenge",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div[3]/div[1]/h2",
+          "tag": "h2",
+          "text": "This is the heading for the role spot",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/h2",
+          "tag": "h2",
+          "text": "Higherd Solutions",
+          "class": "mx-auto max-w-4xl text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[1]/h3",
+          "tag": "h3",
+          "text": "Create an excellent project experience from day one",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[2]/h3",
+          "tag": "h3",
+          "text": "One system to manage your entire workforce",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[3]/h3",
+          "tag": "h3",
+          "text": "Real-time visibility across every project",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[4]/h3",
+          "tag": "h3",
+          "text": "Intelligent automation for approvals and workflows",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/h2",
+          "tag": "h2",
+          "text": "The Higherd business impact",
+          "class": "text-center text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[1]/h3",
+          "tag": "h3",
+          "text": "Before Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[2]/h3",
+          "tag": "h3",
+          "text": "After Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 46,
+      "main_image_slots": 6
+    }
+  ],
+  "article": [
+    {
+      "slug": "project-workflow-performance",
+      "route": "/business-impact/project-and-workflow-performance",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/project-workflow-performance/local-static.html",
+      "h1": [
+        "Project & Workflow Performance"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Project & Workflow Performance",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "The project environment",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "The challenge",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 4,
+          "label": "This is the heading for the role spot",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "relative overflow-hidden bg-[#f5f5f7] py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Higherd Solutions",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 6,
+          "label": "The Higherd business impact",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Section 7",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8"
+        },
+        {
+          "index": 8,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[8]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 9,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[9]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Project & Workflow Performance",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "The project environment",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/div[2]/h2",
+          "tag": "h2",
+          "text": "The challenge",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div[3]/div[1]/h2",
+          "tag": "h2",
+          "text": "This is the heading for the role spot",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/h2",
+          "tag": "h2",
+          "text": "Higherd Solutions",
+          "class": "mx-auto max-w-4xl text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[1]/h3",
+          "tag": "h3",
+          "text": "Create an excellent project experience from day one",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[2]/h3",
+          "tag": "h3",
+          "text": "One system to manage your entire workforce",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[3]/h3",
+          "tag": "h3",
+          "text": "Real-time visibility across every project",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[4]/h3",
+          "tag": "h3",
+          "text": "Intelligent automation for approvals and workflows",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/h2",
+          "tag": "h2",
+          "text": "The Higherd business impact",
+          "class": "text-center text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[1]/h3",
+          "tag": "h3",
+          "text": "Before Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[2]/h3",
+          "tag": "h3",
+          "text": "After Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Workforce & Matching Performance",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[9]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 52,
+      "main_image_slots": 6
+    },
+    {
+      "slug": "workforce-matching-performance",
+      "route": "/business-impact/workforce-and-matching-performance",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/workforce-matching-performance/local-static.html",
+      "h1": [
+        "Workforce & Matching Performance"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Workforce & Matching Performance",
+          "xpath": "/html/body/main/article/section[1]",
+          "class": "relative overflow-hidden bg-[#f5f5f7]"
+        },
+        {
+          "index": 2,
+          "label": "The project environment",
+          "xpath": "/html/body/main/article/section[2]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 3,
+          "label": "The challenge",
+          "xpath": "/html/body/main/article/section[3]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 4,
+          "label": "This is the heading for the role spot",
+          "xpath": "/html/body/main/article/section[4]",
+          "class": "relative overflow-hidden bg-[#f5f5f7] py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 5,
+          "label": "Higherd Solutions",
+          "xpath": "/html/body/main/article/section[5]",
+          "class": "bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 6,
+          "label": "The Higherd business impact",
+          "xpath": "/html/body/main/article/section[6]",
+          "class": "relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+        },
+        {
+          "index": 7,
+          "label": "Section 7",
+          "xpath": "/html/body/main/article/section[7]",
+          "class": "mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8"
+        },
+        {
+          "index": 8,
+          "label": "Check it out...",
+          "xpath": "/html/body/main/article/section[8]",
+          "class": "relative overflow-hidden py-16 sm:py-20"
+        },
+        {
+          "index": 9,
+          "label": "Take control of your workflow.",
+          "xpath": "/html/body/main/article/section[9]",
+          "class": "w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/article/section[1]/div[2]/header/h1",
+          "tag": "h1",
+          "text": "Workforce & Matching Performance",
+          "class": "text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[2]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "The project environment",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[3]/div/div[2]/h2",
+          "tag": "h2",
+          "text": "The challenge",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[4]/div[3]/div[1]/h2",
+          "tag": "h2",
+          "text": "This is the heading for the role spot",
+          "class": "mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/h2",
+          "tag": "h2",
+          "text": "Higherd Solutions",
+          "class": "mx-auto max-w-4xl text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[1]/h3",
+          "tag": "h3",
+          "text": "Create an excellent project experience from day one",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[2]/h3",
+          "tag": "h3",
+          "text": "One system to manage your entire workforce",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[3]/h3",
+          "tag": "h3",
+          "text": "Real-time visibility across every project",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[5]/div/ul/li[4]/h3",
+          "tag": "h3",
+          "text": "Intelligent automation for approvals and workflows",
+          "class": "mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/h2",
+          "tag": "h2",
+          "text": "The Higherd business impact",
+          "class": "text-center text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[1]/h3",
+          "tag": "h3",
+          "text": "Before Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[6]/div[2]/div/div/div[2]/h3",
+          "tag": "h3",
+          "text": "After Higherd",
+          "class": "text-xl font-bold text-slate-900 sm:text-2xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div[2]/div[1]/h2",
+          "tag": "h2",
+          "text": "Check it out...",
+          "class": "mt-3 text-2xl font-bold tracking-tight text-slate-900 sm:text-2xl flex items-center gap-2"
+        },
+        {
+          "xpath": "/html/body/main/article/section[8]/div[2]/div[2]/h3",
+          "tag": "h3",
+          "text": "Project & Workflow Performance",
+          "class": "mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl"
+        },
+        {
+          "xpath": "/html/body/main/article/section[9]/div/div[1]/h2",
+          "tag": "h2",
+          "text": "Take control of your workflow.",
+          "class": "text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl"
+        }
+      ],
+      "main_text_slots": 52,
+      "main_image_slots": 6
+    }
+  ],
+  "contact": [
+    {
+      "slug": "contact",
+      "route": "/contact",
+      "local_static_html": "/workspace/scratch/1bbf4bea68cf/full-website/reference/contact/local-static.html",
+      "h1": [
+        "Contact our sales team"
+      ],
+      "sections": [
+        {
+          "index": 1,
+          "label": "Contact our sales team",
+          "xpath": "/html/body/main/section",
+          "class": "relative overflow-hidden bg-[#f7f4fd]"
+        }
+      ],
+      "heading_outline": [
+        {
+          "xpath": "/html/body/main/section/div[2]/div/div[1]/h1",
+          "tag": "h1",
+          "text": "Contact our sales team",
+          "class": "text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+        }
+      ],
+      "main_text_slots": 31,
+      "main_image_slots": 16
+    }
+  ]
+}

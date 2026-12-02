@@ -1,0 +1,338 @@
+[
+  {
+    "file": "revision4/aligned-copy.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/aligned-copy.json",
+    "bytes": 101904,
+    "sha256": "609bb065e88a7e6acf326adab3523f8a8644e560592a4af6b10ffccef488b34f"
+  },
+  {
+    "file": "revision4/background-removal-report.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/background-removal-report.json",
+    "bytes": 23741,
+    "sha256": "186a72ffbae206abdac3e0880624b0e055c8cfccd86cfc0cda7a214e885538e1"
+  },
+  {
+    "file": "revision4/build-report.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/build-report.json",
+    "bytes": 18841,
+    "sha256": "7254e356620565ce76e1e741af2826a13ea0938ead4073cc959a171acec31353"
+  },
+  {
+    "file": "revision4/detail-case-links.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/detail-case-links.json",
+    "bytes": 4357,
+    "sha256": "2a7a1e2e88ec3413f796fab8e62fb5d865864dd34fdfd82897d3b4c40a5590bc"
+  },
+  {
+    "file": "revision4/detail-case-provenance.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/detail-case-provenance.json",
+    "bytes": 336982,
+    "sha256": "1eb5f31f75ac3de9aeac3300c83263f59569d99e55d227d4325aa699dee83276"
+  },
+  {
+    "file": "revision4/detail-case-slots.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/detail-case-slots.json",
+    "bytes": 89870,
+    "sha256": "327839b4e3a2567cfb2e3a6b1a2c9bcc0dedf6c073c4a61f0d0deba006ff2986"
+  },
+  {
+    "file": "revision4/frontend-image-rules-report.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/frontend-image-rules-report.md",
+    "bytes": 8447,
+    "sha256": "0a05b435595dd76af6c8a2a5f71d828400b8f16fdbf53ed07732c56874f44b43"
+  },
+  {
+    "file": "revision4/frontend-image-rules.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/frontend-image-rules.json",
+    "bytes": 19595,
+    "sha256": "45cfe796eb1db9e019b85be5c350ddc14d97e4687119f138a61cab4b2eb1ad55"
+  },
+  {
+    "file": "revision4/image-plan.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/image-plan.json",
+    "bytes": 81962,
+    "sha256": "a72c9d527080d7673d322c5774a561cf13d2a3d7468ee9961606922accfca391"
+  },
+  {
+    "file": "revision4/image-usage-audit.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/image-usage-audit.json",
+    "bytes": 715086,
+    "sha256": "78949cd9221e19cfa1ffd242d1fe9b1ac11c77d721ab27bdd4d2a399b9efa959"
+  },
+  {
+    "file": "revision4/interaction-audit.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/interaction-audit.json",
+    "bytes": 125799,
+    "sha256": "a5c1035a598b5b100cbbd657a55ad4b05d1c1aa69c7a6568ca29ed76f9fd21f4"
+  },
+  {
+    "file": "revision4/journey-copy-proposal.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/journey-copy-proposal.json",
+    "bytes": 83252,
+    "sha256": "3e050eb9143c6c31b9cab1f46fc80460be912c1a9503074c615c2d9438d923c4"
+  },
+  {
+    "file": "revision4/journey-copy-proposal.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/journey-copy-proposal.md",
+    "bytes": 11087,
+    "sha256": "92c9ab94a10a51b1344e92aa3ad812cddb6bb8872b816ecb353cc04d878f3cd2"
+  },
+  {
+    "file": "revision4/journey-link-audit.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/journey-link-audit.json",
+    "bytes": 488010,
+    "sha256": "c97e77e0c5f845294694eb51b54936cbb5adbdc26c9ccb42cd33ec2e2c9cf3db"
+  },
+  {
+    "file": "revision4/media-placement-report.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/media-placement-report.json",
+    "bytes": 133619,
+    "sha256": "feff5afa6e579a650928402fca3437c3f3afd4ccb82053965c6aa488e838f520"
+  },
+  {
+    "file": "revision4/people-image-inventory.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/people-image-inventory.json",
+    "bytes": 50267,
+    "sha256": "98f0089b29be951188c343ce12d2a1932b1bcde32ea15592353459b63ec0ca95"
+  },
+  {
+    "file": "revision4/platform-image-inventory.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/platform-image-inventory.json",
+    "bytes": 46148,
+    "sha256": "904a34aa757c2b60a86194af2d814a59bb22cf9ace48c6f91edeaf7f5363bc09"
+  },
+  {
+    "file": "revision4/project-image-inventory.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/project-image-inventory.json",
+    "bytes": 96626,
+    "sha256": "f481b3fda34dee2276bd7052238d236ee23b32db5ed94d93aa3d92afb5a12604"
+  },
+  {
+    "file": "revision4/quote-and-brand.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/quote-and-brand.json",
+    "bytes": 3259,
+    "sha256": "1728a7fb00ae008abdbdf2b54106757cd670b0af7f16b1bfca4997f3ae050992"
+  },
+  {
+    "file": "revision4/roi-evidence.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/roi-evidence.json",
+    "bytes": 16228,
+    "sha256": "d83878910303f0eb6b4660f79ff54f2cf199d1e51272f19f1522301074824f9f"
+  },
+  {
+    "file": "revision4/roi-evidence.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/roi-evidence.md",
+    "bytes": 9656,
+    "sha256": "2b2812fec37099d0a2ee16b26b30f640ab0f135031f898bb145a3f140957fe78"
+  },
+  {
+    "file": "revision4/service-product-media.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/service-product-media.json",
+    "bytes": 301707,
+    "sha256": "d0bb3827bcb2170bccbf20d825979916f659529de6d37d54ef0afd857c74d490"
+  },
+  {
+    "file": "revision4/sitemap.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/sitemap.json",
+    "bytes": 5355,
+    "sha256": "cdcbdc72a0fecbf6c799d118443ed384847d91879b8a2422b6f12ce8ab4c242f"
+  },
+  {
+    "file": "revision4/visual-loop-proposal.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/visual-loop-proposal.json",
+    "bytes": 80855,
+    "sha256": "7efa95a95bf628cc2e51e6b92ebf4fea374f75b1187583b952fdff520086bdd7"
+  },
+  {
+    "file": "revision4/visual-loop-report.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/visual-loop-report.md",
+    "bytes": 5301,
+    "sha256": "43aac2dd2d7229e547e0d4ec6693fe867042d47c6786586e9e08ab368b958c1f"
+  },
+  {
+    "file": "media-source-notes/01-00_Bildserie_Status_und_Quellen.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md",
+    "bytes": 4180,
+    "sha256": "9d5b032ee60932ef1f05f3f913f655ab8e5db02fe0d23bd300e7c618fc2f6c8d"
+  },
+  {
+    "file": "media-source-notes/02-00_UC09_Gallery_Order_and_Sources.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gallery_Order_and_Sources.md",
+    "bytes": 4554,
+    "sha256": "cea5f292b85baaf02c470c3713d38402c5899301046d5f0cd502d1f00d9de3c7"
+  },
+  {
+    "file": "media-source-notes/03-00_UC09_Gateway_Gardens_Bildnachweise.md",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-masters/00_UC09_Gateway_Gardens_Bildnachweise.md",
+    "bytes": 6510,
+    "sha256": "212c709852d1faa2581667440875d7238cfd5de807dc37976b97c0b6b4c72cd5"
+  },
+  {
+    "file": "media-source-notes/04-README.txt",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/README.txt",
+    "bytes": 2620,
+    "sha256": "42416e4afd4fd2c97273932655b888960cdbde823ba9052cd8d64b7e91e23101"
+  },
+  {
+    "file": "media-source-notes/05-Quellen.txt",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision3/assets/project-source-pack/Higherd_Projektansichten/Quellen.txt",
+    "bytes": 6765,
+    "sha256": "fe4380c9a1545a18caac048e523c3da4deffa117d8a613ddffcdf1565912723c"
+  },
+  {
+    "file": "base-copy/canonical-copy.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/content/canonical-copy.json",
+    "bytes": 495501,
+    "sha256": "d63878165d52facd6186f63e58aa745d8b47c6bd012e5649bbbed32be9758842"
+  },
+  {
+    "file": "base-copy/editorial-ui-copy.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/content/editorial-ui-copy.json",
+    "bytes": 9074,
+    "sha256": "9976fcb22699431cc90fa555ad22ebe035467901e290c477dc4ed35ce0ee285d"
+  },
+  {
+    "file": "base-copy/case-article-slots.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/content/case-article-slots.json",
+    "bytes": 45881,
+    "sha256": "3433af6b53c2d4febb5d52da8696e329990d5c1dc2f83ada20da6f1e7035cebe"
+  },
+  {
+    "file": "base-copy/case-article-provenance.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/content/case-article-provenance.json",
+    "bytes": 421449,
+    "sha256": "afa75888490c40e76cc13baaf45ec907e6b295c059669fc4db0da221c9ef2b79"
+  },
+  {
+    "file": "base-copy/nov23-content-db.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/content/nov23-content-db.json",
+    "bytes": 28036,
+    "sha256": "e74e23694e866e2f302633b938be81d4abcf913fddce3051df61ae4af848cfed"
+  },
+  {
+    "file": "base-media/asset-registry.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/asset-registry.json",
+    "bytes": 152609,
+    "sha256": "920c8e9f57bb40feb99e656588982826ad9e07dd96dc3358c0b7cbc286c2b323"
+  },
+  {
+    "file": "base-media/page-media.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/page-media.json",
+    "bytes": 125587,
+    "sha256": "5bdfaba76b24913e58d6bfad0ae617f39ef10a330fa1a609b240d813e35d1486"
+  },
+  {
+    "file": "base-template/template-index.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/reference/template-index.json",
+    "bytes": 74310,
+    "sha256": "e4f21ed7ec4ed95959bb6e745788ee5d83e0eaf6e9f7955e087586d99b4ff660"
+  },
+  {
+    "file": "qa/compact-delivery-verification.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/compact-delivery-verification.json",
+    "bytes": 110766,
+    "sha256": "5f7027c695f2952341cc959caecbe29fda5186494e18ea8897c23c16bc5556dd"
+  },
+  {
+    "file": "qa/email-review-check.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review-check.json",
+    "bytes": 8675,
+    "sha256": "ae7fc7e58a8981fbde230756808ca64e03cfac60c478a9af08827d2794906ac5"
+  },
+  {
+    "file": "qa/english-compact-handover-verification.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/english-compact-handover-verification.json",
+    "bytes": 53162,
+    "sha256": "461a4f0bc5cbcf524b0e83d2d8a69d58537f495f3ff20a4f597007f87556afbb"
+  },
+  {
+    "file": "qa/handover-media-correction.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/handover-media-correction.json",
+    "bytes": 435,
+    "sha256": "adba9f8c97971f2922bce119c3a92f88d6f6f0550feac90d691151a665239a37"
+  },
+  {
+    "file": "qa/pdf-section-link-verification.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/pdf-section-link-verification.json",
+    "bytes": 772,
+    "sha256": "6e731b2fd789bff6374705642ad12b302e6a33f95266b209ff8dca66bef281e4"
+  },
+  {
+    "file": "qa/pre-handover-html-sha.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/pre-handover-html-sha.json",
+    "bytes": 5376,
+    "sha256": "8875475eec65f8671203524645752e05041aaa0b054e934544d707080eeb4cd6"
+  },
+  {
+    "file": "qa/visual-review.json",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/visual-review.json",
+    "bytes": 1125,
+    "sha256": "64a0fc4b5bb5d74ddbe3de45d72b3f7a2236aee82c52b637840dc126c69e448c"
+  },
+  {
+    "file": "assembly/revision4-build_website.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/build_website.py",
+    "bytes": 26366,
+    "sha256": "0e4541f5bef049e173700c4c8133223092ce3e8bebe117ecb107803521bfe36c"
+  },
+  {
+    "file": "assembly/revision4-audit_media.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/audit_media.py",
+    "bytes": 37109,
+    "sha256": "43e9d83114ee1c729023308e43e70ba327088760ae13e75a2fbc97bd5eb991c3"
+  },
+  {
+    "file": "assembly/revision4-audit_journeys.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/audit_journeys.py",
+    "bytes": 21099,
+    "sha256": "3c4d48177af0b5c3e8a9be09dbbe9d8ad93624d734e4fac9185a6d32fd27bd17"
+  },
+  {
+    "file": "assembly/revision4-build_journey_copy_proposal.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/build_journey_copy_proposal.py",
+    "bytes": 32814,
+    "sha256": "37de0823f1a51ee60174b7f208e68863ef537c3f325533e9648d7669d9047076"
+  },
+  {
+    "file": "assembly/revision4-build_aligned_copy.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/build_aligned_copy.py",
+    "bytes": 23548,
+    "sha256": "4f9c2caeafa5007b9b1d932dd032193bef9c4df9fcbec8e75599c90a8f93f7a9"
+  },
+  {
+    "file": "assembly/revision4-roi_component.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/roi_component.py",
+    "bytes": 21867,
+    "sha256": "0d4b9aef583add532d5b231a7b7f961570102371d5f3018d5411a83b2181ba08"
+  },
+  {
+    "file": "assembly/revision4-journey_enhancements.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/journey_enhancements.py",
+    "bytes": 23436,
+    "sha256": "5199513dd11134384bddf0acd1cc34050e004a7af076499877b74447f9ccae67"
+  },
+  {
+    "file": "assembly/revision4-finalize_deliverables.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/finalize_deliverables.py",
+    "bytes": 45003,
+    "sha256": "6b3c406f129fcd67ca5ffb9df7befbd9f27e297541985123b7c1ad60ebbe6c47"
+  },
+  {
+    "file": "assembly/base-build_website.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/build_website.py",
+    "bytes": 42793,
+    "sha256": "0d1b6d8fa8e5ef72dc6e2304ba84c99ba119569fec9a28fa91f2c945cdbc7757"
+  },
+  {
+    "file": "assembly/render_pages.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/render_pages.py",
+    "bytes": 19929,
+    "sha256": "439442a116b0cb6d3c3c58c1585c0d539f100c32c9efde8212d783a9bb631329"
+  },
+  {
+    "file": "assembly/collect_original_references.py",
+    "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/collect_original_references.py",
+    "bytes": 14785,
+    "sha256": "e19d715dd7e7bd2f089752a757a7a871a1affbab13ad72ab906aed64eb8dbb8d"
+  }
+]

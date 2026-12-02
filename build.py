@@ -1,0 +1,185 @@
+"""Builds www.higherd.de (Revision 4) into docs/.
+
+    python build.py                      rebuild docs/ from r4/
+    python build.py --import <bundle>    first copy a new handover bundle
+                                         (the extracted Higherd_Website_DE_EN folder)
+                                         into r4/ and convert its images into docs/assets/
+
+German stays at the root, English under /en/. Page files come from the R4
+handover (r4/pages/DE, r4/pages/EN) and keep their design, copy and scripts;
+this script only turns them into the canonical routes of r4/sitemap.json,
+points them at the optimised images and adds canonical / hreflang tags,
+redirects for retired addresses, a 404 page, sitemap.xml and robots.txt.
+
+Privacy and Terms are only published when their approved text exists in
+r4/legal/<privacy|terms>.<de|en>.html (the body that replaces the placeholder
+<main>). Until then the pages and their footer links are left out.
+"""
+import html
+import io
+import json
+import os
+import re
+import shutil
+import sys
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+R4 = os.path.join(ROOT, 'r4')
+OUT = os.path.join(ROOT, 'docs')
+KEEP = {'assets', 'CNAME', '.nojekyll'}
+
+
+def read(p):
+    with io.open(p, encoding='utf-8') as f:
+        return f.read()
+
+
+def write(p, s):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with io.open(p, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(s)
+
+
+# ---------------------------------------------------------------- import
+def import_bundle(bundle):
+    from PIL import Image
+
+    for sub in ('pages', 'handover', 'sources'):
+        shutil.rmtree(os.path.join(R4, sub), ignore_errors=True)
+    for lang in ('DE', 'EN'):
+        shutil.copytree(os.path.join(bundle, lang), os.path.join(R4, 'pages', lang))
+    shutil.copytree(os.path.join(bundle, 'handover'), os.path.join(R4, 'handover'))
+    shutil.copytree(os.path.join(bundle, 'sources'), os.path.join(R4, 'sources'))
+    for f in ('README.md', 'START_HERE_EN.md', 'page-index.json'):
+        if os.path.exists(os.path.join(bundle, f)):
+            shutil.copy(os.path.join(bundle, f), os.path.join(R4, f))
+    shutil.copy(os.path.join(bundle, 'sources', 'revision4', 'sitemap.json'), os.path.join(R4, 'sitemap.json'))
+
+    src, dst = os.path.join(bundle, 'assets'), os.path.join(OUT, 'assets')
+    favicon = os.path.join(dst, 'favicon.svg')
+    keep_icon = read(favicon) if os.path.exists(favicon) else None
+    shutil.rmtree(dst, ignore_errors=True)
+    os.makedirs(dst)
+    if keep_icon:
+        write(favicon, keep_icon)
+    names = {}
+    for name in sorted(os.listdir(src)):
+        path = os.path.join(src, name)
+        base, ext = os.path.splitext(name)
+        ext = ext.lower()
+        if ext in ('.png', '.jpg', '.jpeg') and os.path.getsize(path) > 120_000:
+            im = Image.open(path)
+            im.load()
+            if im.mode not in ('RGB', 'RGBA'):
+                im = im.convert('RGBA' if 'transparency' in im.info or im.mode in ('LA', 'P') else 'RGB')
+            if im.width > 2560:
+                im = im.resize((2560, round(im.height * 2560 / im.width)), Image.LANCZOS)
+            # screenshots and models (PNG) keep more detail than photographs
+            im.save(os.path.join(dst, base + '.webp'), 'WEBP', quality=90 if ext == '.png' else 84, method=6)
+            names[name] = base + '.webp'
+        else:
+            shutil.copy(path, os.path.join(dst, name))
+            names[name] = name
+    write(os.path.join(R4, 'asset-names.json'), json.dumps(names, indent=1, sort_keys=True) + '\n')
+    total = sum(os.path.getsize(os.path.join(dst, n)) for n in os.listdir(dst))
+    print('imported %d assets, %.1f MB' % (len(names), total / 1e6))
+
+
+# ---------------------------------------------------------------- build
+def build():
+    site = json.loads(read(os.path.join(ROOT, 'site.json')))
+    sitemap = json.loads(read(os.path.join(R4, 'sitemap.json')))
+    assets = json.loads(read(os.path.join(R4, 'asset-names.json')))
+    origin = site['origin'].rstrip('/')
+
+    legal_ok = {
+        slug: all(os.path.exists(os.path.join(R4, 'legal', '%s.%s.html' % (slug, l))) for l in ('de', 'en'))
+        for slug in ('privacy', 'terms')
+    }
+    pages = [p for p in sitemap['pages'] if p['slug'] not in legal_ok or legal_ok[p['slug']]]
+    route = {p['slug']: p['route'].rstrip('/') + '/' for p in sitemap['pages']}
+    route['home'] = '/'
+    published = {p['slug'] for p in pages}
+
+    def url(slug, lang):
+        r = route[slug]
+        return r if lang == 'DE' else '/en' + r
+
+    # clean docs/ but keep the converted assets and the domain file
+    for name in os.listdir(OUT):
+        if name in KEEP:
+            continue
+        p = os.path.join(OUT, name)
+        shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+
+    slugs = '|'.join(sorted(map(re.escape, route), key=len, reverse=True))
+    rel_link = re.compile(r'(?<![\w/.-])(' + slugs + r')\.html')
+    lang_link = re.compile(r'\.\./(DE|EN)/(' + slugs + r')\.html')
+    asset_ref = re.compile(r'\.\./assets/([A-Za-z0-9_.-]+)')
+    legal_links = re.compile(r'<a\b[^>]*href="(privacy|terms)\.html"[^>]*>.*?</a>', re.S)
+
+    for lang in ('DE', 'EN'):
+        for p in pages:
+            s = read(os.path.join(R4, 'pages', lang, p['slug'] + '.html'))
+            s = re.sub(r'<!--.*?-->\s*', '', s, flags=re.S)  # capture comments (e.g. hosting notes)
+
+            # unpublished legal pages: drop their links rather than link to a placeholder
+            s = legal_links.sub(lambda m: '' if not legal_ok[m.group(1)] else m.group(0), s)
+            if p['slug'] in legal_ok:
+                body = read(os.path.join(R4, 'legal', '%s.%s.html' % (p['slug'], lang.lower())))
+                s = re.sub(r'<main\b.*?</main>', lambda m: body, s, count=1, flags=re.S)
+
+            s = asset_ref.sub(lambda m: '/assets/' + assets[m.group(1)], s)
+            s = lang_link.sub(lambda m: url(m.group(2), m.group(1)), s)
+            s = rel_link.sub(lambda m: url(m.group(1), lang), s)
+
+            robots = 'index, follow' if site.get('index') else 'noindex'
+            s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="%s">' % robots, s, count=1)
+            seo = ('<link rel="canonical" href="{o}{me}"><link rel="alternate" hreflang="de" href="{o}{de}">'
+                   '<link rel="alternate" hreflang="en" href="{o}{en}"><link rel="alternate" hreflang="x-default" href="{o}{de}">'
+                   '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">').format(
+                o=origin, me=url(p['slug'], lang), de=url(p['slug'], 'DE'), en=url(p['slug'], 'EN'))
+            s = s.replace('</head>', seo + '</head>', 1)
+
+            leftover = re.findall(r'(?<![\w/.:-])[a-z-]+\.html', re.sub(r'<script\b.*?</script>', '', s, flags=re.S))
+            if leftover:
+                print('warning: unresolved links in %s/%s: %s' % (lang, p['slug'], sorted(set(leftover))))
+            write(os.path.join(OUT, url(p['slug'], lang).strip('/'), 'index.html'), s)
+
+    # retired addresses → canonical pages (both languages)
+    aliases = dict(sitemap.get('aliases', {}))
+    aliases['/our-work/projects'] = '/our-work'
+    for old, new in aliases.items():
+        for lang in ('DE', 'EN'):
+            pre = '' if lang == 'DE' else '/en'
+            target = pre + new.rstrip('/') + '/'
+            write(os.path.join(OUT, (pre + old).strip('/'), 'index.html'),
+                  '<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                  '<title>Higherd</title><link rel="canonical" href="%s%s"><meta http-equiv="refresh" content="0; url=%s">'
+                  '</head><body><p><a href="%s">%s</a></p></body></html>\n'
+                  % (lang.lower(), origin, target, target, target,
+                     'Weiter zur Seite' if lang == 'DE' else 'Continue to the page'))
+
+    write(os.path.join(OUT, '404.html'), '''<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Seite nicht gefunden | Higherd</title><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff;color:#0f172a;font:16px/1.6 Inter,system-ui,sans-serif;text-align:center;padding:24px}
+h1{font-size:32px;margin:0 0 8px}p{color:#475569;margin:0 0 24px}a{display:inline-block;margin:4px;padding:12px 22px;border-radius:12px;background:#4f46e5;color:#fff;text-decoration:none;font-weight:600}a+a{background:#fff;color:#4f46e5;border:1px solid #4f46e5}</style>
+</head><body><main><h1>Seite nicht gefunden</h1><p>Page not found</p><a href="/">Zur Startseite</a><a href="/en/">Home (EN)</a></main></body></html>
+''')
+
+    if site.get('index'):
+        urls = ''.join('<url><loc>%s%s</loc></url>\n' % (origin, url(p['slug'], l)) for p in pages for l in ('DE', 'EN'))
+        write(os.path.join(OUT, 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n'
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
+        write(os.path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % origin)
+
+    print('built %d pages x 2 languages, %d redirects%s' % (
+        len(pages), len(aliases) * 2,
+        '' if all(legal_ok.values()) else '; legal pages held back: ' + ', '.join(k for k, v in legal_ok.items() if not v)))
+
+
+if __name__ == '__main__':
+    if len(sys.argv) == 3 and sys.argv[1] == '--import':
+        import_bundle(os.path.abspath(sys.argv[2]))
+    build()

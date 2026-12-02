@@ -1,0 +1,527 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-01",
+  "purpose": "Recovered source-backed frontend media rules, current user overrides and concrete image roles for Revision 3.",
+  "sources": [
+    {
+      "id": "USER_LATEST",
+      "name": "Latest user instruction with IMG_4291.jpeg",
+      "priority": 1,
+      "kind": "user_override",
+      "evidence": "Ein bild maximal 2 mal verwendne wenn absolut notwendig ... Nutze alle projektbilder vor allm bei projekt management und projekt intelligence bei workforce management die bilder mit menschen."
+    },
+    {
+      "id": "HANDOUT_V2",
+      "name": "Higherd_Media_Frontend_Implementation_Handout_v2_MediaDatabase.docx",
+      "path": "architecture-sources/Higherd_Media_Frontend_Implementation_Handout_v2_MediaDatabase.docx",
+      "text": "full-website/revision3/Higherd_Media_Frontend_Implementation_Handout_v2_MediaDatabase.txt",
+      "priority": 2,
+      "sections": [
+        "0.1–0.6 media taxonomy, source, proof, asset/placement model",
+        "1–3 delivery and contextual labels",
+        "SEO/accessibility/production QA"
+      ],
+      "read_status": "Full source read"
+    },
+    {
+      "id": "PLACEMENT_2026_10_12",
+      "name": "Higherd_Website_Asset_Placement_Guide_EN.pdf",
+      "path": "architecture-sources/Higherd_Website_Asset_Placement_Guide_EN.pdf",
+      "text": "full-website/revision3/Higherd_Website_Asset_Placement_Guide_EN.txt",
+      "date": "2026-10-12",
+      "priority": 3,
+      "pages": 14,
+      "read_status": "All 14 pages read",
+      "limitation": "Intended placement and briefs do not establish file availability, approval or proof."
+    },
+    {
+      "id": "IMAGE_VIDEO_ARCH",
+      "name": "Higherd_Image_Video_Architecture(3).docx",
+      "path": "full-website/revision3/frontend-rules-sources/Higherd_Image_Video_Architecture(3).docx",
+      "text": "full-website/revision3/frontend-rules-sources/Higherd_Image_Video_Architecture(3).txt",
+      "library_file_id": "libfile_50dee42fc4688191a89e34f99694a9ab",
+      "priority": 4,
+      "read_status": "Full source read",
+      "limitation": "Older taxonomy uses C for UI and D for KPI. Normalize to Handout v2: D UI, C KPI."
+    },
+    {
+      "id": "CONTENT_BOOK",
+      "name": "Higherd_Website_Frontend_Content_Book(2).docx",
+      "path": "architecture-sources/Higherd_Website_Frontend_Content_Book(2).docx",
+      "text": "full-website/revision3/Higherd_Website_Frontend_Content_Book(2).txt",
+      "priority": 5,
+      "read_status": "Conventions, relevant product/media sections and QA read"
+    },
+    {
+      "id": "PICTURE_REFERENCE",
+      "name": "Higherd_Website_Picture_Architecture_Reference",
+      "text": "full-website/work/Higherd_Website_Picture_Architecture_Reference.txt",
+      "priority": 6,
+      "limitation": "Earlier Sara recommendations are superseded by mandatory Handout v2 no-Sara rule."
+    },
+    {
+      "id": "COPY_ASSET_BRIEFS",
+      "name": "01_Website_Copy_Assets",
+      "text": "full-website/work/01_Website_Copy_Assets.txt",
+      "priority": 6,
+      "sections": [
+        "Original A-01 through A-10 briefs",
+        "Original E/D/B media briefs"
+      ]
+    },
+    {
+      "id": "CURRENT_PLACEMENT",
+      "name": "Higherd_Website_Placement_and_Copy.pdf",
+      "path": "figma-source-docs/Higherd_Website_Placement_and_Copy.pdf",
+      "priority": 2,
+      "sections": [
+        "Exact native UC04 screen references",
+        "Project-specific original image masters and relationship captions"
+      ]
+    }
+  ],
+  "precedence_note": "Latest user instructions override older briefs. Source rules retain authority only when compatible with the user’s latest authorized layout and image changes.",
+  "current_overrides": [
+    {
+      "rule": "Prefer one placement per content image; absolute maximum two per language when necessary.",
+      "source": "USER_LATEST",
+      "overrides": "Older guidance to freely reuse one approved master with new crops."
+    },
+    {
+      "rule": "Use the breadth of existing project imagery, especially in Project Management and Project Intelligence.",
+      "source": "USER_LATEST",
+      "overrides": "Legacy four-stream switchboard limited to branded cards or repeated UI thumbnails."
+    },
+    {
+      "rule": "Workforce Management uses people in technical work contexts. Workforce Intelligence primarily uses relevant original platform views.",
+      "source": "USER_LATEST",
+      "overrides": "A single repeated site team or generic dashboard across all streams."
+    },
+    {
+      "rule": "Remove unrequested pink decorative gradients/overlays while preserving the original purple/orange brand accents and original UI.",
+      "source": "USER_LATEST",
+      "supporting_source": "IMAGE_VIDEO_ARCH"
+    },
+    {
+      "rule": "Product name is Higherd AI; keep Follow Vitena with the authentic quote/editorial section.",
+      "source": "Prior user correction in the active conversation",
+      "overrides": "Old Vitena Intelligence / Vitena AI product naming."
+    },
+    {
+      "rule": "Use the authorized use-case structure for other site pages; preserve the original architecture, canonical routes and approved brand.",
+      "source": "Prior user correction in the active conversation",
+      "overrides": "Older frozen-layout statement only to the extent the user has explicitly authorized this rework."
+    }
+  ],
+  "philosophy": {
+    "visual_jobs": [
+      "recognition",
+      "understanding",
+      "proof",
+      "action"
+    ],
+    "emotional_sequence": [
+      "Clarity and control: I can breathe now",
+      "Confidence and foresight: I am on top of it"
+    ],
+    "narrative_order_normalized": [
+      "A project context",
+      "E process/ownership model",
+      "B before–after",
+      "D relevant product view",
+      "C sourced impact",
+      "F approved trust proof"
+    ],
+    "one_primary_visual_job_per_section": true,
+    "photos": "Context, people, place, scale and pressure. Natural documentary/operational feeling. No generic smiling-office, CV-pile or handshake substitute.",
+    "screens": "How Higherd works and the controlled operating state. Match the exact product/decision story.",
+    "models": "Explain responsibility, handovers, governance, integration and decisions when a photo cannot.",
+    "proof": "Evidence only after the transformation is understood. No invented outcomes or numbers.",
+    "exact_color_instruction": "Use Higherd purple/orange only as UI/brand accents. Project photography stays natural; avoid purple overlays that make real work look synthetic.",
+    "source": "IMAGE_VIDEO_ARCH"
+  },
+  "normalized_media_types": {
+    "A": "Project / Environment",
+    "B": "Before → After",
+    "C": "Business Impact / KPI Proof",
+    "D": "Product UI / Dashboard / Tour",
+    "E": "Process / Workflow / Management Model",
+    "F": "Reference / Trust Proof",
+    "G": "Editorial / Quote",
+    "H": "Higherd AI product identity (current user name)",
+    "V": "Video / Motion"
+  },
+  "taxonomy_warning": "Do not mix the older Image & Video Architecture C=UI/D=KPI codes with the mandatory Handout v2 C=KPI/D=UI codes. All roles and IDs below follow the newer handout/placement guide.",
+  "source_codes": {
+    "S1": "Licensed third-party; licence/source required",
+    "S2": "Designed/Figma/recreated",
+    "S3": "AI-generated",
+    "S4": "Higherd-owned real media",
+    "S5": "Client-approved project material",
+    "S6": "Approved external brand asset"
+  },
+  "proof_levels": {
+    "P0": "Decorative",
+    "P1": "Representative context",
+    "P2": "Demonstration / recreated",
+    "P3": "Verified evidence"
+  },
+  "asset_database_rules": [
+    "One stable master asset ID; separate placement record for every page use.",
+    "Placement stores contextual alt, caption, truthful label, focal point and crop.",
+    "DE/EN share the master but localize alt/caption/labels.",
+    "A crop, alternate filename, color variant or language export is not a new content motif.",
+    "Preserve original Envato composition, technical setting and natural lighting. Do not invent project/customer logos.",
+    "Keep critical meaning and numbers in HTML text, not only in images.",
+    "Use actual product UI for product demonstrations; do not replace it with a fake screen inside a generated photograph.",
+    "Existing AI images must retain an appropriate buyer-readable illustration label and must not imply actual employee identity or documentary client evidence.",
+    "No Sara avatar/persona in the website media database. Human quote and Higherd AI product identity have separate roles.",
+    "A brief describes a needed asset; it does not prove that the asset exists or is approved."
+  ],
+  "business_streams": {
+    "Project Management": {
+      "primary": "Project environments and project-specific technical imagery",
+      "support": "Relevant plan, approval, field-control screenshot or ownership/handover model",
+      "original_briefs": [
+        "A-01",
+        "A-02",
+        "A-03",
+        "A-07",
+        "A-08",
+        "A-09",
+        "A-10",
+        "D-SITE1",
+        "D-BIM1",
+        "D-02"
+      ],
+      "avoid": [
+        "Repeated workforce barometer",
+        "Same people photo in every block",
+        "Unrelated industry scene"
+      ]
+    },
+    "Project Intelligence": {
+      "primary": "Project imagery establishes the actual problem and environment",
+      "support": "Native workflow/system/decision screens and process/integration models matched to that project problem",
+      "original_briefs": [
+        "A project context",
+        "E-DW1",
+        "D-05",
+        "D-DW1",
+        "D-WF1",
+        "D-WF2",
+        "E-SYS1",
+        "D-SYS1"
+      ],
+      "avoid": [
+        "Generic AI stock",
+        "Workforce matching screen presented as project workflow",
+        "Generated dashboard photo presented as the product"
+      ]
+    },
+    "Workforce Management": {
+      "primary": "People doing technical work, coordination, inspection or team planning",
+      "support": "Role/resource/capacity models; actual recruitment or team-delivery output where useful",
+      "original_briefs": [
+        "A-05",
+        "A-06",
+        "E-REC1",
+        "E-REC2",
+        "D-REC1",
+        "B-DT1",
+        "E-DT1",
+        "D-DT1"
+      ],
+      "avoid": [
+        "Generic HR handshake",
+        "Smiling-office stock",
+        "Repeated orange-jacket trio variants",
+        "CV piles"
+      ]
+    },
+    "Workforce Intelligence": {
+      "primary": "Original relevant Higherd platform views, especially workforce/barometer/company-goal decisions",
+      "support": "Matching/skills/role/company-context model and relevant candidate decision view",
+      "original_briefs": [
+        "D-TM1",
+        "E-TM1",
+        "D-TM2",
+        "E matching and capacity logic"
+      ],
+      "avoid": [
+        "Unrelated project dashboard",
+        "People photograph replacing platform explanation",
+        "Unsupported algorithm/performance claims"
+      ]
+    }
+  },
+  "canonical_environment_briefs": {
+    "A-01": {
+      "content": "Complex rail/station/infrastructure environment; scale, complexity, documentary DACH feeling",
+      "contexts": [
+        "Home",
+        "The Higherd Way",
+        "Project Controls"
+      ]
+    },
+    "A-02": {
+      "content": "Site team naturally using tablet/field process, not posed office scene",
+      "contexts": [
+        "Site.OS",
+        "Digital Construction Management"
+      ]
+    },
+    "A-03": {
+      "content": "Engineer/planner reviewing drawings/BIM in project context; original portrait coordination scene",
+      "contexts": [
+        "BIM & Plan Management"
+      ],
+      "distinction": "A-03 portrait coordination and B-BIM1 landscape before/after plan review are separate briefs."
+    },
+    "A-04": {
+      "content": "Serious coordination, review or approval environment",
+      "contexts": [
+        "Workflow Automation"
+      ]
+    },
+    "A-05": {
+      "content": "Technical professional in infrastructure/energy/industrial work, no interview cliché",
+      "contexts": [
+        "Engineering Recruiting"
+      ]
+    },
+    "A-06": {
+      "content": "Mixed onsite/office delivery with responsibility and work pressure",
+      "contexts": [
+        "Digital Teams as a Service"
+      ]
+    },
+    "A-07": {
+      "content": "Substation, converter, grid or wind environment",
+      "contexts": [
+        "Energy reference environment"
+      ]
+    },
+    "A-08": {
+      "content": "Pharma/life-science facility or cleanroom construction, not lifestyle lab",
+      "contexts": [
+        "Pharma reference environment"
+      ]
+    },
+    "A-09": {
+      "content": "Road, bridge or tunnel infrastructure",
+      "contexts": [
+        "Transport reference environment"
+      ]
+    },
+    "A-10": {
+      "content": "Industrial plant, MEP or technical installation",
+      "contexts": [
+        "Industrial reference environment"
+      ]
+    },
+    "A-OW1..4": {
+      "content": "Case-specific representative environment; label if not the actual project",
+      "contexts": [
+        "Our Work case pages"
+      ]
+    }
+  },
+  "specific_section_roles": [
+    {
+      "page": "Project Controls",
+      "ids": [
+        "E-PC1",
+        "E-PC2",
+        "E-PC3",
+        "D-02"
+      ],
+      "meaning": [
+        "Whole-project control model",
+        "Roles/responsibility/capacity/gaps",
+        "Change-control and decisions",
+        "Executive dashboard"
+      ],
+      "image_guidance": "Project reality hero, then models and relevant controls. No decorative images needed in final CTA."
+    },
+    {
+      "page": "Decision Workflow",
+      "ids": [
+        "E-DW1",
+        "D-05",
+        "D-DW1"
+      ],
+      "meaning": [
+        "Prepare/review/decide/approve/record/escalate governance",
+        "Decision, impact, owner, due date, escalation and approval workflow",
+        "Open-decision ageing/status/owner/deadline/impact dashboard"
+      ],
+      "image_guidance": "A governance model is more explanatory than another people photograph. Original briefs marked needed are not proof of completed assets."
+    },
+    {
+      "page": "Site.OS",
+      "ids": [
+        "A-02",
+        "B-SITE1",
+        "D-SITE1"
+      ],
+      "meaning": [
+        "Field work",
+        "Fragmented site to controlled state",
+        "Progress/open items/defects/docs/owners/next action"
+      ],
+      "image_guidance": "Use project environment plus the correct field-control view."
+    },
+    {
+      "page": "BIM & Plan Management",
+      "ids": [
+        "A-03",
+        "B-BIM1",
+        "D-BIM1"
+      ],
+      "meaning": [
+        "Technical plan coordination",
+        "Old/unclear plan indices to controlled review",
+        "Plan status, review, approval, index, owner and deadline"
+      ],
+      "image_guidance": "Use distinct project/BIM imagery, retain native plan register context."
+    },
+    {
+      "page": "Workflow Automation",
+      "ids": [
+        "A-04",
+        "E workflow",
+        "D-WF1",
+        "D-WF2"
+      ],
+      "meaning": [
+        "Human coordination burden",
+        "Process route",
+        "Configured roles/checks/approval",
+        "Active/overdue owner/escalation overview"
+      ],
+      "image_guidance": "One relevant work photo can establish burden, then diagram and native screen explain control."
+    },
+    {
+      "page": "Connected Systems",
+      "ids": [
+        "E-SYS1",
+        "B-SYS1",
+        "D-SYS1"
+      ],
+      "meaning": [
+        "System/interface map",
+        "Manual duplicate/inconsistent states",
+        "Integrated control view"
+      ],
+      "image_guidance": "A system map is usually more useful than additional stock photos."
+    },
+    {
+      "page": "Engineering Recruiting",
+      "ids": [
+        "A-05",
+        "E-REC1",
+        "E-REC2",
+        "D-REC1"
+      ],
+      "meaning": [
+        "Technical work context",
+        "Work package/responsibility/competence/phase/interface",
+        "Experience/responsibility/availability/context",
+        "Decision-ready shortlist"
+      ],
+      "image_guidance": "Show professionals at actual types of technical work; no candidate endorsement implied."
+    },
+    {
+      "page": "Digital Teams as a Service",
+      "ids": [
+        "A-06",
+        "B-DT1",
+        "E-DT1",
+        "D-DT1"
+      ],
+      "meaning": [
+        "Onsite and remote delivery",
+        "Overload to transparent capacity",
+        "Work package/roles/onboarding/interfaces/reporting",
+        "Capacity and mobilization view"
+      ],
+      "image_guidance": "Show distributed work, then explain responsibility and capacity. Avoid four variants of one trio."
+    },
+    {
+      "page": "Talent Matching",
+      "ids": [
+        "D-TM1",
+        "E-TM1",
+        "D-TM2"
+      ],
+      "meaning": [
+        "Product view",
+        "Role/competence/experience/company context",
+        "Decision-ready result"
+      ],
+      "image_guidance": "Product-first. No algorithm superiority metrics without evidence."
+    },
+    {
+      "page": "Our Work cases",
+      "ids": [
+        "A-OW1",
+        "A-OW2",
+        "A-OW3",
+        "A-OW4"
+      ],
+      "meaning": [
+        "Project Management plan/approval case",
+        "Project Intelligence problem first then AI/tool response",
+        "Workforce Management organization/role/capacity case",
+        "Workforce Intelligence skills/matching case"
+      ],
+      "image_guidance": "Each case gets its own project/context and specific artefacts. Do not randomly rotate unrelated project photography."
+    },
+    {
+      "page": "Business Impact",
+      "ids": [
+        "C proof / measurement template",
+        "E model where needed"
+      ],
+      "meaning": [
+        "Source-backed outcomes or clearly unpopulated measurement format",
+        "Cause, responsibility and decision logic"
+      ],
+      "image_guidance": "Do not invent KPI evidence to fill an image slot."
+    },
+    {
+      "page": "Contact and legal",
+      "ids": [],
+      "meaning": [
+        "Contact form and clear next step",
+        "Legible legal text"
+      ],
+      "image_guidance": "No large decorative image required."
+    }
+  ],
+  "exact_native_case_references": {
+    "UC04": {
+      "figma_file_key": "dah6UGzLUFAuWsfg4cIcfQ",
+      "nodes": {
+        "Index_B_register": "9816:111464",
+        "M04_maintenance_access": "9816:112529",
+        "released_issue": "9816:113734"
+      },
+      "project_master": "01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+      "caption_constraint": "The beige section belongs beside UC04. Vitena led drawing coordination as a freelancer. The revision A/B sequence is illustrative.",
+      "source": "CURRENT_PLACEMENT"
+    }
+  },
+  "recovered_people_inventory": "full-website/revision3/people-image-inventory.json",
+  "implementation_validation": [
+    "Count image placements per language and by master ID; flag every count above two.",
+    "Also flag repeated visual families even when filenames or generated variants differ.",
+    "Verify PM/PI contain the broad project inventory and that any reuse is case-relevant.",
+    "Verify WM uses distinct technical-work people scenes; no social posters or cartoon replacements.",
+    "Verify WI uses the relevant original platform product views.",
+    "Inspect mobile and PDF crops: no missing faces, clipped meaningful UI, stretched images or unreadable labels.",
+    "Confirm unwanted pink decoration removed without recoloring photos or original product UI.",
+    "Confirm truthful AI/demo/recreated labels and exact relationship captions remain visible."
+  ]
+}

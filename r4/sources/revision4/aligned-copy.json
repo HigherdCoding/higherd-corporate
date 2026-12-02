@@ -1,0 +1,1799 @@
+{
+  "revision": 4,
+  "status": "ready_for_section_merge",
+  "scope": "All 19 detail, case and impact pages, DE/EN. Only heading/paragraph slots 0 and 1 in existing sections 2, 3 and 4 may change. Bullet lists, CTA slots and outer architecture are preserved.",
+  "merge_rule": "For each page and language, update the existing sections dictionary with these three section lists. Do not replace the entire page or language dictionary.",
+  "source_files": [
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/detail-case-slots.json",
+      "sha256": "327839b4e3a2567cfb2e3a6b1a2c9bcc0dedf6c073c4a61f0d0deba006ff2986"
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/content/case-article-slots.json",
+      "sha256": "3433af6b53c2d4febb5d52da8696e329990d5c1dc2f83ada20da6f1e7035cebe"
+    }
+  ],
+  "visual_source": "visual-loop-proposal.json",
+  "truth_rules": [
+    "Project photographs establish context, not a claim that Higherd delivered a measured outcome there.",
+    "Concept images and illustrative platform scenarios remain identified as such.",
+    "The Coburg motif is railway context for the separate illustrative UC07 staffing scenario.",
+    "The Unterweser concept establishes technical context for illustrative UC06; no real staffing outcome is implied.",
+    "Charlottenburg photo/concept correspondence does not establish a deployed Higherd system integration.",
+    "Gateway staffing variants are alternatives, not successive completed events.",
+    "The 800% ROI model is handled by the separately sourced ROI component, not attributed to these photographs or named cases."
+  ],
+  "navigation_notes": {
+    "06": "Gateway context → case20 → impact24 → Project Management; retain the related plan-process route via11→18→23.",
+    "07": "Frankenschnellweg context → model/drawing/task views; any Hbf18 link must be labelled a related application.",
+    "03_10_13": "The original section4 CTA text still says road project. The builder must use the destination-specific CTA labels from journey-copy-proposal.json."
+  },
+  "pages_unchanged_in_these_sections": [
+    "04",
+    "08",
+    "12",
+    "15",
+    "18"
+  ],
+  "changed_slots": 115,
+  "changes": [
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Prüftermine und Nachweise zusammenführen",
+      "updated": "Vom Baufeld zum prüfbaren Abschnitt"
+    },
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Wir verbinden Prüftermine mit Nachweisen und Zuständigkeiten. Im Qualitätsgespräch sieht die Projektleitung, welche Unterlagen fehlen, wer nachfasst und wann der Abschnitt zur Abnahme bereit sein soll.",
+      "updated": "Das Baufeld Unterweser zeigt den technischen Kontext: Fundamente, Anlagen und Schnittstellen müssen prüfbar abgegrenzt werden. Wir verbinden den jeweiligen Abschnitt mit Prüftermin, Nachweis und Verantwortung."
+    },
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Welche Prüfung gefährdet den Übergabetermin?",
+      "updated": "Welche Prüfung hält den nächsten Abschnitt auf?"
+    },
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Wir richten mit Ihrer Bauleitung Prüfabschnitte, Verantwortliche und Nachweise für die Übergabe ein. Im gemeinsamen Termin arbeiten wir einen offenen Punkt bis zur nächsten Entscheidung durch.",
+      "updated": "Am konzeptionellen Fundamentbeispiel wird der Prüfumfang konkret. Bauleitung und Projektleitung grenzen den Abschnitt ab, verbinden offene Punkte mit dem Planstand und legen fest, welche Nachweise die nächste Entscheidung benötigt."
+    },
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Bauleitung und Projektleitung klären den Schritt",
+      "updated": "Verantwortung bis zur Übergabe festhalten"
+    },
+    {
+      "page": "03",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Prüfabschnitt mit Planbezug, Maßnahmenverantwortlichem und Übergabestatus. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+      "updated": "Die illustrative Konverterbaustelle führt den Prüfpunkt zurück zur Ausführung. Die Bauleitung stellt die Nachweise bereit; die Projektleitung klärt mit der entscheidungsberechtigten Person, was freigegeben werden kann und welcher Punkt weiter offen bleibt."
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Bring inspection dates and evidence together",
+      "updated": "From the construction field to a reviewable section"
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "We connect inspection dates with evidence and responsibilities. At the quality review, the project lead sees what is missing, who will follow up and when each section is due for acceptance.",
+      "updated": "The Unterweser construction field establishes the technical context: foundations, equipment and interfaces need a defined inspection scope. We connect each section with its review date, evidence and accountable person."
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Which outstanding inspection could delay handover?",
+      "updated": "Which inspection is holding up the next section?"
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "We work with your site team to define inspection sections, owners and handover evidence. Together we trace an open site issue to the person who can decide it.",
+      "updated": "The conceptual foundation view makes the inspection scope concrete. The site team and project lead define the section, connect open issues to the drawing revision and agree the evidence needed for the next decision."
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The site team and project lead agree the next step",
+      "updated": "Keep ownership clear through handover"
+    },
+    {
+      "page": "03",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "An inspection section linked to its drawing, action owner and handover status. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+      "updated": "The illustrative converter-site scene connects the inspection issue back to construction. The site team supplies the evidence; the project lead and authorised decision-maker agree what can be released and what remains open."
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Zwischen Planung und Ausführung",
+      "updated": "Gateway Gardens: vom Projektumfeld zur Bauaufgabe"
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Wir koordinieren Planstände, Prüfungen und Übergaben zwischen Planung und Ausführung.",
+      "updated": "Luftbild und Baustellenansichten verorten die Arbeit in Gateway Gardens. Für den nächsten Bauabschnitt müssen Planstand, Prüfungen, Übergabe und die verfügbare Projektleitung zusammenpassen."
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Was braucht die Baustelle, um den nächsten Abschnitt freizugeben?",
+      "updated": "Was braucht der nächste Bauabschnitt?"
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Ein Plansatz verbindet Fachprüfungen mit der Arbeit auf der Baustelle. Beginnen Sie bei einem Abschnitt und klären Sie Planstand, offene Kommentare, Freigaberecht und Abnahmenachweise.",
+      "updated": "Die Baustellenübersicht macht den Umfang der Aufgabe greifbar. Die Projektleitung klärt zuerst Planstand, offene Prüfungen und Freigabe. Daraus wird sichtbar, welche Koordination und Kapazität für die Ausführung bereitstehen müssen."
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Bauleitung und Projektleitung klären den Schritt",
+      "updated": "Die Aufgabe mit verfügbarer Kapazität verbinden"
+    },
+    {
+      "page": "06",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Ein abgestimmter Plan- und Prüfprozess mit benannten Prüfrollen, Verantwortlichen und Übergabeanforderungen. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+      "updated": "Die Plattformansicht zeigt interne Verstärkung im illustrativen Gateway-Gardens-Planungsszenario. Die Abteilungsleitung prüft verfügbare Stunden und bestehende Zusagen. Im zugehörigen Anwendungsfall wird diese Option mit einer neuen Besetzung der Projektleitung verglichen."
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Between design and construction",
+      "updated": "Gateway Gardens: from project setting to construction work"
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "We coordinate drawing revisions, reviews and handovers between design and construction.",
+      "updated": "The aerial and site views place the work in Gateway Gardens. The next construction section needs an agreed drawing revision, reviews, handover requirements and available project leadership."
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "What does the site need to release the next section?",
+      "updated": "What does the next construction section need?"
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "A drawing package connects design reviews with the work on site. Start with one section and identify the revision, outstanding comments, release authority and acceptance evidence.",
+      "updated": "The site overview makes the scope of work tangible. The project lead first agrees the drawing revision, outstanding reviews and release requirements. This identifies the coordination and capacity needed for delivery."
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The site team and project lead agree the next step",
+      "updated": "Connect the work to available capacity"
+    },
+    {
+      "page": "06",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "A coordinated drawing and inspection process with named reviewers, owners and handover requirements. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+      "updated": "The platform view shows internal support in the illustrative Gateway Gardens planning scenario. The department lead checks available hours and existing commitments. The associated use case compares this option with a new appointment for project leadership."
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Unterlagen und Entscheidungen im Zusammenhang",
+      "updated": "Vom Projektkontext zur offenen Entscheidung"
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Die Software verknüpft Unterlagen, Zuständigkeiten und Entscheidungen. Verfolgen Sie einen Vorgang vom Eingang bis zur Freigabe.",
+      "updated": "Das konzeptionelle Tunnelmotiv am Frankenschnellweg eröffnet den Projektkontext. Die folgenden Produktansichten erläutern, wie ein betroffener Abschnitt mit Modell, Planunterlage und offener Aufgabe verbunden wird."
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Welche Entscheidung hält den nächsten Arbeitsschritt auf?",
+      "updated": "Welches Detail braucht eine Entscheidung?"
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Wählen Sie einen Vorgang, der auf eine Entscheidung wartet. Verfolgen Sie Quelle, Prüfweg und zuständige Rollen, bevor Sie das nächste System anbinden oder den Ablauf wiederverwenden.",
+      "updated": "Der konzeptionelle Stützwandschnitt grenzt die technische Frage ein. Von dieser Stelle aus werden die benötigte Unterlage, der Prüfweg und die zuständige Rolle bestimmt. So bleibt die nächste Aufgabe mit ihrem Projektbezug verbunden."
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Die Prozessverantwortlichen klären den Prüfweg",
+      "updated": "Aus dem Prüfpunkt wird eine zugewiesene Aufgabe"
+    },
+    {
+      "page": "07",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Ein verbundener Vorgang mit Quelle, Prüfweg, verantwortlicher Person und nächster Entscheidung. Die Beteiligten des ersten Ablaufs bestätigen benötigte Unterlagen, Prüfrollen und Übergaben, bevor der Prozess im Alltag eingesetzt wird.",
+      "updated": "Die Projektübersicht führt offene Aufgaben und Zuständigkeiten zusammen. Modell, Zeichnung und Aufgabenansicht zeigen den Weg zum nächsten Schritt. Der verlinkte Planlauf am Frankfurt Hbf ist ein verwandtes Anwendungsbeispiel für dieselbe Freigabelogik."
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Records and decisions in context",
+      "updated": "From project context to the open decision"
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "The software links records, responsibilities and decisions. Follow one package from receipt through release.",
+      "updated": "The conceptual Frankenschnellweg tunnel view establishes the project setting. The product views explain how an affected section can be connected to its model, drawing and outstanding task."
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Which decision is holding up the next work package?",
+      "updated": "Which detail needs a decision?"
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "Choose one package that waits for a decision. Trace its source information, review route and responsible roles before connecting the next system or repeating the workflow.",
+      "updated": "The conceptual retaining-wall section narrows down the technical question. That location determines the required document, review route and accountable role. The next task stays connected to its project context."
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The process owner agrees the review route",
+      "updated": "Turn the review issue into an assigned task"
+    },
+    {
+      "page": "07",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "A connected record with its source, review route, responsible owner and next decision. The people responsible for the first workflow confirm the required documents, review roles and handovers before the process is put into use.",
+      "updated": "The project overview brings open tasks and owners together. Model, drawing and task views show the route to the next action. The linked Frankfurt Hbf drawing workflow is a related application of the same approval logic."
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Unternehmensziele und Personalentscheidungen",
+      "updated": "Unternehmensziele geben der Personalentscheidung Richtung"
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Vergleichen Sie interne Verstärkung und externe Besetzung anhand von Fähigkeiten, Verfügbarkeit und sechs Transformationszielen. Prüfen Sie die Entwicklung nach der Entscheidung.",
+      "updated": "Die Unternehmensübersicht verbindet Workforce und Transformation. Legen Sie den Ausgangswert fest und prüfen Sie, zu welchen der sechs Ziele eine Maßnahme beitragen soll. Dieser gemeinsame Bezug bleibt beim Wechsel auf die Projektebene erhalten."
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Kann Ihr Team Ihre Strategie umsetzen?",
+      "updated": "Welche Projektaufgabe braucht eine andere Besetzung?"
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Ein Unternehmens- oder Teamdashboard ordnet die Personalentscheidung den Transformationszielen zu. Prüfen Sie den Ausgangswert und vergleichen Sie die modellierte Wirkung interner Kapazität und externer Besetzung auf sechs Dimensionen.",
+      "updated": "Die Projektansicht übersetzt das Unternehmensziel in eine konkrete Kapazitäts- und Kompetenzfrage. Vergleichen Sie interne Verstärkung und externe Besetzung mit denselben Annahmen, bevor Sie deren modellierten Beitrag zu den Zielen bewerten."
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Das Management vergleicht Personaloptionen",
+      "updated": "Maßnahme, Verantwortung und Nachmessung verbinden"
+    },
+    {
+      "page": "09",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Ein dokumentierter Vergleich der Besetzungsoptionen, Annahmen und Transformationsziele mit vereinbarter Nachmessung. Das Management prüft Kapazität und modellierte Wirkung auf die vereinbarten Transformationsziele. Die Passung einer Person zur Rolle bleibt ein eigener Teil der Entscheidung.",
+      "updated": "Das Maßnahmen- und Entscheidungsregister hält fest, welche Option geprüft wird, wer entscheidet und welche Annahmen gelten. Vereinbaren Sie zugleich die spätere Messung. Die tatsächliche Entwicklung fließt anschließend in den nächsten Szenarienvergleich ein."
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Company goals and workforce decisions",
+      "updated": "Company goals give workforce decisions direction"
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "Model how workforce decisions move the company toward its transformation goals across six dimensions. Compare options before committing and track results afterward.",
+      "updated": "The enterprise overview connects the workforce with transformation. Define the baseline and identify which of the six goals a measure should support. This shared context stays in place when moving to the project level."
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Can your workforce deliver your strategy?",
+      "updated": "Which project task needs a different staffing choice?"
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "A company or team dashboard frames the staffing choice against its transformation goals. Review the baseline and compare how internal capacity or an external appointment could affect the six dimensions.",
+      "updated": "The project view translates the company goal into a specific question about capacity and capability. Compare internal support and external hiring using the same assumptions before assessing their modelled contribution to the goals."
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "Management compares workforce options",
+      "updated": "Connect the measure, its owner and follow-up"
+    },
+    {
+      "page": "09",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "A documented comparison of staffing options, assumptions, transformation goals and the plan for follow-up. Management reviews capacity and the modelled effect on the agreed transformation goals. A candidate’s role fit remains a separate part of the decision.",
+      "updated": "The measures and decision register records the option under review, the decision-maker and the assumptions. Agree the follow-up measurement at the same time. Actual development then informs the next scenario comparison."
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Die Baustelle als gemeinsamer Arbeitsstand",
+      "updated": "Bauteil und Prüfung im selben Arbeitsstand"
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Higherd Site.OS strukturiert die digitale Baustelle. Fortschritt, Mängel, Prüfungen und Übergaben werden für die Projektsteuerung sichtbar.",
+      "updated": "Die konzeptionellen Ansichten der S21-Blendschutzwand verorten einen konkreten Bauteil. Von diesem Bezug aus verbindet Higherd Site.OS offene Punkte, Prüfungen und Übergaben mit dem jeweiligen Abschnitt."
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Was fehlt noch, bevor dieser Abschnitt übergeben werden kann?",
+      "updated": "Welcher Nachweis fehlt für diesen Abschnitt?"
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Wir richten mit Ihrer Bauleitung Prüfabschnitte, Verantwortliche und Nachweise für die Übergabe ein. Im gemeinsamen Termin arbeiten wir einen offenen Punkt bis zur nächsten Entscheidung durch.",
+      "updated": "Die Perspektive der Blendschutzwand macht den Prüfbereich sichtbar. Bauleitung und Projektleitung bestimmen den offenen Punkt, den zugehörigen Planstand und die verantwortliche Prüfrolle. Erst mit dieser Zuordnung lässt sich die nächste Entscheidung vorbereiten."
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Bauleitung und Projektleitung klären den Schritt",
+      "updated": "Aus dem Bauteil wird ein Prüfpaket"
+    },
+    {
+      "page": "10",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Prüfabschnitt mit Planbezug, Maßnahmenverantwortlichem und Übergabestatus. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+      "updated": "Die illustrative Planunterlage zeigt, wie Angaben für die Prüfung strukturiert werden. Der anschließende Workflow verbindet Dokument, zuständige Person und Aufgabe. Die Bauleitung kann damit den benötigten Nachweis bis zur Übergabe verfolgen."
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "A shared operational view of the site",
+      "updated": "Keep the component and its review in one work status"
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "Higherd Site.OS structures the digital construction environment so site information can feed project control.",
+      "updated": "The conceptual S21 glare-protection wall views locate a specific component. From that reference, Higherd Site.OS connects open issues, reviews and handovers to the relevant section."
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "What is still open before this section can be handed over?",
+      "updated": "Which evidence is missing for this section?"
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "We work with your site team to define inspection sections, owners and handover evidence. Together we trace an open site issue to the person who can decide it.",
+      "updated": "The glare-protection wall perspective makes the review area visible. The site team and project lead identify the open issue, the relevant drawing revision and the responsible reviewer. This connection provides the basis for the next decision."
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The site team and project lead agree the next step",
+      "updated": "Turn the component into a review package"
+    },
+    {
+      "page": "10",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "An inspection section linked to its drawing, action owner and handover status. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+      "updated": "The illustrative drawing document shows how review information is structured. The following workflow connects the document, accountable person and task. The site team can then trace the required evidence through to handover."
+    },
+    {
+      "page": "11",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Den freigegebenen Planstand erkennen",
+      "updated": "Frankfurt Hbf: vom Projektbezug zum Planstand"
+    },
+    {
+      "page": "11",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "BIM und Planmanagement macht Liefertermine, Prüfungen, Freigaben, Planstände und Schnittstellen für die Projektleitung nachvollziehbar.",
+      "updated": "Gesamtansicht und konzeptioneller Schnitt verorten die Planfrage im Frankfurt-Hbf-Beispiel. Das Planmanagement verbindet diesen Projektbezug mit Liefertermin, Revision, Prüfung und dem freigegebenen Stand."
+    },
+    {
+      "page": "11",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Wir bauen mit Ihrem Planungsteam den Planlauf auf, klären Prüfrollen und verfolgen Auflagen bis zur Freigabe. Die Bauleitung erhält einen Planstand mit zugehörigem Entscheid.",
+      "updated": "Im illustrativen Planlauf bleibt die Auflage aus Index A mit der betroffenen Stelle verbunden. Für Index B müssen Fachprüfung, Bestätigung der Bauüberwachung und Freigaberecht zusammenkommen. Der konzeptionelle Schnitt zeigt den räumlichen Bezug dieser Prüffrage."
+    },
+    {
+      "page": "11",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Die Programmleitung entscheidet über die Freigabe",
+      "updated": "Das Planregister hält den Revisionsbezug fest"
+    },
+    {
+      "page": "11",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Planregister, Prüfweg und Freigabenachweis je Revision. Fachprüfung und Bauüberwachung liefern die Entscheidungsgrundlage. Freigaberecht und Vertretung bleiben ausdrücklich benannt.",
+      "updated": "Der Registereintrag verankert Prüfung und Entscheidung im richtigen Index. Die folgenden Ansichten zeigen die Bedingung in Revision A, ihre Bearbeitung in Revision B und die freigegebene Ausgabe. Nachweis und Freigaberecht bleiben dem jeweiligen Planstand zugeordnet."
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Identify the drawing issue approved for use",
+      "updated": "Frankfurt Hbf: from project context to drawing revision"
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "BIM & Plan Management makes plan delivery, review, approval, index status, model quality and interfaces controllable for project management.",
+      "updated": "The whole view and conceptual section locate the drawing question in the Frankfurt Hbf example. Drawing management connects that context to the delivery date, revision, review and released issue."
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Which drawing revision can the site build from?",
+      "updated": "Which drawing revision can the site use?"
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "We set up the drawing review with your design team, assign reviewers and trace conditions to release. The site receives a drawing issue with the decision that authorises its use.",
+      "updated": "In the illustrative workflow, the condition in revision A stays connected to the affected location. Revision B brings together technical review, site confirmation and approval authority. The conceptual section gives this review question its spatial context."
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The programme lead makes the release decision",
+      "updated": "The drawing register retains the revision reference"
+    },
+    {
+      "page": "11",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "A drawing register, review route and release record for each revision. Technical and site reviews inform the decision. Release authority and deputy cover remain explicit.",
+      "updated": "The register anchors the review and decision to the correct revision. The following views show the condition in revision A, its response in revision B and the released issue. Evidence and release authority remain linked to the applicable drawing revision."
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Ein Informationsweg durch Ihre Systeme",
+      "updated": "Bestand und Informationsmodell aufeinander beziehen"
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Vernetzte Projektsysteme richten Daten, Prozesse, Rollen und vorhandene Werkzeuge auf den Informationsbedarf der Projektleitung aus.",
+      "updated": "Das Charlottenburg-Motiv zeigt den Anlagenbestand; die folgende konzeptionelle Ansicht macht die Zuordnung zum Modell greifbar. Ein gemeinsamer Informationsweg braucht dafür eine eindeutige Kennung, eine führende Quelle und klare Zuständigkeit."
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Wo im Modell liegt der Punkt aus dem Prüfbericht?",
+      "updated": "Denselben Anlagenpunkt in beiden Ansichten erkennen"
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Wir verfolgen einen echten Informationsweg durch Ihre Werkzeuge. Gemeinsam bestimmen wir führende Quelle, Kennung, Rechte und Zuständigkeit, bevor wir die Anbindung für diesen Weg ausarbeiten.",
+      "updated": "Der konzeptionelle Anlagenschnitt führt die Frage vom sichtbaren Bestand zur Modellstelle. An einem konkreten Prüfpunkt klären wir Quelle, Kennung, Zugriffsrechte und Verantwortung, bevor die Verbindung zwischen Systemen ausgearbeitet wird."
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Informationsverantwortliche klären die Anbindung",
+      "updated": "Die Quelle mit dem richtigen Projektbezug verbinden"
+    },
+    {
+      "page": "13",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Schnittstellenübersicht mit Datenquelle, Ziel, Zuordnung und verantwortlicher Person. Das Projektteam prüft Quelle, Kennung, Rechte und Zuständigkeit an einem echten Informationsweg, bevor die Verbindung ausgearbeitet wird.",
+      "updated": "Die illustrative Konfigurationsansicht erläutert, wie Quellen und Zielsysteme zugeordnet werden. Das Projektteam prüft diesen Informationsweg an einer gemeinsamen Kennung. Die weiteren Projektmotive zeigen getrennte Anwendungsfelder für dasselbe Prinzip."
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "One information flow across your systems",
+      "updated": "Connect the existing asset to its information model"
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "Connected Project Systems starts with the digital project architecture: processes, data, roles and systems are aligned to the management need.",
+      "updated": "The Charlottenburg photograph establishes the existing asset; the following conceptual view makes its relationship to the model tangible. A shared information flow needs a unique identifier, a source of record and clear ownership."
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Where in the model is the item in the review report?",
+      "updated": "Identify the same asset location in both views"
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "We trace one information flow through your tools. Together we identify the source of record, identifier, permissions and owner before designing the connection for that flow.",
+      "updated": "The conceptual plant section takes the question from the visible asset to its model location. At a specific review point, we agree the source, identifier, permissions and owner before developing the connection between systems."
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "Information owners agree the connection",
+      "updated": "Connect the source to the correct project reference"
+    },
+    {
+      "page": "13",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "An interface map with the source, destination, record mapping and owner. The project team checks the source, identifier, permissions and responsibility for one real information flow before the connection is designed.",
+      "updated": "The illustrative configuration view explains how sources and target systems are mapped. The project team checks this information flow using a shared identifier. The additional project images show separate applications of the same principle."
+    },
+    {
+      "page": "14",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Die Projektleitung prüft beide Besetzungen",
+      "updated": "Anforderungen vor der Auswahl prüfen"
+    },
+    {
+      "page": "14",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Suchprofil, geprüfte Anforderungen und begründete Shortlist je Rolle. Die Projektleitung prüft Fachnachweise, passende Erfahrung, Verantwortung und Verfügbarkeit, bevor sie über die Besetzung entscheidet.",
+      "updated": "Das UC07-Rollenprofil konkretisiert die Aufgaben für die Power-Platform-Entwicklung. Die laufende Aufgabenverfolgung erhält ein eigenes Profil für die studentische Unterstützung. Projektleitung und Recruitingteam prüfen für jede Rolle Anforderungen, Nachweise und Verfügbarkeit, bevor eine Empfehlung zur Besetzung wird."
+    },
+    {
+      "page": "14",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The project lead reviews both appointments",
+      "updated": "Review requirements before selecting people"
+    },
+    {
+      "page": "14",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "A role brief, evidence against requirements and a reasoned shortlist for each role. The project lead reviews technical evidence, relevant experience, responsibility and availability before deciding on an appointment.",
+      "updated": "The UC07 role brief specifies the Power Platform development work. Ongoing action tracking receives a separate brief for working-student support. The project lead and hiring team review requirements, evidence and availability for each role before a recommendation becomes an appointment."
+    },
+    {
+      "page": "16",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Projektleitung und Recruitingteam entscheiden",
+      "updated": "Eine prüfbare Shortlist für die Entscheidung"
+    },
+    {
+      "page": "16",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Abgestimmte Matchingkriterien, Talent Pool und dokumentierte Auswahlentscheidung. Projektleitung und Recruitingteam prüfen Kriterien, Nachweise und Verfügbarkeit. Sie bewerten die Teamprognose getrennt von der Passung zur Fachrolle.",
+      "updated": "Die Kandidatenübersicht führt die fachlichen Anforderungen mit Nachweisen und Verfügbarkeit zusammen. Projektleitung und Recruitingteam prüfen die Begründung jedes Vorschlags. Die anschließende Teamprojektion bleibt ein gesonderter Teil der Abwägung; die verantwortliche Person dokumentiert die Auswahl."
+    },
+    {
+      "page": "16",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The project lead and hiring team decide",
+      "updated": "A reviewable shortlist for the decision"
+    },
+    {
+      "page": "16",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "Agreed matching criteria, a talent pool and a documented selection decision. The project lead and hiring team review the criteria, evidence and availability. They assess the team projection separately from the specialist’s fit for the role.",
+      "updated": "The candidate overview connects technical requirements with evidence and availability. The project lead and hiring team examine the reasons for each recommendation. The subsequent team projection remains a separate part of the assessment; the accountable person records the selection."
+    },
+    {
+      "page": "19",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "In einem illustrativen Bahnelektrifizierungsprojekt verfolgen Ingenieure offene Freigaben, während die Projektleitung abwesend ist. Zwei getrennte Rollen übernehmen die Aufgaben: Eine Entwicklungskraft richtet Vertretungswege ein; eine studentische Kraft hält Entscheidungen, Zuständige und Fristen aktuell.",
+      "updated": "Das konzeptionelle Coburg-Motiv eröffnet den Bahnkontext. Im illustrativen UC07-Bahnelektrifizierungsszenario bleiben Freigaben während der Abwesenheit der Projektleitung liegen. Eine Entwicklungskraft richtet Vertretungswege ein; eine studentische Kraft hält Entscheidungen, Zuständige und Fristen aktuell."
+    },
+    {
+      "page": "19",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "In an illustrative railway electrification project, engineers keep chasing approvals while the project lead is away. Two distinct roles address the work: a developer sets up deputy routing, while a working student keeps decisions, owners and deadlines current.",
+      "updated": "The conceptual Coburg view establishes the railway setting. In the illustrative UC07 railway-electrification scenario, approvals wait while the project lead is away. A developer sets up deputy routing; a working student keeps decisions, owners and deadlines current."
+    },
+    {
+      "page": "20",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Eine Rolle, zwei Kapazitätsszenarien",
+      "updated": "Eine Projektaufgabe, zwei Kapazitätsoptionen"
+    },
+    {
+      "page": "20",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Eine neue Leitung wird mit 39 Wochenstunden modelliert. Die interne Variante ordnet der neuen Aufgabe 16 Stunden zu; 23 Stunden bleiben im Herkunftsprojekt. Die Abteilungsleitung prüft die Annahmen, bevor sie eine Variante zur Freigabe weitergibt.",
+      "updated": "Der konzeptionelle Gateway-Gardens-Schnitt verortet die Aufgabe, für die Leitungskapazität benötigt wird. Die Demo vergleicht eine neue Leitung mit 39 Wochenstunden und interne Verstärkung mit 16 Stunden; 23 Stunden bleiben im Herkunftsprojekt. Beide Optionen werden an denselben Zielen geprüft."
+    },
+    {
+      "page": "20",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Die Abteilungsleitung prüft die Abwägung",
+      "updated": "Den gemeinsamen Ausgangswert des Teams prüfen"
+    },
+    {
+      "page": "20",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Die Abteilungsleitung prüft verfügbare Kapazität, bestehende Zusagen und die Annahmen beider Varianten. Der Szenarienvergleich unterstützt die Personalentscheidung. Tatsächliche Teamwerte werden nach der Umsetzung gesondert gemessen.",
+      "updated": "Die Teamansicht zeigt die Ausgangssituation vor dem Vergleich. Die Abteilungsleitung prüft verfügbare Kapazität und bestehende Zusagen. Auf dieser Grundlage werden interne Verstärkung und externe Besetzung als Alternativen bewertet; die tatsächliche Teamwirkung wird nach der Entscheidung gesondert gemessen."
+    },
+    {
+      "page": "20",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "One role, two capacity scenarios",
+      "updated": "One project responsibility, two capacity options"
+    },
+    {
+      "page": "20",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "A new lead is modelled at 39 hours per week. The internal option assigns 16 hours to the new responsibility and leaves 23 hours on the source project. The department lead compares the assumptions before sending an option for approval.",
+      "updated": "The conceptual Gateway Gardens section locates the work that needs leadership capacity. The demo compares a new lead with 39 hours per week and internal support with 16 hours; 23 hours remain on the originating project. Both options are assessed against the same goals."
+    },
+    {
+      "page": "20",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "The department lead tests the trade-off",
+      "updated": "Review the shared team baseline"
+    },
+    {
+      "page": "20",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "The department lead checks available capacity, existing commitments and the assumptions behind each option. The scenario comparison supports a staffing decision; observed team results are measured separately after implementation.",
+      "updated": "The team view shows the starting point before comparison. The department lead checks available capacity and existing commitments. Internal support and external hiring are assessed as alternatives against this baseline; actual team impact is measured separately after the decision."
+    },
+    {
+      "page": "21",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Das UC06-Beispiel zur Inbetriebnahme benötigt innerhalb von acht Wochen zwei Vollzeitäquivalente in der Schutztechnik. Arbeitspaket WP-EL-042 verbindet die fachlichen Anforderungen mit Nachweisen, Verfügbarkeit und einer modellierten Sicht auf die Zusammenarbeit im Team.",
+      "updated": "Der konzeptionelle Unterweser-Anlagenschnitt veranschaulicht den technischen Einsatzbereich. Im illustrativen UC06-Beispiel benötigt das Arbeitspaket WP-EL-042 innerhalb von acht Wochen zwei Vollzeitäquivalente in der Schutztechnik. Anforderungen, Nachweise und Verfügbarkeit führen zur begründeten Auswahl."
+    },
+    {
+      "page": "21",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "The UC06 commissioning example needs two full-time equivalents in protection engineering within eight weeks. Work package WP-EL-042 connects the technical requirements with candidate evidence, availability and a projected view of how the team works.",
+      "updated": "The conceptual Unterweser converter section illustrates the technical setting. In the illustrative UC06 example, work package WP-EL-042 needs two full-time equivalents in protection engineering within eight weeks. Requirements, evidence and availability support a reasoned selection."
+    },
+    {
+      "page": "23",
+      "language": "DE",
+      "section": "2",
+      "slot": 0,
+      "previous": "Mit einem vergleichbaren Vorgang beginnen",
+      "updated": "Vom Projektbeispiel zur vergleichbaren Messung"
+    },
+    {
+      "page": "23",
+      "language": "DE",
+      "section": "2",
+      "slot": 1,
+      "previous": "Wählen Sie einen wiederkehrenden Plansatz oder eine Einreichung. Legen Sie vollständigen Eingang, Prüfung und Freigabe fest. Erfassen Sie vor der Änderung einen Ausgangswert und vergleichen Sie gleichartige Vorgänge in vergleichbaren Zeiträumen.",
+      "updated": "Der konzeptionelle Riederwaldtunnel-Schnitt veranschaulicht das Bauumfeld. Für die Messung wählen Sie einen wiederkehrenden Plansatz oder eine Einreichung und definieren vollständigen Eingang, Prüfung und Freigabe. Vergleichen Sie gleichartige Vorgänge über einen festgelegten Zeitraum."
+    },
+    {
+      "page": "23",
+      "language": "DE",
+      "section": "4",
+      "slot": 0,
+      "previous": "Ziel und Messverantwortung vereinbaren",
+      "updated": "Eingang und Freigabe als Messpunkte festhalten"
+    },
+    {
+      "page": "23",
+      "language": "DE",
+      "section": "4",
+      "slot": 1,
+      "previous": "Die Prozessverantwortlichen prüfen den Ausgangswert und vereinbaren vor dem Pilot ein Ziel. Sie legen Messzeitpunkt, vergleichbare Vorgänge und die Person fest, die das Ergebnis bewertet und den nächsten Schritt entscheidet.",
+      "updated": "Die Messvorlage erfasst, wann ein vollständiger Vorgang eingeht und wann er autorisiert freigegeben wird. Die Prozessverantwortlichen legen Ausgangswert, Ziel und Nachmessung fest. Erfasster Arbeitsaufwand bleibt von der verstrichenen Wartezeit getrennt."
+    },
+    {
+      "page": "23",
+      "language": "EN",
+      "section": "2",
+      "slot": 0,
+      "previous": "Start with a comparable package",
+      "updated": "From the project example to a comparable measurement"
+    },
+    {
+      "page": "23",
+      "language": "EN",
+      "section": "2",
+      "slot": 1,
+      "previous": "Choose a recurring drawing or submission package and agree what counts as complete receipt, review and release. Record a baseline before changing the process. Compare equivalent package types over comparable periods.",
+      "updated": "The conceptual Riederwald tunnel section illustrates the construction setting. For measurement, choose a recurring drawing or submission package and define complete receipt, review and release. Compare equivalent packages over an agreed period."
+    },
+    {
+      "page": "23",
+      "language": "EN",
+      "section": "4",
+      "slot": 0,
+      "previous": "Agree a target and a measurement owner",
+      "updated": "Record receipt and release as measurement points"
+    },
+    {
+      "page": "23",
+      "language": "EN",
+      "section": "4",
+      "slot": 1,
+      "previous": "The process owner validates the baseline and agrees a target before the pilot. Decide when to repeat the measurement, which packages are comparable and who will review the result and the next action.",
+      "updated": "The template records when a complete package arrives and when its release is authorised. The process owner agrees the baseline, target and follow-up. Recorded handling effort remains separate from elapsed waiting time."
+    },
+    {
+      "page": "24",
+      "language": "DE",
+      "section": "3",
+      "slot": 0,
+      "previous": "Unterschiedliche Messgrößen getrennt lesen",
+      "updated": "Arbeit, Fähigkeiten und Kapazität zuerst festhalten"
+    },
+    {
+      "page": "24",
+      "language": "DE",
+      "section": "3",
+      "slot": 1,
+      "previous": "Ein Kandidaten-Matchwert beschreibt die Passung zu den Rollenanforderungen. Eine Veränderung in einer einzelnen Ways-of-Working-Dimension und das gesamte Teambarometer sind andere Größen. Jede wird anhand ihres eigenen Ausgangswerts, Ziels und Verfahrens bewertet.",
+      "updated": "Die Messvorlage beginnt beim Arbeitspaket: Welche Fähigkeiten werden benötigt, welche Stunden sind verfügbar und welche Zusagen gelten bereits? Diese Ausgangslage trägt den späteren Szenarienvergleich. Rollenpassung, modellierte Teamwirkung und gemessene Entwicklung werden jeweils mit eigener Definition bewertet."
+    },
+    {
+      "page": "24",
+      "language": "EN",
+      "section": "3",
+      "slot": 0,
+      "previous": "Keep different measures separate",
+      "updated": "Record the work, capabilities and capacity first"
+    },
+    {
+      "page": "24",
+      "language": "EN",
+      "section": "3",
+      "slot": 1,
+      "previous": "A candidate match score describes fit against role requirements. A change in one Ways of Working dimension and the overall team barometer are different measures. Read each against its own baseline, target and method.",
+      "updated": "The measurement template starts with the work package: which capabilities are required, which hours are available and which commitments already exist? This baseline supports the later scenario comparison. Role fit, modelled team impact and observed development each retain their own definition."
+    }
+  ],
+  "pages": {
+    "03": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Vom Baufeld zum prüfbaren Abschnitt",
+            "Das Baufeld Unterweser zeigt den technischen Kontext: Fundamente, Anlagen und Schnittstellen müssen prüfbar abgegrenzt werden. Wir verbinden den jeweiligen Abschnitt mit Prüftermin, Nachweis und Verantwortung."
+          ],
+          "3": [
+            "Welche Prüfung hält den nächsten Abschnitt auf?",
+            "Am konzeptionellen Fundamentbeispiel wird der Prüfumfang konkret. Bauleitung und Projektleitung grenzen den Abschnitt ab, verbinden offene Punkte mit dem Planstand und legen fest, welche Nachweise die nächste Entscheidung benötigt.",
+            "Prüfabschnitt und benötigte Abnahmenachweise benennen.",
+            "Den offenen Punkt mit dem aktuellen Planstand verbinden.",
+            "Prüfrolle und Verantwortung für das Nachfassen klären.",
+            "Fälligkeit und nächste Entscheidung festhalten."
+          ],
+          "4": [
+            "Verantwortung bis zur Übergabe festhalten",
+            "Die illustrative Konverterbaustelle führt den Prüfpunkt zurück zur Ausführung. Die Bauleitung stellt die Nachweise bereit; die Projektleitung klärt mit der entscheidungsberechtigten Person, was freigegeben werden kann und welcher Punkt weiter offen bleibt.",
+            "Straßenbauprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "From the construction field to a reviewable section",
+            "The Unterweser construction field establishes the technical context: foundations, equipment and interfaces need a defined inspection scope. We connect each section with its review date, evidence and accountable person."
+          ],
+          "3": [
+            "Which inspection is holding up the next section?",
+            "The conceptual foundation view makes the inspection scope concrete. The site team and project lead define the section, connect open issues to the drawing revision and agree the evidence needed for the next decision.",
+            "Name the inspection section and required acceptance evidence.",
+            "Connect the open item to the current drawing revision.",
+            "Agree who reviews it and who follows up.",
+            "Record the due date and the next decision."
+          ],
+          "4": [
+            "Keep ownership clear through handover",
+            "The illustrative converter-site scene connects the inspection issue back to construction. The site team supplies the evidence; the project lead and authorised decision-maker agree what can be released and what remains open.",
+            "See the road project case"
+          ]
+        }
+      }
+    },
+    "04": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Prüfung, Entscheidung und Revision verbinden",
+            "Wir legen mit Ihnen fest, welche Prüfungen abgeschlossen sein müssen, wer entscheiden darf und wer bei Abwesenheit vertritt. Ein Musterfall zeigt, wie Auflagen, Entscheidung und betroffene Revision zusammenbleiben."
+          ],
+          "3": [
+            "Wer darf den nächsten Planstand freigeben?",
+            "Wir bauen mit Ihrem Planungsteam den Planlauf auf, klären Prüfrollen und verfolgen Auflagen bis zur Freigabe. Die Bauleitung erhält einen Planstand mit zugehörigem Entscheid.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Programmleitung entscheidet über die Freigabe",
+            "Planregister, Prüfweg und Freigabenachweis je Revision. Fachprüfung und Bauüberwachung liefern die Entscheidungsgrundlage. Freigaberecht und Vertretung bleiben ausdrücklich benannt.",
+            "Bahnhofsprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Connect review, decision and revision",
+            "We agree which reviews must be complete, who can decide and who acts as deputy. A worked example shows how to keep conditions, decisions and revisions together."
+          ],
+          "3": [
+            "Who has authority to release the next drawing revision?",
+            "We set up the drawing review with your design team, assign reviewers and trace conditions to release. The site receives a drawing issue with the decision that authorises its use.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The programme lead makes the release decision",
+            "A drawing register, review route and release record for each revision. Technical and site reviews inform the decision. Release authority and deputy cover remain explicit.",
+            "See the station case"
+          ]
+        }
+      }
+    },
+    "06": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Gateway Gardens: vom Projektumfeld zur Bauaufgabe",
+            "Luftbild und Baustellenansichten verorten die Arbeit in Gateway Gardens. Für den nächsten Bauabschnitt müssen Planstand, Prüfungen, Übergabe und die verfügbare Projektleitung zusammenpassen."
+          ],
+          "3": [
+            "Was braucht der nächste Bauabschnitt?",
+            "Die Baustellenübersicht macht den Umfang der Aufgabe greifbar. Die Projektleitung klärt zuerst Planstand, offene Prüfungen und Freigabe. Daraus wird sichtbar, welche Koordination und Kapazität für die Ausführung bereitstehen müssen.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Aufgabe mit verfügbarer Kapazität verbinden",
+            "Die Plattformansicht zeigt interne Verstärkung im illustrativen Gateway-Gardens-Planungsszenario. Die Abteilungsleitung prüft verfügbare Stunden und bestehende Zusagen. Im zugehörigen Anwendungsfall wird diese Option mit einer neuen Besetzung der Projektleitung verglichen.",
+            "Bahnhofsprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Gateway Gardens: from project setting to construction work",
+            "The aerial and site views place the work in Gateway Gardens. The next construction section needs an agreed drawing revision, reviews, handover requirements and available project leadership."
+          ],
+          "3": [
+            "What does the next construction section need?",
+            "The site overview makes the scope of work tangible. The project lead first agrees the drawing revision, outstanding reviews and release requirements. This identifies the coordination and capacity needed for delivery.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "Connect the work to available capacity",
+            "The platform view shows internal support in the illustrative Gateway Gardens planning scenario. The department lead checks available hours and existing commitments. The associated use case compares this option with a new appointment for project leadership.",
+            "See the station case"
+          ]
+        }
+      }
+    },
+    "07": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Vom Projektkontext zur offenen Entscheidung",
+            "Das konzeptionelle Tunnelmotiv am Frankenschnellweg eröffnet den Projektkontext. Die folgenden Produktansichten erläutern, wie ein betroffener Abschnitt mit Modell, Planunterlage und offener Aufgabe verbunden wird."
+          ],
+          "3": [
+            "Welches Detail braucht eine Entscheidung?",
+            "Der konzeptionelle Stützwandschnitt grenzt die technische Frage ein. Von dieser Stelle aus werden die benötigte Unterlage, der Prüfweg und die zuständige Rolle bestimmt. So bleibt die nächste Aufgabe mit ihrem Projektbezug verbunden.",
+            "Mit einem Plansatz und seinen Zielformaten beginnen.",
+            "Quellfelder den Vorlagen der Empfänger zuordnen.",
+            "Prüfrollen, Abhängigkeiten und Übergaben benennen.",
+            "Fristen, Vertretung und Eskalation vereinbaren."
+          ],
+          "4": [
+            "Aus dem Prüfpunkt wird eine zugewiesene Aufgabe",
+            "Die Projektübersicht führt offene Aufgaben und Zuständigkeiten zusammen. Modell, Zeichnung und Aufgabenansicht zeigen den Weg zum nächsten Schritt. Der verlinkte Planlauf am Frankfurt Hbf ist ein verwandtes Anwendungsbeispiel für dieselbe Freigabelogik.",
+            "Plansatz im Beispiel ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "From project context to the open decision",
+            "The conceptual Frankenschnellweg tunnel view establishes the project setting. The product views explain how an affected section can be connected to its model, drawing and outstanding task."
+          ],
+          "3": [
+            "Which detail needs a decision?",
+            "The conceptual retaining-wall section narrows down the technical question. That location determines the required document, review route and accountable role. The next task stays connected to its project context.",
+            "Start with one drawing package and its required formats.",
+            "Map source fields to each recipient’s template.",
+            "Name reviewers, dependencies and handover points.",
+            "Agree due dates, deputy cover and escalation."
+          ],
+          "4": [
+            "Turn the review issue into an assigned task",
+            "The project overview brings open tasks and owners together. Model, drawing and task views show the route to the next action. The linked Frankfurt Hbf drawing workflow is a related application of the same approval logic.",
+            "See the drawing package"
+          ]
+        }
+      }
+    },
+    "08": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Die Arbeit bestimmt die Besetzung",
+            "Higherd klärt mit der Projektleitung, welche Aufgaben anfallen, und unterstützt bei der Besetzung einzelner Rollen oder eines Projektteams."
+          ],
+          "3": [
+            "Wer übernimmt die Arbeit, die heute liegen bleibt?",
+            "Eine aufgeschobene Aufgabe kann eine einzelne Fachkraft oder ein Team mit verlässlicher Vertretung erfordern. Klären Sie Arbeit, Verantwortung und Termin, bevor Sie den Besetzungsweg wählen.",
+            "Arbeitspaket und verantwortliche Rolle definieren.",
+            "Benötigte Fachkenntnisse und Nachweise bestimmen.",
+            "Kapazität, Verfügbarkeit und Starttermin prüfen.",
+            "Einzelsuche oder Auftrag für ein Projektteam wählen."
+          ],
+          "4": [
+            "Die Projektleitung vereinbart den Teamauftrag",
+            "Ein vereinbarter Rollen- oder Teamauftrag mit Nachweisanforderungen, Kapazität, Verantwortung und Starttermin. Team und Projektleitung klären die Verantwortung für wiederkehrende Aufgaben, die Vertretung und die Voraussetzungen für die Übergabe.",
+            "Bahnprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "The work defines the staffing need",
+            "Higherd works with the project lead to define the work and staff an individual role or a project team."
+          ],
+          "3": [
+            "Who will take on the work that keeps getting deferred?",
+            "A postponed task can require one specialist or a team with reliable cover. Define the actual work, accountability and delivery date before choosing the staffing route.",
+            "Define the work package and accountable role.",
+            "Identify the skills and evidence the work requires.",
+            "Check capacity, availability and the start date.",
+            "Choose an individual search or a project-team mandate."
+          ],
+          "4": [
+            "The project lead agrees the team mandate",
+            "An agreed role or team mandate with evidence requirements, capacity, owners and a defined start. The team and project lead agree who owns recurring tasks, who provides cover and what must be in place at handover.",
+            "See the railway case"
+          ]
+        }
+      }
+    },
+    "09": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Unternehmensziele geben der Personalentscheidung Richtung",
+            "Die Unternehmensübersicht verbindet Workforce und Transformation. Legen Sie den Ausgangswert fest und prüfen Sie, zu welchen der sechs Ziele eine Maßnahme beitragen soll. Dieser gemeinsame Bezug bleibt beim Wechsel auf die Projektebene erhalten."
+          ],
+          "3": [
+            "Welche Projektaufgabe braucht eine andere Besetzung?",
+            "Die Projektansicht übersetzt das Unternehmensziel in eine konkrete Kapazitäts- und Kompetenzfrage. Vergleichen Sie interne Verstärkung und externe Besetzung mit denselben Annahmen, bevor Sie deren modellierten Beitrag zu den Zielen bewerten.",
+            "Unternehmens- oder Teamziel und Ausgangswert bestimmen.",
+            "Interne Kapazität und externe Besetzung vergleichen.",
+            "Annahmen jedes Szenarios dokumentieren.",
+            "Zeitpunkt und Methode der Nachmessung vereinbaren."
+          ],
+          "4": [
+            "Maßnahme, Verantwortung und Nachmessung verbinden",
+            "Das Maßnahmen- und Entscheidungsregister hält fest, welche Option geprüft wird, wer entscheidet und welche Annahmen gelten. Vereinbaren Sie zugleich die spätere Messung. Die tatsächliche Entwicklung fließt anschließend in den nächsten Szenarienvergleich ein.",
+            "Besetzungsszenario ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Company goals give workforce decisions direction",
+            "The enterprise overview connects the workforce with transformation. Define the baseline and identify which of the six goals a measure should support. This shared context stays in place when moving to the project level."
+          ],
+          "3": [
+            "Which project task needs a different staffing choice?",
+            "The project view translates the company goal into a specific question about capacity and capability. Compare internal support and external hiring using the same assumptions before assessing their modelled contribution to the goals.",
+            "Define the company or team goal and the starting point.",
+            "Compare internal capacity with an external appointment.",
+            "Record the assumptions behind each scenario.",
+            "Agree when and how observed results will be reviewed."
+          ],
+          "4": [
+            "Connect the measure, its owner and follow-up",
+            "The measures and decision register records the option under review, the decision-maker and the assumptions. Agree the follow-up measurement at the same time. Actual development then informs the next scenario comparison.",
+            "See the staffing scenario"
+          ]
+        }
+      }
+    },
+    "10": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Bauteil und Prüfung im selben Arbeitsstand",
+            "Die konzeptionellen Ansichten der S21-Blendschutzwand verorten einen konkreten Bauteil. Von diesem Bezug aus verbindet Higherd Site.OS offene Punkte, Prüfungen und Übergaben mit dem jeweiligen Abschnitt."
+          ],
+          "3": [
+            "Welcher Nachweis fehlt für diesen Abschnitt?",
+            "Die Perspektive der Blendschutzwand macht den Prüfbereich sichtbar. Bauleitung und Projektleitung bestimmen den offenen Punkt, den zugehörigen Planstand und die verantwortliche Prüfrolle. Erst mit dieser Zuordnung lässt sich die nächste Entscheidung vorbereiten.",
+            "Prüfabschnitt und benötigte Abnahmenachweise benennen.",
+            "Den offenen Punkt mit dem aktuellen Planstand verbinden.",
+            "Prüfrolle und Verantwortung für das Nachfassen klären.",
+            "Fälligkeit und nächste Entscheidung festhalten."
+          ],
+          "4": [
+            "Aus dem Bauteil wird ein Prüfpaket",
+            "Die illustrative Planunterlage zeigt, wie Angaben für die Prüfung strukturiert werden. Der anschließende Workflow verbindet Dokument, zuständige Person und Aufgabe. Die Bauleitung kann damit den benötigten Nachweis bis zur Übergabe verfolgen.",
+            "Straßenbauprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Keep the component and its review in one work status",
+            "The conceptual S21 glare-protection wall views locate a specific component. From that reference, Higherd Site.OS connects open issues, reviews and handovers to the relevant section."
+          ],
+          "3": [
+            "Which evidence is missing for this section?",
+            "The glare-protection wall perspective makes the review area visible. The site team and project lead identify the open issue, the relevant drawing revision and the responsible reviewer. This connection provides the basis for the next decision.",
+            "Name the inspection section and required acceptance evidence.",
+            "Connect the open item to the current drawing revision.",
+            "Agree who reviews it and who follows up.",
+            "Record the due date and the next decision."
+          ],
+          "4": [
+            "Turn the component into a review package",
+            "The illustrative drawing document shows how review information is structured. The following workflow connects the document, accountable person and task. The site team can then trace the required evidence through to handover.",
+            "See the road project case"
+          ]
+        }
+      }
+    },
+    "11": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Frankfurt Hbf: vom Projektbezug zum Planstand",
+            "Gesamtansicht und konzeptioneller Schnitt verorten die Planfrage im Frankfurt-Hbf-Beispiel. Das Planmanagement verbindet diesen Projektbezug mit Liefertermin, Revision, Prüfung und dem freigegebenen Stand."
+          ],
+          "3": [
+            "Welchen Planstand darf die Baustelle verwenden?",
+            "Im illustrativen Planlauf bleibt die Auflage aus Index A mit der betroffenen Stelle verbunden. Für Index B müssen Fachprüfung, Bestätigung der Bauüberwachung und Freigaberecht zusammenkommen. Der konzeptionelle Schnitt zeigt den räumlichen Bezug dieser Prüffrage.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Das Planregister hält den Revisionsbezug fest",
+            "Der Registereintrag verankert Prüfung und Entscheidung im richtigen Index. Die folgenden Ansichten zeigen die Bedingung in Revision A, ihre Bearbeitung in Revision B und die freigegebene Ausgabe. Nachweis und Freigaberecht bleiben dem jeweiligen Planstand zugeordnet.",
+            "Bahnhofsprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Frankfurt Hbf: from project context to drawing revision",
+            "The whole view and conceptual section locate the drawing question in the Frankfurt Hbf example. Drawing management connects that context to the delivery date, revision, review and released issue."
+          ],
+          "3": [
+            "Which drawing revision can the site use?",
+            "In the illustrative workflow, the condition in revision A stays connected to the affected location. Revision B brings together technical review, site confirmation and approval authority. The conceptual section gives this review question its spatial context.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The drawing register retains the revision reference",
+            "The register anchors the review and decision to the correct revision. The following views show the condition in revision A, its response in revision B and the released issue. Evidence and release authority remain linked to the applicable drawing revision.",
+            "See the station case"
+          ]
+        }
+      }
+    },
+    "12": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Wiederkehrende Prüfungen verbindlich abbilden",
+            "Workflow Automation strukturiert wiederkehrende Prüfungen und Freigaben mit festgelegten Rollen, Fristen und Eskalationswegen."
+          ],
+          "3": [
+            "Ein Plansatz, zwei Auftraggeber. Wer prüft welche Fassung?",
+            "Bringen Sie einen Plansatz und die Zielvorlagen mit. Wir erfassen die Feldzuordnung und legen mit den Beteiligten Prüfrollen, Fristen und Übergaben für den ersten Ablauf fest.",
+            "Mit einem Plansatz und seinen Zielformaten beginnen.",
+            "Quellfelder den Vorlagen der Empfänger zuordnen.",
+            "Prüfrollen, Abhängigkeiten und Übergaben benennen.",
+            "Fristen, Vertretung und Eskalation vereinbaren."
+          ],
+          "4": [
+            "Die Prozessverantwortlichen klären den Prüfweg",
+            "Ein abgestimmter Musterablauf mit Vorlage, Rollen und Übergabepunkten. Die Beteiligten des ersten Ablaufs bestätigen benötigte Unterlagen, Prüfrollen und Übergaben, bevor der Prozess im Alltag eingesetzt wird.",
+            "Plansatz im Beispiel ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Make recurring reviews explicit",
+            "Workflow Automation standardises recurring review, approval and action processes with defined roles, deadlines and escalation."
+          ],
+          "3": [
+            "One drawing package, two client formats. Who reviews each one?",
+            "Bring one drawing package and the target templates. We map the fields and agree review roles, deadlines and handovers with the people responsible for the first workflow.",
+            "Start with one drawing package and its required formats.",
+            "Map source fields to each recipient’s template.",
+            "Name reviewers, dependencies and handover points.",
+            "Agree due dates, deputy cover and escalation."
+          ],
+          "4": [
+            "The process owner agrees the review route",
+            "An agreed reference workflow with templates, roles and handover points. The people responsible for the first workflow confirm the required documents, review roles and handovers before the process is put into use.",
+            "See the drawing package"
+          ]
+        }
+      }
+    },
+    "13": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Bestand und Informationsmodell aufeinander beziehen",
+            "Das Charlottenburg-Motiv zeigt den Anlagenbestand; die folgende konzeptionelle Ansicht macht die Zuordnung zum Modell greifbar. Ein gemeinsamer Informationsweg braucht dafür eine eindeutige Kennung, eine führende Quelle und klare Zuständigkeit."
+          ],
+          "3": [
+            "Denselben Anlagenpunkt in beiden Ansichten erkennen",
+            "Der konzeptionelle Anlagenschnitt führt die Frage vom sichtbaren Bestand zur Modellstelle. An einem konkreten Prüfpunkt klären wir Quelle, Kennung, Zugriffsrechte und Verantwortung, bevor die Verbindung zwischen Systemen ausgearbeitet wird.",
+            "Einen Prüfpunkt auswählen, der in zwei Systemen vorkommt.",
+            "Führende Quelle und gemeinsame Kennung bestimmen.",
+            "Zugriffsrechte und Informationsverantwortung prüfen.",
+            "Denselben Punkt durch Modell und Prüfung verfolgen."
+          ],
+          "4": [
+            "Die Quelle mit dem richtigen Projektbezug verbinden",
+            "Die illustrative Konfigurationsansicht erläutert, wie Quellen und Zielsysteme zugeordnet werden. Das Projektteam prüft diesen Informationsweg an einer gemeinsamen Kennung. Die weiteren Projektmotive zeigen getrennte Anwendungsfelder für dasselbe Prinzip.",
+            "Straßenbauprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Connect the existing asset to its information model",
+            "The Charlottenburg photograph establishes the existing asset; the following conceptual view makes its relationship to the model tangible. A shared information flow needs a unique identifier, a source of record and clear ownership."
+          ],
+          "3": [
+            "Identify the same asset location in both views",
+            "The conceptual plant section takes the question from the visible asset to its model location. At a specific review point, we agree the source, identifier, permissions and owner before developing the connection between systems.",
+            "Choose one finding that appears in two systems.",
+            "Identify the source of record and shared identifier.",
+            "Check access rights and who owns the information.",
+            "Trace the same finding through the model and review."
+          ],
+          "4": [
+            "Connect the source to the correct project reference",
+            "The illustrative configuration view explains how sources and target systems are mapped. The project team checks this information flow using a shared identifier. The additional project images show separate applications of the same principle.",
+            "See the road project case"
+          ]
+        }
+      }
+    },
+    "14": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Vom Arbeitspaket zum Suchauftrag",
+            "Engineering Recruiting übersetzt Projektumfang, Verantwortung, Kompetenzbedarf und Projektphase in einen konkreten Suchauftrag."
+          ],
+          "3": [
+            "Wer übernimmt Freigaben, wenn die Projektleitung im Urlaub ist?",
+            "Wir übersetzen das Arbeitspaket in zwei getrennte Suchprofile, sprechen geeignete Menschen an und besprechen mit Ihnen die Belege je Anforderung. Sie erhalten für jede Rolle eine begründete Auswahl.",
+            "Freigabe- und Vertretungsabläufe für die Entwicklung klären.",
+            "Aufgabenverfolgung und Registerpflege getrennt beschreiben.",
+            "Nachweise an den Anforderungen jeder Rolle prüfen.",
+            "Verfügbarkeit und Vertretung für die Aufgaben klären."
+          ],
+          "4": [
+            "Anforderungen vor der Auswahl prüfen",
+            "Das UC07-Rollenprofil konkretisiert die Aufgaben für die Power-Platform-Entwicklung. Die laufende Aufgabenverfolgung erhält ein eigenes Profil für die studentische Unterstützung. Projektleitung und Recruitingteam prüfen für jede Rolle Anforderungen, Nachweise und Verfügbarkeit, bevor eine Empfehlung zur Besetzung wird.",
+            "Bahnprojekt ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "From a work package to a search mandate",
+            "Engineering Recruiting translates project scope, role accountability, competence demand and delivery phase into a qualified search mandate."
+          ],
+          "3": [
+            "Who will keep approvals moving when the project lead is on leave?",
+            "We turn the work into two distinct role briefs, approach suitable candidates and review evidence against each requirement with you. You receive a shortlist and a reason for each recommendation.",
+            "Define the approval-routing work for the developer.",
+            "Define action tracking and records for the working student.",
+            "Check evidence against the requirements of each role.",
+            "Confirm availability and who will cover the work."
+          ],
+          "4": [
+            "Review requirements before selecting people",
+            "The UC07 role brief specifies the Power Platform development work. Ongoing action tracking receives a separate brief for working-student support. The project lead and hiring team review requirements, evidence and availability for each role before a recommendation becomes an appointment.",
+            "See the railway case"
+          ]
+        }
+      }
+    },
+    "15": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Kapazität für den laufenden Projektbetrieb",
+            "Digital Teams as a Service stellt Projektteams passend zu Arbeitspaketen, Rollen, Schnittstellen und Kapazitätsbedarf zusammen."
+          ],
+          "3": [
+            "Wer betreibt den Prozess nach dem ersten Projekttag?",
+            "Wir definieren mit Ihnen den Auftrag für PMO und digitale Projektunterstützung. Wir klären Rollen, Kapazität und Vertretung, richten Aufgabenlisten ein und vereinbaren, wie Sie die Übergabe abnehmen.",
+            "Arbeitspaket für PMO oder digitale Unterstützung abgrenzen.",
+            "Rollen, Kapazität und Vertretung vereinbaren.",
+            "Maßnahmenliste und Berichtsrhythmus einrichten.",
+            "Die Abnahme der Übergabe festlegen."
+          ],
+          "4": [
+            "Die Projektleitung vereinbart den Teamauftrag",
+            "Teamauftrag, Rollen und Kapazitäten, Maßnahmenliste und vereinbarte Übergabe. Team und Projektleitung klären die Verantwortung für wiederkehrende Aufgaben, die Vertretung und die Voraussetzungen für die Übergabe.",
+            "Gateway Gardens ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Capacity for day-to-day project delivery",
+            "Digital Teams as a Service mobilises project capability against defined work packages, roles, interfaces and capacity requirements."
+          ],
+          "3": [
+            "Who runs the process after the first day on site?",
+            "We scope a PMO and digital delivery team with you. We agree roles, capacity and deputy cover, set up working registers and define how you will accept the handover.",
+            "Define the PMO or digital delivery work package.",
+            "Agree roles, capacity and deputy cover.",
+            "Set up the working register and reporting rhythm.",
+            "Define how the handover will be accepted."
+          ],
+          "4": [
+            "The project lead agrees the team mandate",
+            "A team brief, role and capacity plan, action register and agreed handover. The team and project lead agree who owns recurring tasks, who provides cover and what must be in place at handover.",
+            "See Gateway Gardens"
+          ]
+        }
+      }
+    },
+    "16": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Rollenanforderungen und Nachweise vergleichen",
+            "Die Talent Matching Platform führt Rollenanforderungen, Kompetenzen, Erfahrung und Arbeitsumfeld zu einer begründeten Shortlist zusammen."
+          ],
+          "3": [
+            "Welche Fachkraft schließt die Lücke in der Inbetriebnahme?",
+            "Wir leiten die Anforderungen aus Ihrem Arbeitspaket ab und kalibrieren mit Ihnen Kriterien, Nachweise und Zielwerte. Im Review prüfen Sie mit uns, welche Annahmen die Rangfolge und die Teamprognose beeinflussen.",
+            "Fachliche Anforderungen des Arbeitspakets festlegen.",
+            "Starttermin und verfügbare Arbeitskapazität prüfen.",
+            "Nachweise mit jedem Auswahlkriterium abgleichen.",
+            "Rollenpassung und modellierte Teamwirkung trennen."
+          ],
+          "4": [
+            "Eine prüfbare Shortlist für die Entscheidung",
+            "Die Kandidatenübersicht führt die fachlichen Anforderungen mit Nachweisen und Verfügbarkeit zusammen. Projektleitung und Recruitingteam prüfen die Begründung jedes Vorschlags. Die anschließende Teamprojektion bleibt ein gesonderter Teil der Abwägung; die verantwortliche Person dokumentiert die Auswahl.",
+            "Matchingbeispiel ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Compare role requirements and evidence",
+            "Talent Matching converts role requirements, skills, experience and company context into a decision-ready shortlist."
+          ],
+          "3": [
+            "Which specialist closes the commissioning gap?",
+            "We derive the criteria from your work package and calibrate evidence requirements and targets with you. In a review, you can see which assumptions influence candidate ranking and the team projection.",
+            "Define the technical requirements of the work package.",
+            "Check start date and available working capacity.",
+            "Review evidence against each selection criterion.",
+            "Separate role fit from the projected effect on the team."
+          ],
+          "4": [
+            "A reviewable shortlist for the decision",
+            "The candidate overview connects technical requirements with evidence and availability. The project lead and hiring team examine the reasons for each recommendation. The subsequent team projection remains a separate part of the assessment; the accountable person records the selection.",
+            "See the matching case"
+          ]
+        }
+      }
+    },
+    "18": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Frankfurt Hbf: ein Plan vor der Freigabe",
+            "Frankfurt Hbf bildet den Projektkontext. Vitena Xhori leitete dort als Freelancerin die Plankoordination. Die folgende Abfolge mit Index A und B ist ein illustratives Szenario: Prüfbelege und Freigabezuständigkeit bleiben einem Planstand zugeordnet."
+          ],
+          "3": [
+            "Welcher Planstand gilt für die Baustelle?",
+            "Index A enthält eine Auflage zum Wartungszugang. Mit der Einreichung von Index B braucht die Programmleitung die Antwort der Fachprüfung und die Bestätigung der Bauüberwachung für diesen Stand, bevor sie über die Freigabe entscheidet.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Programmleitung entscheidet über die Freigabe",
+            "Die Fachprüfung bewertet die Auflagen. Die Bauüberwachung bestätigt ihre Prüfung. Die Programmleitung sichtet diese Nachweise und hält die autorisierte Entscheidung für denselben Planstand fest, einschließlich verbleibender Einschränkungen.",
+            "Freigabeweg ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Frankfurt Hbf: a drawing ready for release",
+            "Frankfurt Hbf provides the project setting. Vitena Xhori led drawing coordination there as a freelancer. The revision A/B sequence below is an illustrative scenario showing how review evidence and release authority stay linked to one drawing issue."
+          ],
+          "3": [
+            "Which revision can the site use?",
+            "Revision A records a condition on maintenance access. When the designer submits revision B, the programme lead needs the technical response and site confirmation for that revision before deciding whether it can be released.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The programme lead makes the release decision",
+            "Technical reviewers assess the conditions. Site supervision confirms its checks. The programme lead reviews that evidence and records the authorised decision for the same revision, with any remaining restrictions.",
+            "Review the approval route"
+          ]
+        }
+      }
+    },
+    "19": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Wenn Freigaben während des Urlaubs liegen bleiben",
+            "Das konzeptionelle Coburg-Motiv eröffnet den Bahnkontext. Im illustrativen UC07-Bahnelektrifizierungsszenario bleiben Freigaben während der Abwesenheit der Projektleitung liegen. Eine Entwicklungskraft richtet Vertretungswege ein; eine studentische Kraft hält Entscheidungen, Zuständige und Fristen aktuell."
+          ],
+          "3": [
+            "Zwei Aufgaben, zwei Rollenprofile",
+            "KI kann Anforderungen und Interviewfragen aus den beschriebenen Aufgaben vorbereiten. Die Projektleitung prüft diese Entwürfe, grenzt beide Rollen voneinander ab und sichtet die Nachweise je Anforderung, bevor sie über eine Besetzung entscheidet.",
+            "Freigabe- und Vertretungsabläufe für die Entwicklung klären.",
+            "Aufgabenverfolgung und Registerpflege getrennt beschreiben.",
+            "Nachweise an den Anforderungen jeder Rolle prüfen.",
+            "Verfügbarkeit und Vertretung für die Aufgaben klären."
+          ],
+          "4": [
+            "Die Projektleitung prüft beide Besetzungen",
+            "Die Projektleitung präzisiert die Anforderungen und prüft die Belege hinter jeder Empfehlung. Das Dashboard führt beide vorgeschlagenen Besetzungen zusammen. Die verantwortliche Person trifft und dokumentiert jede Personalentscheidung.",
+            "Beide Rollenprofile ansehen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "When approvals pause during leave",
+            "The conceptual Coburg view establishes the railway setting. In the illustrative UC07 railway-electrification scenario, approvals wait while the project lead is away. A developer sets up deputy routing; a working student keeps decisions, owners and deadlines current."
+          ],
+          "3": [
+            "Two needs, two role briefs",
+            "AI can help prepare requirements and interview questions from the work described. The project lead checks those drafts, separates the two roles and reviews evidence against each requirement before making a hiring decision.",
+            "Define the approval-routing work for the developer.",
+            "Define action tracking and records for the working student.",
+            "Check evidence against the requirements of each role.",
+            "Confirm availability and who will cover the work."
+          ],
+          "4": [
+            "The project lead reviews both appointments",
+            "The project lead refines the role requirements and examines the evidence behind each recommendation. The dashboard brings both proposed appointments into view. The accountable person makes and records each hiring decision.",
+            "Review the two role briefs"
+          ]
+        }
+      }
+    },
+    "20": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Gateway Gardens: gemeinsame Teamkapazität",
+            "In der Gateway-Gardens-Demo arbeiten acht Menschen projektübergreifend. Die Abteilungsleitung vergleicht Besetzungsoptionen für die Projektleitung und deren modellierten Beitrag zu sechs Zielen. Die Zahlen beschreiben Entscheidungsszenarien."
+          ],
+          "3": [
+            "Eine Projektaufgabe, zwei Kapazitätsoptionen",
+            "Der konzeptionelle Gateway-Gardens-Schnitt verortet die Aufgabe, für die Leitungskapazität benötigt wird. Die Demo vergleicht eine neue Leitung mit 39 Wochenstunden und interne Verstärkung mit 16 Stunden; 23 Stunden bleiben im Herkunftsprojekt. Beide Optionen werden an denselben Zielen geprüft.",
+            "Neue Leitung: 39 Wochenstunden für die Rolle modellieren.",
+            "Interne Leitung: der Rolle 16 Wochenstunden zuordnen.",
+            "Die verbleibenden 23 Stunden im Herkunftsprojekt zeigen.",
+            "Beide Varianten an denselben sechs Zielen prüfen."
+          ],
+          "4": [
+            "Den gemeinsamen Ausgangswert des Teams prüfen",
+            "Die Teamansicht zeigt die Ausgangssituation vor dem Vergleich. Die Abteilungsleitung prüft verfügbare Kapazität und bestehende Zusagen. Auf dieser Grundlage werden interne Verstärkung und externe Besetzung als Alternativen bewertet; die tatsächliche Teamwirkung wird nach der Entscheidung gesondert gemessen.",
+            "Besetzungsvarianten vergleichen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Gateway Gardens: shared team capacity",
+            "In the Gateway Gardens demo, eight people share work across projects. The department lead compares staffing options for project leadership and reviews their projected effect on six targets. The figures describe scenarios for a decision."
+          ],
+          "3": [
+            "One project responsibility, two capacity options",
+            "The conceptual Gateway Gardens section locates the work that needs leadership capacity. The demo compares a new lead with 39 hours per week and internal support with 16 hours; 23 hours remain on the originating project. Both options are assessed against the same goals.",
+            "New lead: model 39 hours per week for the role.",
+            "Internal lead: allocate 16 hours per week to the role.",
+            "Keep the remaining 23 hours visible on the source project.",
+            "Review the projected effect against the same six targets."
+          ],
+          "4": [
+            "Review the shared team baseline",
+            "The team view shows the starting point before comparison. The department lead checks available capacity and existing commitments. Internal support and external hiring are assessed as alternatives against this baseline; actual team impact is measured separately after the decision.",
+            "Compare the staffing options"
+          ]
+        }
+      }
+    },
+    "21": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Schutztechnik für die Inbetriebnahme",
+            "Der konzeptionelle Unterweser-Anlagenschnitt veranschaulicht den technischen Einsatzbereich. Im illustrativen UC06-Beispiel benötigt das Arbeitspaket WP-EL-042 innerhalb von acht Wochen zwei Vollzeitäquivalente in der Schutztechnik. Anforderungen, Nachweise und Verfügbarkeit führen zur begründeten Auswahl."
+          ],
+          "3": [
+            "Eine Auswahlliste muss zur Aufgabe passen",
+            "Das Team prüft zuerst die Fähigkeiten, dann die Verfügbarkeit und die Annahmen hinter der Teamprojektion. Der Matchwert beschreibt die Passung zur Rolle. Ein modellierter Teamindikator beantwortet eine andere Frage und braucht eine eigene Definition.",
+            "Fachliche Anforderungen des Arbeitspakets festlegen.",
+            "Starttermin und verfügbare Arbeitskapazität prüfen.",
+            "Nachweise mit jedem Auswahlkriterium abgleichen.",
+            "Rollenpassung und modellierte Teamwirkung trennen."
+          ],
+          "4": [
+            "Projektleitung und Recruitingteam entscheiden",
+            "Das Team prüft Rollenprofil, Kandidatennachweise und Verfügbarkeit anhand der Kompetenzlücke. Modellierte Teamwirkungen unterstützen das Gespräch. Die verantwortliche Person dokumentiert die Auswahl und die Annahmen, die noch geprüft werden müssen.",
+            "Matchingkriterien prüfen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Protection engineering for commissioning",
+            "The conceptual Unterweser converter section illustrates the technical setting. In the illustrative UC06 example, work package WP-EL-042 needs two full-time equivalents in protection engineering within eight weeks. Requirements, evidence and availability support a reasoned selection."
+          ],
+          "3": [
+            "A shortlist must fit the actual work",
+            "The team first checks skills, then availability and the assumptions behind the team projection. A match score describes fit against the role. A projected team indicator answers a different question and needs its own definition.",
+            "Define the technical requirements of the work package.",
+            "Check start date and available working capacity.",
+            "Review evidence against each selection criterion.",
+            "Separate role fit from the projected effect on the team."
+          ],
+          "4": [
+            "The project lead and hiring team decide",
+            "The hiring team reviews the role profile, candidate evidence and availability against the capability gap. Modelled team effects support the discussion. The accountable person records the selection and the assumptions that still need checking.",
+            "Review the matching criteria"
+          ]
+        }
+      }
+    },
+    "23": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Vom Projektbeispiel zur vergleichbaren Messung",
+            "Der konzeptionelle Riederwaldtunnel-Schnitt veranschaulicht das Bauumfeld. Für die Messung wählen Sie einen wiederkehrenden Plansatz oder eine Einreichung und definieren vollständigen Eingang, Prüfung und Freigabe. Vergleichen Sie gleichartige Vorgänge über einen festgelegten Zeitraum."
+          ],
+          "3": [
+            "Die Messgröße vor der Änderung festlegen",
+            "Die Wartezeit bis zur Freigabe und der Aufwand für die Vorbereitung beschreiben unterschiedliche Zeiten. Halten Sie beide Definitionen getrennt. Zur Bewertung gehören außerdem Vorgangsart, Prüfergebnis und Ausnahmen, die eine Veränderung erklären könnten.",
+            "Vollständigen Eingang und autorisierte Freigabe definieren.",
+            "Vorgangsart, Index, Zuständige und Rückgabegründe erfassen.",
+            "Bearbeitungsaufwand und verstrichene Wartezeit trennen.",
+            "Zeitraum, geeignete Stichprobe und Ausnahmen festlegen."
+          ],
+          "4": [
+            "Eingang und Freigabe als Messpunkte festhalten",
+            "Die Messvorlage erfasst, wann ein vollständiger Vorgang eingeht und wann er autorisiert freigegeben wird. Die Prozessverantwortlichen legen Ausgangswert, Ziel und Nachmessung fest. Erfasster Arbeitsaufwand bleibt von der verstrichenen Wartezeit getrennt.",
+            "Ausgangswert besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "From the project example to a comparable measurement",
+            "The conceptual Riederwald tunnel section illustrates the construction setting. For measurement, choose a recurring drawing or submission package and define complete receipt, review and release. Compare equivalent packages over an agreed period."
+          ],
+          "3": [
+            "Define the measure before changing the process",
+            "Waiting for release and preparing a submission describe different kinds of time. Keep their definitions separate. A useful comparison also records the package type, review outcome and exceptions that could explain a change.",
+            "Define complete receipt and authorised release.",
+            "Record package type, revision, owner and return reasons.",
+            "Separate handling effort from elapsed waiting time.",
+            "Agree the period, eligible sample and exceptions."
+          ],
+          "4": [
+            "Record receipt and release as measurement points",
+            "The template records when a complete package arrives and when its release is authorised. The process owner agrees the baseline, target and follow-up. Recorded handling effort remains separate from elapsed waiting time.",
+            "Discuss your baseline"
+          ]
+        }
+      }
+    },
+    "24": {
+      "DE": {
+        "sections": {
+          "2": [
+            "Bei Aufgabe und Team beginnen",
+            "Definieren Sie Arbeitspaket, Fähigkeiten und Kapazitätsbedarf vor dem Vergleich von Besetzungsoptionen. Vereinbaren Sie ein gemeinsames Zielbild und prüfen Sie die Ausgangswerte. Ziel, modelliertes Szenario und gemessenes Ergebnis brauchen jeweils Definition und Datum."
+          ],
+          "3": [
+            "Arbeit, Fähigkeiten und Kapazität zuerst festhalten",
+            "Die Messvorlage beginnt beim Arbeitspaket: Welche Fähigkeiten werden benötigt, welche Stunden sind verfügbar und welche Zusagen gelten bereits? Diese Ausgangslage trägt den späteren Szenarienvergleich. Rollenpassung, modellierte Teamwirkung und gemessene Entwicklung werden jeweils mit eigener Definition bewertet.",
+            "Rollenkriterien und erforderliche Nachweise festlegen.",
+            "Verfügbare Kapazität, Zusagen und Termine prüfen.",
+            "Prognosen als Annahmen eines Szenarios kennzeichnen.",
+            "Messwerte datieren und das Messverfahren dokumentieren."
+          ],
+          "4": [
+            "Entscheidung und Verantwortung klären",
+            "Projekt- oder Abteilungsleitung prüft die Annahmen und vergleicht verfügbare Optionen. Gemeinsam legen Sie fest, welcher Indikator nach der Besetzung geprüft wird, wann die Überprüfung stattfindet und wer über eine Anpassung entscheidet.",
+            "Matchingkriterien besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "2": [
+            "Start with the work and the team",
+            "Define the work package, required skills and capacity before comparing staffing options. Agree a North Star and calibrate the current values. Targets, modelled scenarios and observed results each need a clear definition and date."
+          ],
+          "3": [
+            "Record the work, capabilities and capacity first",
+            "The measurement template starts with the work package: which capabilities are required, which hours are available and which commitments already exist? This baseline supports the later scenario comparison. Role fit, modelled team impact and observed development each retain their own definition.",
+            "Define the role criteria and the evidence required.",
+            "Confirm available capacity, commitments and timing.",
+            "Identify projected values as scenario assumptions.",
+            "Date observed values and record the measurement method."
+          ],
+          "4": [
+            "Agree the decision and its owner",
+            "The project or department lead validates the assumptions and compares the available options. Agree which indicator will be checked after placement, when the review will happen and who decides whether the approach needs to change.",
+            "Discuss matching criteria"
+          ]
+        }
+      }
+    }
+  }
+}

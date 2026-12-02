@@ -1,0 +1,1746 @@
+{
+  "pages": {
+    "03": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Projektsteuerung",
+            "The Higherd Way · Projektsteuerung"
+          ],
+          "2": [
+            "Prüftermine und Nachweise zusammenführen",
+            "Wir verbinden Prüftermine mit Nachweisen und Zuständigkeiten. Im Qualitätsgespräch sieht die Projektleitung, welche Unterlagen fehlen, wer nachfasst und wann der Abschnitt zur Abnahme bereit sein soll."
+          ],
+          "3": [
+            "Welche Prüfung gefährdet den Übergabetermin?",
+            "Wir richten mit Ihrer Bauleitung Prüfabschnitte, Verantwortliche und Nachweise für die Übergabe ein. Im gemeinsamen Termin arbeiten wir einen offenen Punkt bis zur nächsten Entscheidung durch.",
+            "Prüfabschnitt und benötigte Abnahmenachweise benennen.",
+            "Den offenen Punkt mit dem aktuellen Planstand verbinden.",
+            "Prüfrolle und Verantwortung für das Nachfassen klären.",
+            "Fälligkeit und nächste Entscheidung festhalten."
+          ],
+          "4": [
+            "Bauleitung und Projektleitung klären den Schritt",
+            "Prüfabschnitt mit Planbezug, Maßnahmenverantwortlichem und Übergabestatus. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+            "Straßenbauprojekt ansehen"
+          ],
+          "5": [
+            "Einen Prüfabschnitt zur Entscheidung vorbereiten",
+            "Abschnitt, zugehörige Unterlagen und nächste Aufgabe bleiben verbunden.",
+            "Abschnitt abgrenzen",
+            "Arbeitspaket, Prüfpunkt und benötigte Abnahmenachweise festlegen.",
+            "Planbezug herstellen",
+            "Den Befund mit der betroffenen Stelle und dem passenden Planstand verbinden.",
+            "Nächste Aufgabe zuordnen",
+            "Verantwortliche Person, Prüfrolle, Vertretung und Fälligkeit benennen.",
+            "Übergabe vorbereiten",
+            "Fehlende Unterlagen prüfen und die autorisierte Entscheidung dokumentieren."
+          ],
+          "6": [
+            "Den Arbeitsstand vor der ersten Prüfung klären",
+            "Offene Fragen klären",
+            "Welcher Abschnitt wird geprüft?",
+            "Auf welchen Planstand bezieht sich der Befund?",
+            "Welche Nachweise fehlen noch?",
+            "Wer übernimmt Bearbeitung und Prüfung?",
+            "Wann muss der Abschnitt zur Abnahme bereit sein?",
+            "Der vereinbarte Arbeitsstand",
+            "Der Prüfabschnitt ist eindeutig abgegrenzt.",
+            "Umfang",
+            "Nachweise bleiben dem passenden Planstand zugeordnet.",
+            "Nachweise",
+            "Jede offene Maßnahme hat eine verantwortliche Person.",
+            "Verantwortung",
+            "Prüftermin und Entscheidungsbedarf sind sichtbar.",
+            "Der Übergabestatus hält den nächsten Schritt fest.",
+            "Übergabe"
+          ],
+          "7": [
+            "Vermessungsarbeit auf der Baustelle.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Pläne gemeinsam auf der Baustelle besprechen."
+          ],
+          "8": [
+            "Welche Prüfung ist noch offen?",
+            "Bringen Sie einen Prüftermin und die für die Abnahme benötigten Nachweise mit.",
+            "Prüfung besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Project Controls",
+            "The Higherd Way · Project Controls"
+          ],
+          "2": [
+            "Bring inspection dates and evidence together",
+            "We connect inspection dates with evidence and responsibilities. At the quality review, the project lead sees what is missing, who will follow up and when each section is due for acceptance."
+          ],
+          "3": [
+            "Which outstanding inspection could delay handover?",
+            "We work with your site team to define inspection sections, owners and handover evidence. Together we trace an open site issue to the person who can decide it.",
+            "Name the inspection section and required acceptance evidence.",
+            "Connect the open item to the current drawing revision.",
+            "Agree who reviews it and who follows up.",
+            "Record the due date and the next decision."
+          ],
+          "4": [
+            "The site team and project lead agree the next step",
+            "An inspection section linked to its drawing, action owner and handover status. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+            "See the road project case"
+          ],
+          "5": [
+            "Make one inspection section ready for review",
+            "Keep the physical section, supporting records and next action together.",
+            "Define the section",
+            "Identify the work package, inspection point and evidence needed for acceptance.",
+            "Connect the drawing",
+            "Link the finding to the affected location and drawing revision.",
+            "Assign the next action",
+            "Name the responsible person, reviewer, deputy and due date.",
+            "Prepare the handover",
+            "Review the outstanding records and document the authorised decision."
+          ],
+          "6": [
+            "Agree the record before the first review",
+            "Questions to resolve",
+            "Which part of the work is being inspected?",
+            "Which drawing revision does the finding concern?",
+            "What evidence is still required?",
+            "Who owns the next action and review?",
+            "When must the section be ready for acceptance?",
+            "The agreed working record",
+            "The inspection section has a clear scope.",
+            "Scope",
+            "Evidence stays with the relevant drawing revision.",
+            "Evidence",
+            "Each open action has a responsible person.",
+            "Owner",
+            "The review date and decision need are visible.",
+            "The handover status records the agreed next step.",
+            "Handover"
+          ],
+          "7": [
+            "Survey work on site.",
+            "Reviewing a technical drawing and tablet.",
+            "Reviewing drawings together on site."
+          ],
+          "8": [
+            "Which inspection is still open?",
+            "Bring an inspection milestone and the evidence required for acceptance.",
+            "Discuss an inspection"
+          ]
+        }
+      }
+    },
+    "04": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Entscheidungsprozesse",
+            "The Higherd Way · Entscheidungsprozesse"
+          ],
+          "2": [
+            "Prüfung, Entscheidung und Revision verbinden",
+            "Wir legen mit Ihnen fest, welche Prüfungen abgeschlossen sein müssen, wer entscheiden darf und wer bei Abwesenheit vertritt. Ein Musterfall zeigt, wie Auflagen, Entscheidung und betroffene Revision zusammenbleiben."
+          ],
+          "3": [
+            "Wer darf den nächsten Planstand freigeben?",
+            "Wir bauen mit Ihrem Planungsteam den Planlauf auf, klären Prüfrollen und verfolgen Auflagen bis zur Freigabe. Die Bauleitung erhält einen Planstand mit zugehörigem Entscheid.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Programmleitung entscheidet über die Freigabe",
+            "Planregister, Prüfweg und Freigabenachweis je Revision. Fachprüfung und Bauüberwachung liefern die Entscheidungsgrundlage. Freigaberecht und Vertretung bleiben ausdrücklich benannt.",
+            "Bahnhofsprojekt ansehen"
+          ],
+          "5": [
+            "Eine Planentscheidung nachvollziehbar halten",
+            "Planstand, Prüfrollen und Freigabenachweis bleiben in jedem Schritt verbunden.",
+            "Planstand registrieren",
+            "Plannummer, Index und Eingangsdatum zeigen, auf welcher Unterlage die Prüfung beruht.",
+            "Prüfbelege zuordnen",
+            "Fachliche Antwort und Bestätigung der Bauüberwachung bleiben mit dem geprüften Index verbunden.",
+            "Verantwortung klären",
+            "Zuständige Prüfung, Entscheidungsverantwortliche, Vertretung und Fälligkeit werden benannt.",
+            "Freigabe dokumentieren",
+            "Der Freigabenachweis kennzeichnet den zur Nutzung freigegebenen Stand und erhält die Vorgängerversion."
+          ],
+          "6": [
+            "Eine illustrative Freigabeabfolge",
+            "Vor der Entscheidung",
+            "Index A enthält die Auflage zum Wartungszugang.",
+            "Für Index B stehen die Prüfantworten noch aus.",
+            "Die fachliche Antwort muss geprüft werden.",
+            "Die Bestätigung der Bauüberwachung wird benötigt.",
+            "Die freigabeberechtigte Person muss feststehen.",
+            "Nach autorisierter Freigabe",
+            "Die Entscheidung ist dem geprüften Planstand zugeordnet.",
+            "Index B",
+            "Fachliche und bauliche Nachweise bleiben beim Stand.",
+            "Nachweise",
+            "Die Baustelle erkennt den zur Nutzung freigegebenen Index.",
+            "Freigegeben",
+            "Index A bleibt als vorheriger Planstand verfügbar.",
+            "Der Nachweis erhält Entscheidung und Zuständigkeit.",
+            "Dokumentiert"
+          ],
+          "7": [
+            "Plan und Tablet gemeinsam prüfen.",
+            "Pläne gemeinsam auf der Baustelle besprechen.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Wer darf den Planstand freigeben?",
+            "Bringen Sie einen Planstand und die offenen Unterschriften mit. Gemeinsam prüfen wir den Freigabeweg.",
+            "Freigabe besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Decision Workflows",
+            "The Higherd Way · Decision Workflows"
+          ],
+          "2": [
+            "Connect review, decision and revision",
+            "We agree which reviews must be complete, who can decide and who acts as deputy. A worked example shows how to keep conditions, decisions and revisions together."
+          ],
+          "3": [
+            "Who has authority to release the next drawing revision?",
+            "We set up the drawing review with your design team, assign reviewers and trace conditions to release. The site receives a drawing issue with the decision that authorises its use.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The programme lead makes the release decision",
+            "A drawing register, review route and release record for each revision. Technical and site reviews inform the decision. Release authority and deputy cover remain explicit.",
+            "See the station case"
+          ],
+          "5": [
+            "Keep one drawing decision traceable",
+            "Connect the revision, reviewers and release record at each step.",
+            "Register the drawing issue",
+            "Identify the drawing, revision and receipt date so each review starts from the same document.",
+            "Collect the review evidence",
+            "Keep the technical response and site confirmation linked to the revision they assess.",
+            "Make responsibility visible",
+            "Name the responsible reviewer, decision owner and deputy, with a due date for the next action.",
+            "Record the authorised release",
+            "The release record identifies the issue approved for use and preserves the previous revision."
+          ],
+          "6": [
+            "An illustrative release sequence",
+            "Before the decision",
+            "Revision A carries the maintenance access condition.",
+            "Revision B is waiting for its review responses.",
+            "The technical response must be checked.",
+            "Site confirmation is still required.",
+            "The person authorised to release must be identified.",
+            "After an authorised release",
+            "The decision is linked to the reviewed revision.",
+            "Revision B",
+            "Technical and site evidence stay with that issue.",
+            "Evidence",
+            "The site can identify the issue released for use.",
+            "Released",
+            "Revision A remains available as the previous issue.",
+            "The release record preserves the decision and owner.",
+            "Recorded"
+          ],
+          "7": [
+            "Reviewing a technical drawing and tablet.",
+            "Reviewing drawings together on site.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Who can release this revision?",
+            "Bring a revision and its open signatures. We’ll trace the approval path with you.",
+            "Discuss an approval"
+          ]
+        }
+      }
+    },
+    "06": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Project Management",
+            "Projektabwicklung · Leistungen"
+          ],
+          "2": [
+            "Zwischen Planung und Ausführung",
+            "Wir koordinieren Planstände, Prüfungen und Übergaben zwischen Planung und Ausführung."
+          ],
+          "3": [
+            "Was braucht die Baustelle, um den nächsten Abschnitt freizugeben?",
+            "Ein Plansatz verbindet Fachprüfungen mit der Arbeit auf der Baustelle. Beginnen Sie bei einem Abschnitt und klären Sie Planstand, offene Kommentare, Freigaberecht und Abnahmenachweise.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Bauleitung und Projektleitung klären den Schritt",
+            "Ein abgestimmter Plan- und Prüfprozess mit benannten Prüfrollen, Verantwortlichen und Übergabeanforderungen. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+            "Bahnhofsprojekt ansehen"
+          ],
+          "5": [
+            "Einen Prüfabschnitt zur Entscheidung vorbereiten",
+            "Abschnitt, zugehörige Unterlagen und nächste Aufgabe bleiben verbunden.",
+            "Digitale Bauleitung · Site.OS",
+            "Higherd Site.OS strukturiert die digitale Baustelle. Fortschritt, Mängel, Prüfungen und Übergaben werden für die Projektsteuerung sichtbar.",
+            "BIM und Planmanagement",
+            "BIM und Planmanagement macht Liefertermine, Prüfungen, Freigaben, Planstände und Schnittstellen für die Projektleitung nachvollziehbar.",
+            "Prüfverantwortung klären",
+            "Beteiligte Fachrichtungen, Entscheidungsverantwortung und Vertretung für den ersten Plansatz benennen.",
+            "Übergabe vorbereiten",
+            "Prüfbelege, offene Maßnahmen und Freigabestatus für den nächsten Abschnitt zusammenhalten."
+          ],
+          "6": [
+            "Den Arbeitsstand vor der ersten Prüfung klären",
+            "Offene Fragen klären",
+            "Welcher Abschnitt wird geprüft?",
+            "Auf welchen Planstand bezieht sich der Befund?",
+            "Welche Nachweise fehlen noch?",
+            "Wer übernimmt Bearbeitung und Prüfung?",
+            "Wann muss der Abschnitt zur Abnahme bereit sein?",
+            "Der vereinbarte Arbeitsstand",
+            "Der Prüfabschnitt ist eindeutig abgegrenzt.",
+            "Umfang",
+            "Nachweise bleiben dem passenden Planstand zugeordnet.",
+            "Nachweise",
+            "Jede offene Maßnahme hat eine verantwortliche Person.",
+            "Verantwortung",
+            "Prüftermin und Entscheidungsbedarf sind sichtbar.",
+            "Der Übergabestatus hält den nächsten Schritt fest.",
+            "Übergabe"
+          ],
+          "7": [
+            "Vermessungsarbeit auf der Baustelle.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Projektabstimmung mit Plänen und Laptop."
+          ],
+          "8": [
+            "Welche Prüfung hält die Arbeit auf?",
+            "Bringen Sie einen Plansatz und die ausstehenden Entscheidungen der Fachplaner mit.",
+            "Planprüfung besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Project Management",
+            "Project delivery · Services"
+          ],
+          "2": [
+            "Between design and construction",
+            "We coordinate drawing revisions, reviews and handovers between design and construction."
+          ],
+          "3": [
+            "What does the site need to release the next section?",
+            "A drawing package connects design reviews with the work on site. Start with one section and identify the revision, outstanding comments, release authority and acceptance evidence.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The site team and project lead agree the next step",
+            "A coordinated drawing and inspection process with named reviewers, owners and handover requirements. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+            "See the station case"
+          ],
+          "5": [
+            "Make one inspection section ready for review",
+            "Keep the physical section, supporting records and next action together.",
+            "Digital Construction Management · Site.OS",
+            "Higherd Site.OS structures the digital construction environment so site information can feed project control.",
+            "BIM & Plan Management",
+            "BIM & Plan Management makes plan delivery, review, approval, index status, model quality and interfaces controllable for project management.",
+            "Agree review responsibilities",
+            "Name the responsible disciplines, decision owner and deputy for the first package.",
+            "Prepare the handover",
+            "Keep inspection evidence, open actions and release status together for the next section."
+          ],
+          "6": [
+            "Agree the record before the first review",
+            "Questions to resolve",
+            "Which part of the work is being inspected?",
+            "Which drawing revision does the finding concern?",
+            "What evidence is still required?",
+            "Who owns the next action and review?",
+            "When must the section be ready for acceptance?",
+            "The agreed working record",
+            "The inspection section has a clear scope.",
+            "Scope",
+            "Evidence stays with the relevant drawing revision.",
+            "Evidence",
+            "Each open action has a responsible person.",
+            "Owner",
+            "The review date and decision need are visible.",
+            "The handover status records the agreed next step.",
+            "Handover"
+          ],
+          "7": [
+            "Survey work on site.",
+            "Reviewing a technical drawing and tablet.",
+            "Coordinating work around drawings and a laptop."
+          ],
+          "8": [
+            "Which review is holding up work?",
+            "Bring a drawing package and the decisions due from each discipline.",
+            "Discuss a project review"
+          ]
+        }
+      }
+    },
+    "07": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Project Intelligence",
+            "Projektinformationen · Plattform"
+          ],
+          "2": [
+            "Unterlagen und Entscheidungen im Zusammenhang",
+            "Die Software verknüpft Unterlagen, Zuständigkeiten und Entscheidungen. Verfolgen Sie einen Vorgang vom Eingang bis zur Freigabe."
+          ],
+          "3": [
+            "Welche Entscheidung hält den nächsten Arbeitsschritt auf?",
+            "Wählen Sie einen Vorgang, der auf eine Entscheidung wartet. Verfolgen Sie Quelle, Prüfweg und zuständige Rollen, bevor Sie das nächste System anbinden oder den Ablauf wiederverwenden.",
+            "Mit einem Plansatz und seinen Zielformaten beginnen.",
+            "Quellfelder den Vorlagen der Empfänger zuordnen.",
+            "Prüfrollen, Abhängigkeiten und Übergaben benennen.",
+            "Fristen, Vertretung und Eskalation vereinbaren."
+          ],
+          "4": [
+            "Die Prozessverantwortlichen klären den Prüfweg",
+            "Ein verbundener Vorgang mit Quelle, Prüfweg, verantwortlicher Person und nächster Entscheidung. Die Beteiligten des ersten Ablaufs bestätigen benötigte Unterlagen, Prüfrollen und Übergaben, bevor der Prozess im Alltag eingesetzt wird.",
+            "Plansatz im Beispiel ansehen"
+          ],
+          "5": [
+            "Einen wiederholbaren Prüfweg aufbauen",
+            "Ein abgestimmter Ablauf dient als Vorlage für den nächsten vergleichbaren Plansatz.",
+            "Workflow Automation",
+            "Workflow Automation strukturiert wiederkehrende Prüfungen und Freigaben mit festgelegten Rollen, Fristen und Eskalationswegen.",
+            "Vernetzte Projektsysteme",
+            "Vernetzte Projektsysteme richten Daten, Prozesse, Rollen und vorhandene Werkzeuge auf den Informationsbedarf der Projektleitung aus.",
+            "Higherd AI",
+            "Higherd AI zeigt, wo Freigaben stocken. Workshopergebnisse bilden die Grundlage für Rollen in Automatisierung und PMO.",
+            "Entscheidung nachvollziehbar halten",
+            "Nachweise, Entscheidungsverantwortung und nächste Aufgabe demselben Vorgang zuordnen."
+          ],
+          "6": [
+            "Von der Einzelaufgabe zum vereinbarten Ablauf",
+            "Den ersten Plansatz klären",
+            "Welche Empfänger benötigen einen Prüfsatz?",
+            "Welche Angaben gehören in welches Zielformat?",
+            "Wer erstellt, prüft und genehmigt jede Fassung?",
+            "Was muss vor der nächsten Aufgabe abgeschlossen sein?",
+            "Wer übernimmt bei Verzögerung oder Blockade?",
+            "Der abgestimmte Musterablauf",
+            "Quellfelder sind den benötigten Vorlagen zugeordnet.",
+            "Vorlagen",
+            "Prüfrollen und Vertretungen sind benannt.",
+            "Rollen",
+            "Aufgaben haben Abhängigkeiten und vereinbarte Fristen.",
+            "Fristen",
+            "Jede Übergabe benennt die nächste verantwortliche Person.",
+            "Für Ausnahmen steht der Eskalationsweg fest.",
+            "Eskalation"
+          ],
+          "7": [
+            "Felder dem benötigten Prüfsatz zuordnen.",
+            "Rollen und Abhängigkeiten im Ablauf prüfen.",
+            "Nächste Aufgabe und Fälligkeit verfolgen."
+          ],
+          "8": [
+            "Wo fehlen Entscheidungsgrundlagen?",
+            "Bringen Sie eine offene Entscheidung und die Unterlagen mit, die Ihr Team dafür nutzt.",
+            "Entscheidung besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Project Intelligence",
+            "Project information · Platform"
+          ],
+          "2": [
+            "Records and decisions in context",
+            "The software links records, responsibilities and decisions. Follow one package from receipt through release."
+          ],
+          "3": [
+            "Which decision is holding up the next work package?",
+            "Choose one package that waits for a decision. Trace its source information, review route and responsible roles before connecting the next system or repeating the workflow.",
+            "Start with one drawing package and its required formats.",
+            "Map source fields to each recipient’s template.",
+            "Name reviewers, dependencies and handover points.",
+            "Agree due dates, deputy cover and escalation."
+          ],
+          "4": [
+            "The process owner agrees the review route",
+            "A connected record with its source, review route, responsible owner and next decision. The people responsible for the first workflow confirm the required documents, review roles and handovers before the process is put into use.",
+            "See the drawing package"
+          ],
+          "5": [
+            "Build one repeatable review route",
+            "Use one agreed process as the reference for the next comparable package.",
+            "Workflow Automation",
+            "Workflow Automation standardises recurring review, approval and action processes with defined roles, deadlines and escalation.",
+            "Connected Project Systems",
+            "Connected Project Systems starts with the digital project architecture: processes, data, roles and systems are aligned to the management need.",
+            "Higherd AI",
+            "Higherd AI shows where approvals stall. Workshop findings inform roles for automation and PMO.",
+            "Keep the decision traceable",
+            "Record the evidence, responsible decision-maker and next action for the same package."
+          ],
+          "6": [
+            "From a repeated task to an agreed workflow",
+            "Clarify the first package",
+            "Which recipients need a review package?",
+            "Which fields belong in each target format?",
+            "Who prepares, reviews and approves each version?",
+            "What must be complete before the next task starts?",
+            "Who acts when a task is overdue or blocked?",
+            "The reference workflow",
+            "Source fields are mapped to the required templates.",
+            "Templates",
+            "Review roles and deputies are named.",
+            "Roles",
+            "Tasks have dependencies and agreed due dates.",
+            "Due dates",
+            "Handovers identify the next responsible person.",
+            "Exceptions have an agreed escalation route.",
+            "Escalation"
+          ],
+          "7": [
+            "Map fields into the required review package.",
+            "Inspect roles and dependencies in the workflow.",
+            "Follow the next task and its due date."
+          ],
+          "8": [
+            "Which decision needs better evidence?",
+            "Bring an open decision and the records your team currently uses to make it.",
+            "Discuss decision support"
+          ]
+        }
+      }
+    },
+    "08": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Workforce Management",
+            "Menschen und Projektteams · Leistungen"
+          ],
+          "2": [
+            "Die Arbeit bestimmt die Besetzung",
+            "Higherd klärt mit der Projektleitung, welche Aufgaben anfallen, und unterstützt bei der Besetzung einzelner Rollen oder eines Projektteams."
+          ],
+          "3": [
+            "Wer übernimmt die Arbeit, die heute liegen bleibt?",
+            "Eine aufgeschobene Aufgabe kann eine einzelne Fachkraft oder ein Team mit verlässlicher Vertretung erfordern. Klären Sie Arbeit, Verantwortung und Termin, bevor Sie den Besetzungsweg wählen.",
+            "Arbeitspaket und verantwortliche Rolle definieren.",
+            "Benötigte Fachkenntnisse und Nachweise bestimmen.",
+            "Kapazität, Verfügbarkeit und Starttermin prüfen.",
+            "Einzelsuche oder Auftrag für ein Projektteam wählen."
+          ],
+          "4": [
+            "Die Projektleitung vereinbart den Teamauftrag",
+            "Ein vereinbarter Rollen- oder Teamauftrag mit Nachweisanforderungen, Kapazität, Verantwortung und Starttermin. Team und Projektleitung klären die Verantwortung für wiederkehrende Aufgaben, die Vertretung und die Voraussetzungen für die Übergabe.",
+            "Bahnprojekt ansehen"
+          ],
+          "5": [
+            "Ein Team für ein klares Arbeitspaket aufstellen",
+            "Auftrag, Kapazität und tägliche Verantwortung bestimmen das Teammodell.",
+            "Engineering Recruiting und Headhunting",
+            "Engineering Recruiting übersetzt Projektumfang, Verantwortung, Kompetenzbedarf und Projektphase in einen konkreten Suchauftrag.",
+            "Digital Teams as a Service",
+            "Digital Teams as a Service stellt Projektteams passend zu Arbeitspaketen, Rollen, Schnittstellen und Kapazitätsbedarf zusammen.",
+            "An der Aufgabe qualifizieren",
+            "Fachkenntnisse, passende Erfahrung, Verantwortung und Verfügbarkeit am vereinbarten Auftrag prüfen.",
+            "Start und Übergabe klären",
+            "Verantwortliche Person, Vertretung und Arbeitsunterlagen für den Einstieg der Person oder des Teams benennen."
+          ],
+          "6": [
+            "Das Team vor dem Arbeitsbeginn abstimmen",
+            "Den betrieblichen Bedarf klären",
+            "Welche wiederkehrenden Aufgaben brauchen Vertretung?",
+            "Was gehört zum Leistungsumfang des Teams?",
+            "Welche Kapazität ist bereits anderweitig gebunden?",
+            "Wer verantwortet Berichte, Entscheidungen und Eskalation?",
+            "Wie nimmt das Projekt die Übergabe ab?",
+            "Der vereinbarte Teamauftrag",
+            "Arbeitspaket und Ergebnisse sind beschrieben.",
+            "Umfang",
+            "Rollen, Kapazität und Vertretung sind vereinbart.",
+            "Kapazität",
+            "Die Maßnahmenliste benennt Verantwortung und Fristen.",
+            "Verantwortung",
+            "Schnittstellen und Berichtswege sind dokumentiert.",
+            "Die Übergabe umfasst offene Aufgaben und Abnahmekriterien.",
+            "Übergabe"
+          ],
+          "7": [
+            "Vermessungsarbeit auf der Baustelle.",
+            "Projektabstimmung mit Plänen und Laptop.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Welche Rolle möchten Sie besetzen?",
+            "Nennen Sie uns das Arbeitspaket, die nötigen Fachkenntnisse und den Starttermin.",
+            "Suchauftrag besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Workforce Management",
+            "People and project teams · Services"
+          ],
+          "2": [
+            "The work defines the staffing need",
+            "Higherd works with the project lead to define the work and staff an individual role or a project team."
+          ],
+          "3": [
+            "Who will take on the work that keeps getting deferred?",
+            "A postponed task can require one specialist or a team with reliable cover. Define the actual work, accountability and delivery date before choosing the staffing route.",
+            "Define the work package and accountable role.",
+            "Identify the skills and evidence the work requires.",
+            "Check capacity, availability and the start date.",
+            "Choose an individual search or a project-team mandate."
+          ],
+          "4": [
+            "The project lead agrees the team mandate",
+            "An agreed role or team mandate with evidence requirements, capacity, owners and a defined start. The team and project lead agree who owns recurring tasks, who provides cover and what must be in place at handover.",
+            "See the railway case"
+          ],
+          "5": [
+            "Put a team around a defined work package",
+            "Scope, capacity and daily responsibility shape the team model.",
+            "Engineering Recruiting & Headhunting",
+            "Engineering Recruiting translates project scope, role accountability, competence demand and delivery phase into a qualified search mandate.",
+            "Digital Teams as a Service",
+            "Digital Teams as a Service mobilises project capability against defined work packages, roles, interfaces and capacity requirements.",
+            "Qualify against the work",
+            "Compare technical competence, relevant experience, responsibility and availability with the agreed brief.",
+            "Agree the start and handover",
+            "Name the accountable owner, deputy and working records needed for the person or team to begin."
+          ],
+          "6": [
+            "Agree the team before the work starts",
+            "Clarify the operating need",
+            "Which recurring tasks need reliable cover?",
+            "What belongs in the team’s delivery scope?",
+            "Which capacity is already committed elsewhere?",
+            "Who owns reporting, decisions and escalation?",
+            "How will the project accept the handover?",
+            "The agreed team mandate",
+            "The work package and deliverables are defined.",
+            "Scope",
+            "Roles, capacity and deputy cover are agreed.",
+            "Capacity",
+            "A working register names owners and deadlines.",
+            "Owners",
+            "Interfaces and reporting arrangements are documented.",
+            "The handover includes open actions and acceptance criteria.",
+            "Handover"
+          ],
+          "7": [
+            "Survey work on site.",
+            "Coordinating work around drawings and a laptop.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Which role do you need to fill?",
+            "Tell us the work package, required skills and start date.",
+            "Discuss your hiring needs"
+          ]
+        }
+      }
+    },
+    "09": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Workforce Intelligence",
+            "Unternehmensziele · Plattform"
+          ],
+          "2": [
+            "Unternehmensziele und Personalentscheidungen",
+            "Vergleichen Sie interne Verstärkung und externe Besetzung anhand von Fähigkeiten, Verfügbarkeit und sechs Transformationszielen. Prüfen Sie die Entwicklung nach der Entscheidung."
+          ],
+          "3": [
+            "Kann Ihr Team Ihre Strategie umsetzen?",
+            "Ein Unternehmens- oder Teamdashboard ordnet die Personalentscheidung den Transformationszielen zu. Prüfen Sie den Ausgangswert und vergleichen Sie die modellierte Wirkung interner Kapazität und externer Besetzung auf sechs Dimensionen.",
+            "Unternehmens- oder Teamziel und Ausgangswert bestimmen.",
+            "Interne Kapazität und externe Besetzung vergleichen.",
+            "Annahmen jedes Szenarios dokumentieren.",
+            "Zeitpunkt und Methode der Nachmessung vereinbaren."
+          ],
+          "4": [
+            "Das Management vergleicht Personaloptionen",
+            "Ein dokumentierter Vergleich der Besetzungsoptionen, Annahmen und Transformationsziele mit vereinbarter Nachmessung. Das Management prüft Kapazität und modellierte Wirkung auf die vereinbarten Transformationsziele. Die Passung einer Person zur Rolle bleibt ein eigener Teil der Entscheidung.",
+            "Besetzungsszenario ansehen"
+          ],
+          "5": [
+            "Personalentscheidungen mit Zielen verbinden",
+            "Gleiche Definitionen verbinden Ausgangswert, Ziel, Szenario und spätere Beobachtung.",
+            "Sechs Dimensionen betrachten",
+            "Effizienz, Agilität, Lernen und Entwicklung, Vielfalt und Inklusion, Mitarbeiterzufriedenheit und ESG prüfen.",
+            "Besetzungsoptionen vergleichen",
+            "Kapazität, Termin und Annahmen interner Verstärkung und externer Besetzung vor der Entscheidung abgleichen.",
+            "Talent Matching Platform",
+            "Mit der Talent Matching Platform Fähigkeiten und Nachweise an den tatsächlichen Rollenanforderungen prüfen.",
+            "Entwicklung nachmessen",
+            "Prüftermin und beobachteten Wert festhalten. Das modellierte Szenario bleibt von der Messung getrennt."
+          ],
+          "6": [
+            "Vom Personalszenario zur geprüften Entscheidung",
+            "Den Vergleich festlegen",
+            "Welches Unternehmens- oder Teamziel soll unterstützt werden?",
+            "Wie sehen aktuelle Kapazität und Ausgangswert aus?",
+            "Welche internen und externen Optionen stehen zur Verfügung?",
+            "Welche Annahmen beeinflussen die sechs Dimensionen?",
+            "Wer prüft das beobachtete Ergebnis und zu welchem Termin?",
+            "Die dokumentierte Entscheidungsgrundlage",
+            "Ziel und Ausgangswert beruhen auf vereinbarten Definitionen.",
+            "Ziel",
+            "Optionen zeigen Kapazität, Termin und Annahmen.",
+            "Optionen",
+            "Die Rollenpassung ist je Anforderung belegt.",
+            "Nachweise",
+            "Prognosen für Unternehmen und Team bleiben als Szenarien erkennbar.",
+            "Eine datierte Nachmessung vergleicht Beobachtung und Ziel.",
+            "Nachmessung"
+          ],
+          "7": [
+            "Aktuelles Team und gemeinsame Kapazität prüfen.",
+            "Das Szenario einer externen Besetzung betrachten.",
+            "Interne Zuordnung und verbleibende Kapazität vergleichen."
+          ],
+          "8": [
+            "Welche Besetzung kommt infrage?",
+            "Bringen Sie eine Rolle, die verfügbare Kapazität und das Ziel Ihrer Personalplanung mit.",
+            "Personalplanung besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Workforce Intelligence",
+            "Company goals · Platform"
+          ],
+          "2": [
+            "Company goals and workforce decisions",
+            "Model how workforce decisions move the company toward its transformation goals across six dimensions. Compare options before committing and track results afterward."
+          ],
+          "3": [
+            "Can your workforce deliver your strategy?",
+            "A company or team dashboard frames the staffing choice against its transformation goals. Review the baseline and compare how internal capacity or an external appointment could affect the six dimensions.",
+            "Define the company or team goal and the starting point.",
+            "Compare internal capacity with an external appointment.",
+            "Record the assumptions behind each scenario.",
+            "Agree when and how observed results will be reviewed."
+          ],
+          "4": [
+            "Management compares workforce options",
+            "A documented comparison of staffing options, assumptions, transformation goals and the plan for follow-up. Management reviews capacity and the modelled effect on the agreed transformation goals. A candidate’s role fit remains a separate part of the decision.",
+            "See the staffing scenario"
+          ],
+          "5": [
+            "Connect staffing choices to company goals",
+            "Use the same definitions to compare the baseline, target, scenario and later observation.",
+            "Read the six dimensions",
+            "Review efficiency, agility, learning and development, diversity and inclusion, employee satisfaction and ESG.",
+            "Compare staffing options",
+            "Check the capacity, timing and assumptions of internal deployment and external hiring before committing.",
+            "Talent Matching Platform",
+            "Use the Talent Matching Platform to inspect skills and evidence against the actual role requirements.",
+            "Track the result afterward",
+            "Record the review date and observed value. Keep the modelled scenario separate from what was measured."
+          ],
+          "6": [
+            "From a workforce scenario to a reviewed decision",
+            "Define the comparison",
+            "Which company or team goal should the decision support?",
+            "What is the current capacity and baseline?",
+            "Which internal and external options are available?",
+            "Which assumptions affect the six-dimensional projection?",
+            "Who will check the observed result and when?",
+            "The documented decision basis",
+            "The goal, baseline and target use agreed definitions.",
+            "Goal",
+            "Options show capacity, timing and assumptions.",
+            "Options",
+            "Role fit is supported by requirement-level evidence.",
+            "Evidence",
+            "Projected company or team effects remain identifiable as scenarios.",
+            "A dated follow-up compares the observation with the target.",
+            "Follow-up"
+          ],
+          "7": [
+            "Review the current team and shared capacity.",
+            "Inspect the external hiring scenario.",
+            "Compare internal deployment and retained capacity."
+          ],
+          "8": [
+            "Which staffing options are you weighing?",
+            "Bring a role, the capacity already available and the outcome you want to achieve.",
+            "Discuss your workforce plan"
+          ]
+        }
+      }
+    },
+    "10": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Digitale Bauleitung · Site.OS",
+            "Project Management · Site.OS"
+          ],
+          "2": [
+            "Die Baustelle als gemeinsamer Arbeitsstand",
+            "Higherd Site.OS strukturiert die digitale Baustelle. Fortschritt, Mängel, Prüfungen und Übergaben werden für die Projektsteuerung sichtbar."
+          ],
+          "3": [
+            "Was fehlt noch, bevor dieser Abschnitt übergeben werden kann?",
+            "Wir richten mit Ihrer Bauleitung Prüfabschnitte, Verantwortliche und Nachweise für die Übergabe ein. Im gemeinsamen Termin arbeiten wir einen offenen Punkt bis zur nächsten Entscheidung durch.",
+            "Prüfabschnitt und benötigte Abnahmenachweise benennen.",
+            "Den offenen Punkt mit dem aktuellen Planstand verbinden.",
+            "Prüfrolle und Verantwortung für das Nachfassen klären.",
+            "Fälligkeit und nächste Entscheidung festhalten."
+          ],
+          "4": [
+            "Bauleitung und Projektleitung klären den Schritt",
+            "Prüfabschnitt mit Planbezug, Maßnahmenverantwortlichem und Übergabestatus. Die Bauleitung stellt die Nachweise bereit. Die Projektleitung prüft offene Punkte mit der entscheidungsberechtigten Person.",
+            "Straßenbauprojekt ansehen"
+          ],
+          "5": [
+            "Einen Prüfabschnitt zur Entscheidung vorbereiten",
+            "Abschnitt, zugehörige Unterlagen und nächste Aufgabe bleiben verbunden.",
+            "Abschnitt abgrenzen",
+            "Arbeitspaket, Prüfpunkt und benötigte Abnahmenachweise festlegen.",
+            "Planbezug herstellen",
+            "Den Befund mit der betroffenen Stelle und dem passenden Planstand verbinden.",
+            "Nächste Aufgabe zuordnen",
+            "Verantwortliche Person, Prüfrolle, Vertretung und Fälligkeit benennen.",
+            "Übergabe vorbereiten",
+            "Fehlende Unterlagen prüfen und die autorisierte Entscheidung dokumentieren."
+          ],
+          "6": [
+            "Den Arbeitsstand vor der ersten Prüfung klären",
+            "Offene Fragen klären",
+            "Welcher Abschnitt wird geprüft?",
+            "Auf welchen Planstand bezieht sich der Befund?",
+            "Welche Nachweise fehlen noch?",
+            "Wer übernimmt Bearbeitung und Prüfung?",
+            "Wann muss der Abschnitt zur Abnahme bereit sein?",
+            "Der vereinbarte Arbeitsstand",
+            "Der Prüfabschnitt ist eindeutig abgegrenzt.",
+            "Umfang",
+            "Nachweise bleiben dem passenden Planstand zugeordnet.",
+            "Nachweise",
+            "Jede offene Maßnahme hat eine verantwortliche Person.",
+            "Verantwortung",
+            "Prüftermin und Entscheidungsbedarf sind sichtbar.",
+            "Der Übergabestatus hält den nächsten Schritt fest.",
+            "Übergabe"
+          ],
+          "7": [
+            "Vermessungsarbeit auf der Baustelle.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Pläne gemeinsam auf der Baustelle besprechen."
+          ],
+          "8": [
+            "Was fehlt zur Übergabe?",
+            "Bringen Sie einen offenen Prüfpunkt und die Nachweise mit, die Ihre Bauleitung zur Übergabe braucht.",
+            "Übergabe besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Digital Construction Management · Site.OS",
+            "Project Management · Site.OS"
+          ],
+          "2": [
+            "A shared operational view of the site",
+            "Higherd Site.OS structures the digital construction environment so site information can feed project control."
+          ],
+          "3": [
+            "What is still open before this section can be handed over?",
+            "We work with your site team to define inspection sections, owners and handover evidence. Together we trace an open site issue to the person who can decide it.",
+            "Name the inspection section and required acceptance evidence.",
+            "Connect the open item to the current drawing revision.",
+            "Agree who reviews it and who follows up.",
+            "Record the due date and the next decision."
+          ],
+          "4": [
+            "The site team and project lead agree the next step",
+            "An inspection section linked to its drawing, action owner and handover status. The site team supplies the evidence. The project lead reviews open items with the person authorised to decide.",
+            "See the road project case"
+          ],
+          "5": [
+            "Make one inspection section ready for review",
+            "The site environment should provide an operational view of current progress, open items, defects, documents, owners and next actions.",
+            "Define the section",
+            "Identify the work package, inspection point and evidence needed for acceptance.",
+            "Connect the drawing",
+            "Link the finding to the affected location and drawing revision.",
+            "Assign the next action",
+            "Name the responsible person, reviewer, deputy and due date.",
+            "Prepare the handover",
+            "Review the outstanding records and document the authorised decision."
+          ],
+          "6": [
+            "Agree the record before the first review",
+            "Questions to resolve",
+            "Which part of the work is being inspected?",
+            "Which drawing revision does the finding concern?",
+            "What evidence is still required?",
+            "Who owns the next action and review?",
+            "When must the section be ready for acceptance?",
+            "The agreed working record",
+            "The inspection section has a clear scope.",
+            "Scope",
+            "Evidence stays with the relevant drawing revision.",
+            "Evidence",
+            "Each open action has a responsible person.",
+            "Owner",
+            "The review date and decision need are visible.",
+            "The handover status records the agreed next step.",
+            "Handover"
+          ],
+          "7": [
+            "Survey work on site.",
+            "Reviewing a technical drawing and tablet.",
+            "Reviewing drawings together on site."
+          ],
+          "8": [
+            "What is holding up handover?",
+            "Bring one open inspection and the evidence your site team needs to close it.",
+            "Discuss a handover"
+          ]
+        }
+      }
+    },
+    "11": {
+      "DE": {
+        "sections": {
+          "1": [
+            "BIM und Planmanagement",
+            "Project Management · Planmanagement"
+          ],
+          "2": [
+            "Den freigegebenen Planstand erkennen",
+            "BIM und Planmanagement macht Liefertermine, Prüfungen, Freigaben, Planstände und Schnittstellen für die Projektleitung nachvollziehbar."
+          ],
+          "3": [
+            "Welchen Planstand darf die Baustelle verwenden?",
+            "Wir bauen mit Ihrem Planungsteam den Planlauf auf, klären Prüfrollen und verfolgen Auflagen bis zur Freigabe. Die Bauleitung erhält einen Planstand mit zugehörigem Entscheid.",
+            "Jede Prüfantwort dem richtigen Planstand zuordnen.",
+            "Für jede Auflage die zuständige Fachprüfung benennen.",
+            "Bestätigung der Bauüberwachung und offene Fragen prüfen.",
+            "Freigabeberechtigung und Entscheidungsgrundlage festhalten."
+          ],
+          "4": [
+            "Die Programmleitung entscheidet über die Freigabe",
+            "Planregister, Prüfweg und Freigabenachweis je Revision. Fachprüfung und Bauüberwachung liefern die Entscheidungsgrundlage. Freigaberecht und Vertretung bleiben ausdrücklich benannt.",
+            "Bahnhofsprojekt ansehen"
+          ],
+          "5": [
+            "Eine Planentscheidung nachvollziehbar halten",
+            "Planstand, Prüfrollen und Freigabenachweis bleiben in jedem Schritt verbunden.",
+            "Planstand registrieren",
+            "Plannummer, Index und Eingangsdatum zeigen, auf welcher Unterlage die Prüfung beruht.",
+            "Prüfbelege zuordnen",
+            "Fachliche Antwort und Bestätigung der Bauüberwachung bleiben mit dem geprüften Index verbunden.",
+            "Verantwortung klären",
+            "Zuständige Prüfung, Entscheidungsverantwortliche, Vertretung und Fälligkeit werden benannt.",
+            "Freigabe dokumentieren",
+            "Der Freigabenachweis kennzeichnet den zur Nutzung freigegebenen Stand und erhält die Vorgängerversion."
+          ],
+          "6": [
+            "Eine illustrative Freigabeabfolge",
+            "Vor der Entscheidung",
+            "Index A enthält die Auflage zum Wartungszugang.",
+            "Für Index B stehen die Prüfantworten noch aus.",
+            "Die fachliche Antwort muss geprüft werden.",
+            "Die Bestätigung der Bauüberwachung wird benötigt.",
+            "Die freigabeberechtigte Person muss feststehen.",
+            "Nach autorisierter Freigabe",
+            "Die Entscheidung ist dem geprüften Planstand zugeordnet.",
+            "Index B",
+            "Fachliche und bauliche Nachweise bleiben beim Stand.",
+            "Nachweise",
+            "Die Baustelle erkennt den zur Nutzung freigegebenen Index.",
+            "Freigegeben",
+            "Index A bleibt als vorheriger Planstand verfügbar.",
+            "Der Nachweis erhält Entscheidung und Zuständigkeit.",
+            "Dokumentiert"
+          ],
+          "7": [
+            "Plan und Tablet gemeinsam prüfen.",
+            "Pläne gemeinsam auf der Baustelle besprechen.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Welcher Plan wartet auf Freigabe?",
+            "Bringen Sie einen Planstand und die offenen Prüfkommentare mit.",
+            "Planprüfung besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "BIM & Plan Management",
+            "Project Management · Drawing management"
+          ],
+          "2": [
+            "Identify the drawing issue approved for use",
+            "BIM & Plan Management makes plan delivery, review, approval, index status, model quality and interfaces controllable for project management."
+          ],
+          "3": [
+            "Which drawing revision can the site build from?",
+            "We set up the drawing review with your design team, assign reviewers and trace conditions to release. The site receives a drawing issue with the decision that authorises its use.",
+            "Keep each review response with the correct revision.",
+            "Identify the reviewer responsible for each condition.",
+            "Check the site confirmation and outstanding queries.",
+            "Record who can authorise release and on what evidence."
+          ],
+          "4": [
+            "The programme lead makes the release decision",
+            "A drawing register, review route and release record for each revision. Technical and site reviews inform the decision. Release authority and deputy cover remain explicit.",
+            "See the station case"
+          ],
+          "5": [
+            "Keep one drawing decision traceable",
+            "Management needs a reliable view of plan status, review deadlines, approvals, open issues and the responsible party.",
+            "Register the drawing issue",
+            "Identify the drawing, revision and receipt date so each review starts from the same document.",
+            "Collect the review evidence",
+            "Keep the technical response and site confirmation linked to the revision they assess.",
+            "Make responsibility visible",
+            "Name the responsible reviewer, decision owner and deputy, with a due date for the next action.",
+            "Record the authorised release",
+            "The release record identifies the issue approved for use and preserves the previous revision."
+          ],
+          "6": [
+            "An illustrative release sequence",
+            "Before the decision",
+            "Revision A carries the maintenance access condition.",
+            "Revision B is waiting for its review responses.",
+            "The technical response must be checked.",
+            "Site confirmation is still required.",
+            "The person authorised to release must be identified.",
+            "After an authorised release",
+            "The decision is linked to the reviewed revision.",
+            "Revision B",
+            "Technical and site evidence stay with that issue.",
+            "Evidence",
+            "The site can identify the issue released for use.",
+            "Released",
+            "Revision A remains available as the previous issue.",
+            "The release record preserves the decision and owner.",
+            "Recorded"
+          ],
+          "7": [
+            "Reviewing a technical drawing and tablet.",
+            "Reviewing drawings together on site.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Which drawing needs release?",
+            "Bring a drawing revision and the outstanding review comments.",
+            "Discuss a drawing review"
+          ]
+        }
+      }
+    },
+    "12": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Workflow Automation",
+            "Project Intelligence · Workflow Automation"
+          ],
+          "2": [
+            "Wiederkehrende Prüfungen verbindlich abbilden",
+            "Workflow Automation strukturiert wiederkehrende Prüfungen und Freigaben mit festgelegten Rollen, Fristen und Eskalationswegen."
+          ],
+          "3": [
+            "Ein Plansatz, zwei Auftraggeber. Wer prüft welche Fassung?",
+            "Bringen Sie einen Plansatz und die Zielvorlagen mit. Wir erfassen die Feldzuordnung und legen mit den Beteiligten Prüfrollen, Fristen und Übergaben für den ersten Ablauf fest.",
+            "Mit einem Plansatz und seinen Zielformaten beginnen.",
+            "Quellfelder den Vorlagen der Empfänger zuordnen.",
+            "Prüfrollen, Abhängigkeiten und Übergaben benennen.",
+            "Fristen, Vertretung und Eskalation vereinbaren."
+          ],
+          "4": [
+            "Die Prozessverantwortlichen klären den Prüfweg",
+            "Ein abgestimmter Musterablauf mit Vorlage, Rollen und Übergabepunkten. Die Beteiligten des ersten Ablaufs bestätigen benötigte Unterlagen, Prüfrollen und Übergaben, bevor der Prozess im Alltag eingesetzt wird.",
+            "Plansatz im Beispiel ansehen"
+          ],
+          "5": [
+            "Einen wiederholbaren Prüfweg aufbauen",
+            "Ein abgestimmter Ablauf dient als Vorlage für den nächsten vergleichbaren Plansatz.",
+            "Felder zuordnen",
+            "Festlegen, welche Angaben aus der Quelle stammen und wohin sie in jeder Zielvorlage gehören.",
+            "Prüfrollen klären",
+            "Vereinbaren, wer vorbereitet, prüft und freigibt und wer bei Abwesenheit übernimmt.",
+            "Abhängigkeiten festlegen",
+            "Aufgaben, Fristen und Übergaben mit einer klaren Startbedingung für den nächsten Schritt verbinden.",
+            "Ersten Durchlauf prüfen",
+            "Einen Plansatz gemeinsam bearbeiten, Ausnahmen festhalten und Anpassungen vor der Wiederverwendung klären."
+          ],
+          "6": [
+            "Von der Einzelaufgabe zum vereinbarten Ablauf",
+            "Den ersten Plansatz klären",
+            "Welche Empfänger benötigen einen Prüfsatz?",
+            "Welche Angaben gehören in welches Zielformat?",
+            "Wer erstellt, prüft und genehmigt jede Fassung?",
+            "Was muss vor der nächsten Aufgabe abgeschlossen sein?",
+            "Wer übernimmt bei Verzögerung oder Blockade?",
+            "Der abgestimmte Musterablauf",
+            "Quellfelder sind den benötigten Vorlagen zugeordnet.",
+            "Vorlagen",
+            "Prüfrollen und Vertretungen sind benannt.",
+            "Rollen",
+            "Aufgaben haben Abhängigkeiten und vereinbarte Fristen.",
+            "Fristen",
+            "Jede Übergabe benennt die nächste verantwortliche Person.",
+            "Für Ausnahmen steht der Eskalationsweg fest.",
+            "Eskalation"
+          ],
+          "7": [
+            "Plan und Tablet gemeinsam prüfen.",
+            "Pläne gemeinsam auf der Baustelle besprechen.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Welche Prüfung wiederholt sich?",
+            "Bringen Sie einen Plansatz und die geforderten Formate mit. Gemeinsam prüfen wir, wo Arbeit doppelt anfällt.",
+            "Prüfablauf besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Workflow Automation",
+            "Project Intelligence · Workflow Automation"
+          ],
+          "2": [
+            "Make recurring reviews explicit",
+            "Workflow Automation standardises recurring review, approval and action processes with defined roles, deadlines and escalation."
+          ],
+          "3": [
+            "One drawing package, two client formats. Who reviews each one?",
+            "Bring one drawing package and the target templates. We map the fields and agree review roles, deadlines and handovers with the people responsible for the first workflow.",
+            "Start with one drawing package and its required formats.",
+            "Map source fields to each recipient’s template.",
+            "Name reviewers, dependencies and handover points.",
+            "Agree due dates, deputy cover and escalation."
+          ],
+          "4": [
+            "The process owner agrees the review route",
+            "An agreed reference workflow with templates, roles and handover points. The people responsible for the first workflow confirm the required documents, review roles and handovers before the process is put into use.",
+            "See the drawing package"
+          ],
+          "5": [
+            "Build one repeatable review route",
+            "The workflow translates the approved project process into roles, review steps, deadlines, handovers and escalation.",
+            "Map the required fields",
+            "Identify which information comes from the source record and where it belongs in each template.",
+            "Define the review roles",
+            "Agree who prepares, checks and approves each package and who covers an absence.",
+            "Set the dependencies",
+            "Connect tasks, deadlines and handovers so the next step has an explicit starting condition.",
+            "Review the first run",
+            "Work through one package, record exceptions and agree what to adjust before reuse."
+          ],
+          "6": [
+            "From a repeated task to an agreed workflow",
+            "Clarify the first package",
+            "Which recipients need a review package?",
+            "Which fields belong in each target format?",
+            "Who prepares, reviews and approves each version?",
+            "What must be complete before the next task starts?",
+            "Who acts when a task is overdue or blocked?",
+            "The reference workflow",
+            "Source fields are mapped to the required templates.",
+            "Templates",
+            "Review roles and deputies are named.",
+            "Roles",
+            "Tasks have dependencies and agreed due dates.",
+            "Due dates",
+            "Handovers identify the next responsible person.",
+            "Exceptions have an agreed escalation route.",
+            "Escalation"
+          ],
+          "7": [
+            "Reviewing a technical drawing and tablet.",
+            "Reviewing drawings together on site.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Which review repeats every week?",
+            "Bring one drawing package and its required formats. We’ll trace the repeated steps with you.",
+            "Discuss your workflow"
+          ]
+        }
+      }
+    },
+    "13": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Vernetzte Projektsysteme",
+            "Project Intelligence · Systemintegration"
+          ],
+          "2": [
+            "Ein Informationsweg durch Ihre Systeme",
+            "Vernetzte Projektsysteme richten Daten, Prozesse, Rollen und vorhandene Werkzeuge auf den Informationsbedarf der Projektleitung aus."
+          ],
+          "3": [
+            "Wo im Modell liegt der Punkt aus dem Prüfbericht?",
+            "Wir verfolgen einen echten Informationsweg durch Ihre Werkzeuge. Gemeinsam bestimmen wir führende Quelle, Kennung, Rechte und Zuständigkeit, bevor wir die Anbindung für diesen Weg ausarbeiten.",
+            "Einen Prüfpunkt auswählen, der in zwei Systemen vorkommt.",
+            "Führende Quelle und gemeinsame Kennung bestimmen.",
+            "Zugriffsrechte und Informationsverantwortung prüfen.",
+            "Denselben Punkt durch Modell und Prüfung verfolgen."
+          ],
+          "4": [
+            "Informationsverantwortliche klären die Anbindung",
+            "Schnittstellenübersicht mit Datenquelle, Ziel, Zuordnung und verantwortlicher Person. Das Projektteam prüft Quelle, Kennung, Rechte und Zuständigkeit an einem echten Informationsweg, bevor die Verbindung ausgearbeitet wird.",
+            "Straßenbauprojekt ansehen"
+          ],
+          "5": [
+            "Einen Vorgang durch die Werkzeuge verfolgen",
+            "Die Managementfrage bestimmt, welche Informationen gemeinsam sichtbar sein müssen.",
+            "Quelle bestimmen",
+            "Festlegen, welcher Datensatz führt und wer ihn pflegt.",
+            "Datensätze zuordnen",
+            "Kennungen, Planstände und Modellstellen zwischen den Werkzeugen eindeutig verbinden.",
+            "Rechte und Verantwortung prüfen",
+            "Bestätigen, wer Informationen lesen, ändern und zur Entscheidung freigeben darf.",
+            "Projektübersicht prüfen",
+            "Einen echten Befund von der Quelle bis zur Übersicht verfolgen und die nächste Aufgabe mit der zuständigen Person klären."
+          ],
+          "6": [
+            "Eine Schnittstelle vor der Erweiterung klären",
+            "Fragen zum Informationsweg",
+            "Welches System enthält den führenden Datensatz?",
+            "Woran ist derselbe Punkt im anderen System erkennbar?",
+            "Welcher Planstand und welche Modellstelle sind betroffen?",
+            "Wer darf Informationen ändern oder bestätigen?",
+            "Welche Entscheidung braucht die verbundenen Angaben?",
+            "Die vereinbarte Schnittstellenübersicht",
+            "Quelle und Ziel sind benannt.",
+            "Quelle",
+            "Kennungen und Datensätze sind eindeutig zugeordnet.",
+            "Zuordnung",
+            "Rechte und Zuständigkeiten sind dokumentiert.",
+            "Verantwortung",
+            "Der Modellbezug bleibt mit dem Befund verbunden.",
+            "Nächste Prüfung und Aufgabe sind nachvollziehbar.",
+            "Prüfung"
+          ],
+          "7": [
+            "Projektabstimmung mit Plänen und Laptop.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Wo geht Information verloren?",
+            "Wählen Sie einen Prüfpunkt, den Ihr Team heute in zwei Systemen abgleichen muss.",
+            "Schnittstelle besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Connected Project Systems",
+            "Project Intelligence · System integration"
+          ],
+          "2": [
+            "One information flow across your systems",
+            "Connected Project Systems starts with the digital project architecture: processes, data, roles and systems are aligned to the management need."
+          ],
+          "3": [
+            "Where in the model is the item in the review report?",
+            "We trace one information flow through your tools. Together we identify the source of record, identifier, permissions and owner before designing the connection for that flow.",
+            "Choose one finding that appears in two systems.",
+            "Identify the source of record and shared identifier.",
+            "Check access rights and who owns the information.",
+            "Trace the same finding through the model and review."
+          ],
+          "4": [
+            "Information owners agree the connection",
+            "An interface map with the source, destination, record mapping and owner. The project team checks the source, identifier, permissions and responsibility for one real information flow before the connection is designed.",
+            "See the road project case"
+          ],
+          "5": [
+            "Follow one record across the project tools",
+            "The target is a consistent management view built from the relevant project information, not another isolated tool.",
+            "Identify the source",
+            "Establish which record is authoritative and who maintains it.",
+            "Map the record",
+            "Agree how identifiers, drawing revisions and model locations correspond between tools.",
+            "Check responsibility and access",
+            "Confirm who may read, update and decide on the information at each step.",
+            "Validate the management view",
+            "Trace a real finding from its source to the overview and check the next action with its owner."
+          ],
+          "6": [
+            "Agree one interface before connecting more",
+            "Questions about the information flow",
+            "Which system holds the source record?",
+            "How is the same item identified elsewhere?",
+            "Which revision and model location does it concern?",
+            "Who may update or approve the information?",
+            "Which decision needs the connected information?",
+            "The agreed interface map",
+            "The source and destination are named.",
+            "Source",
+            "Identifiers and records have an explicit mapping.",
+            "Mapping",
+            "Permissions and ownership are documented.",
+            "Owner",
+            "The model context remains linked to the finding.",
+            "The next review and action can be traced.",
+            "Review"
+          ],
+          "7": [
+            "Coordinating work around drawings and a laptop.",
+            "Reviewing a technical drawing and tablet.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Where does information get lost?",
+            "Choose one finding that your team has to match across two systems.",
+            "Discuss an interface"
+          ]
+        }
+      }
+    },
+    "14": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Engineering Recruiting und Headhunting",
+            "Workforce Management · Recruiting"
+          ],
+          "2": [
+            "Vom Arbeitspaket zum Suchauftrag",
+            "Engineering Recruiting übersetzt Projektumfang, Verantwortung, Kompetenzbedarf und Projektphase in einen konkreten Suchauftrag."
+          ],
+          "3": [
+            "Wer übernimmt Freigaben, wenn die Projektleitung im Urlaub ist?",
+            "Wir übersetzen das Arbeitspaket in zwei getrennte Suchprofile, sprechen geeignete Menschen an und besprechen mit Ihnen die Belege je Anforderung. Sie erhalten für jede Rolle eine begründete Auswahl.",
+            "Freigabe- und Vertretungsabläufe für die Entwicklung klären.",
+            "Aufgabenverfolgung und Registerpflege getrennt beschreiben.",
+            "Nachweise an den Anforderungen jeder Rolle prüfen.",
+            "Verfügbarkeit und Vertretung für die Aufgaben klären."
+          ],
+          "4": [
+            "Die Projektleitung prüft beide Besetzungen",
+            "Suchprofil, geprüfte Anforderungen und begründete Shortlist je Rolle. Die Projektleitung prüft Fachnachweise, passende Erfahrung, Verantwortung und Verfügbarkeit, bevor sie über die Besetzung entscheidet.",
+            "Bahnprojekt ansehen"
+          ],
+          "5": [
+            "Vom Arbeitspaket zur begründeten Auswahl",
+            "KI unterstützt die Vorbereitung. Anforderungen, Nachweise und Entscheidungen bleiben nachvollziehbar.",
+            "Aufgaben in Kriterien übersetzen",
+            "Wiederkehrende Aufgaben, nötige Fähigkeiten und die erwartete Übergabe werden je Rolle beschrieben.",
+            "Gezielte Fragen vorbereiten",
+            "Aus der Anforderung entsteht eine Interviewfrage, die das zuständige Team vor dem Gespräch prüft.",
+            "Empfehlungen prüfen",
+            "Die Nachweise werden mit den vereinbarten Kriterien verglichen; offene Fragen bleiben sichtbar.",
+            "Beide Entscheidungen festhalten",
+            "Die Besetzungen werden getrennt geprüft und mit ihrer jeweiligen Begründung dokumentiert."
+          ],
+          "6": [
+            "Zwei Rollen im illustrativen Auswahlprozess",
+            "Vor der Rollenklärung",
+            "Freigaben bleiben während des Urlaubs liegen.",
+            "Ingenieure verfolgen Entscheidungen in mehreren Registern.",
+            "Der Vertretungsablauf braucht eine zuständige Person.",
+            "Die Aufgabenliste braucht regelmäßige Pflege.",
+            "Eine breite Anfrage vermischt zwei verschiedene Aufgaben.",
+            "Nach der Prüfung im Szenario",
+            "Die Entwicklungsrolle hat ein eigenes Anforderungsprofil.",
+            "Rolle 1",
+            "Die studentische Unterstützung erhält einen eigenen Auftrag.",
+            "Rolle 2",
+            "Nachweise lassen sich je Anforderung prüfen.",
+            "Nachweise",
+            "Verfügbarkeit und Zuständigkeit werden je Rolle geklärt.",
+            "Beide Besetzungsentscheidungen stehen im Dashboard.",
+            "Entscheidung"
+          ],
+          "7": [
+            "Vermessungsarbeit auf der Baustelle.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Projektabstimmung mit Plänen und Laptop."
+          ],
+          "8": [
+            "Welche Rolle möchten Sie besetzen?",
+            "Nennen Sie uns das Arbeitspaket, die nötigen Fachkenntnisse und den Starttermin.",
+            "Suchauftrag besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Engineering Recruiting & Headhunting",
+            "Workforce Management · Recruiting"
+          ],
+          "2": [
+            "From a work package to a search mandate",
+            "Engineering Recruiting translates project scope, role accountability, competence demand and delivery phase into a qualified search mandate."
+          ],
+          "3": [
+            "Who will keep approvals moving when the project lead is on leave?",
+            "We turn the work into two distinct role briefs, approach suitable candidates and review evidence against each requirement with you. You receive a shortlist and a reason for each recommendation.",
+            "Define the approval-routing work for the developer.",
+            "Define action tracking and records for the working student.",
+            "Check evidence against the requirements of each role.",
+            "Confirm availability and who will cover the work."
+          ],
+          "4": [
+            "The project lead reviews both appointments",
+            "A role brief, evidence against requirements and a reasoned shortlist for each role. The project lead reviews technical evidence, relevant experience, responsibility and availability before deciding on an appointment.",
+            "See the railway case"
+          ],
+          "5": [
+            "From project work to a reasoned shortlist",
+            "Qualification is aligned to the project requirement: technical competence, relevant project experience, responsibility level, availability and working context.",
+            "Turn work into criteria",
+            "Describe the recurring task, required skills and expected handover for each role.",
+            "Prepare focused questions",
+            "Use the requirement to draft an interview question, then have the hiring team review it.",
+            "Check each recommendation",
+            "Compare evidence with the agreed criteria and keep unresolved questions visible.",
+            "Record both decisions",
+            "Review the two appointments separately and retain the reasoning behind each choice."
+          ],
+          "6": [
+            "Two roles in an illustrative hiring flow",
+            "Before the role review",
+            "Approvals stall while the project lead is on leave.",
+            "Engineers chase decisions across several records.",
+            "Deputy routing needs a defined owner.",
+            "Action tracking needs regular attention.",
+            "One broad request hides two different kinds of work.",
+            "After reviewing the scenario",
+            "The developer role has its own requirement profile.",
+            "Role 1",
+            "The working student role has a separate brief.",
+            "Role 2",
+            "Evidence can be reviewed against each requirement.",
+            "Evidence",
+            "Availability and responsibility are checked for each role.",
+            "Both hiring decisions are recorded in the dashboard.",
+            "Decision"
+          ],
+          "7": [
+            "Survey work on site.",
+            "Reviewing a technical drawing and tablet.",
+            "Coordinating work around drawings and a laptop."
+          ],
+          "8": [
+            "Which role do you need to fill?",
+            "Tell us the work package, required skills and start date.",
+            "Discuss your hiring needs"
+          ]
+        }
+      }
+    },
+    "15": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Digital Teams as a Service",
+            "Workforce Management · Projektteams"
+          ],
+          "2": [
+            "Kapazität für den laufenden Projektbetrieb",
+            "Digital Teams as a Service stellt Projektteams passend zu Arbeitspaketen, Rollen, Schnittstellen und Kapazitätsbedarf zusammen."
+          ],
+          "3": [
+            "Wer betreibt den Prozess nach dem ersten Projekttag?",
+            "Wir definieren mit Ihnen den Auftrag für PMO und digitale Projektunterstützung. Wir klären Rollen, Kapazität und Vertretung, richten Aufgabenlisten ein und vereinbaren, wie Sie die Übergabe abnehmen.",
+            "Arbeitspaket für PMO oder digitale Unterstützung abgrenzen.",
+            "Rollen, Kapazität und Vertretung vereinbaren.",
+            "Maßnahmenliste und Berichtsrhythmus einrichten.",
+            "Die Abnahme der Übergabe festlegen."
+          ],
+          "4": [
+            "Die Projektleitung vereinbart den Teamauftrag",
+            "Teamauftrag, Rollen und Kapazitäten, Maßnahmenliste und vereinbarte Übergabe. Team und Projektleitung klären die Verantwortung für wiederkehrende Aufgaben, die Vertretung und die Voraussetzungen für die Übergabe.",
+            "Gateway Gardens ansehen"
+          ],
+          "5": [
+            "Ein Team für ein klares Arbeitspaket aufstellen",
+            "Auftrag, Kapazität und tägliche Verantwortung bestimmen das Teammodell.",
+            "Auftrag definieren",
+            "Aufgaben, Ergebnisse, Schnittstellen und Verantwortung des Teams beschreiben.",
+            "Kapazität und Vertretung planen",
+            "Verfügbare Stunden, bestehende Zusagen und Vertretungsregeln mit den Terminen abgleichen.",
+            "Arbeitsregister einrichten",
+            "Gemeinsame Maßnahmen, Verantwortliche, Fristen und Berichte für den vereinbarten Umfang aufsetzen.",
+            "Übergabe abnehmen",
+            "Erledigte Aufgaben, offene Maßnahmen, Verantwortung und Voraussetzungen für den weiteren Betrieb prüfen."
+          ],
+          "6": [
+            "Das Team vor dem Arbeitsbeginn abstimmen",
+            "Den betrieblichen Bedarf klären",
+            "Welche wiederkehrenden Aufgaben brauchen Vertretung?",
+            "Was gehört zum Leistungsumfang des Teams?",
+            "Welche Kapazität ist bereits anderweitig gebunden?",
+            "Wer verantwortet Berichte, Entscheidungen und Eskalation?",
+            "Wie nimmt das Projekt die Übergabe ab?",
+            "Der vereinbarte Teamauftrag",
+            "Arbeitspaket und Ergebnisse sind beschrieben.",
+            "Umfang",
+            "Rollen, Kapazität und Vertretung sind vereinbart.",
+            "Kapazität",
+            "Die Maßnahmenliste benennt Verantwortung und Fristen.",
+            "Verantwortung",
+            "Schnittstellen und Berichtswege sind dokumentiert.",
+            "Die Übergabe umfasst offene Aufgaben und Abnahmekriterien.",
+            "Übergabe"
+          ],
+          "7": [
+            "Projektabstimmung mit Plänen und Laptop.",
+            "Plan und Tablet gemeinsam prüfen.",
+            "Zusammenarbeit am gemeinsamen Plan."
+          ],
+          "8": [
+            "Wo braucht Ihr Team Vertretung?",
+            "Bringen Sie ein Arbeitspaket, den Termin und die verfügbare Kapazität mit.",
+            "Teambedarf besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Digital Teams as a Service",
+            "Workforce Management · Project teams"
+          ],
+          "2": [
+            "Capacity for day-to-day project delivery",
+            "Digital Teams as a Service mobilises project capability against defined work packages, roles, interfaces and capacity requirements."
+          ],
+          "3": [
+            "Who runs the process after the first day on site?",
+            "We scope a PMO and digital delivery team with you. We agree roles, capacity and deputy cover, set up working registers and define how you will accept the handover.",
+            "Define the PMO or digital delivery work package.",
+            "Agree roles, capacity and deputy cover.",
+            "Set up the working register and reporting rhythm.",
+            "Define how the handover will be accepted."
+          ],
+          "4": [
+            "The project lead agrees the team mandate",
+            "A team brief, role and capacity plan, action register and agreed handover. The team and project lead agree who owns recurring tasks, who provides cover and what must be in place at handover.",
+            "See Gateway Gardens"
+          ],
+          "5": [
+            "Put a team around a defined work package",
+            "The team model is structured around the project organisation: work packages, role accountability, interfaces, onboarding and reporting.",
+            "Define the mandate",
+            "Describe the work, deliverables, interfaces and responsibilities that the team will take on.",
+            "Plan capacity and cover",
+            "Check available hours, existing commitments and deputy arrangements against the delivery dates.",
+            "Start the working records",
+            "Set up shared actions, owners, deadlines and reporting for the agreed scope.",
+            "Accept the handover",
+            "Review completed work, remaining actions, accountable owners and the conditions for continued operation."
+          ],
+          "6": [
+            "Agree the team before the work starts",
+            "Clarify the operating need",
+            "Which recurring tasks need reliable cover?",
+            "What belongs in the team’s delivery scope?",
+            "Which capacity is already committed elsewhere?",
+            "Who owns reporting, decisions and escalation?",
+            "How will the project accept the handover?",
+            "The agreed team mandate",
+            "The work package and deliverables are defined.",
+            "Scope",
+            "Roles, capacity and deputy cover are agreed.",
+            "Capacity",
+            "A working register names owners and deadlines.",
+            "Owners",
+            "Interfaces and reporting arrangements are documented.",
+            "The handover includes open actions and acceptance criteria.",
+            "Handover"
+          ],
+          "7": [
+            "Coordinating work around drawings and a laptop.",
+            "Reviewing a technical drawing and tablet.",
+            "Working together over the project drawings."
+          ],
+          "8": [
+            "Where does your team need cover?",
+            "Bring a work package, its deadline and the capacity available to deliver it.",
+            "Discuss team capacity"
+          ]
+        }
+      }
+    },
+    "16": {
+      "DE": {
+        "sections": {
+          "1": [
+            "Talent Matching Platform",
+            "Workforce Intelligence · Talent Matching"
+          ],
+          "2": [
+            "Rollenanforderungen und Nachweise vergleichen",
+            "Die Talent Matching Platform führt Rollenanforderungen, Kompetenzen, Erfahrung und Arbeitsumfeld zu einer begründeten Shortlist zusammen."
+          ],
+          "3": [
+            "Welche Fachkraft schließt die Lücke in der Inbetriebnahme?",
+            "Wir leiten die Anforderungen aus Ihrem Arbeitspaket ab und kalibrieren mit Ihnen Kriterien, Nachweise und Zielwerte. Im Review prüfen Sie mit uns, welche Annahmen die Rangfolge und die Teamprognose beeinflussen.",
+            "Fachliche Anforderungen des Arbeitspakets festlegen.",
+            "Starttermin und verfügbare Arbeitskapazität prüfen.",
+            "Nachweise mit jedem Auswahlkriterium abgleichen.",
+            "Rollenpassung und modellierte Teamwirkung trennen."
+          ],
+          "4": [
+            "Projektleitung und Recruitingteam entscheiden",
+            "Abgestimmte Matchingkriterien, Talent Pool und dokumentierte Auswahlentscheidung. Projektleitung und Recruitingteam prüfen Kriterien, Nachweise und Verfügbarkeit. Sie bewerten die Teamprognose getrennt von der Passung zur Fachrolle.",
+            "Matchingbeispiel ansehen"
+          ],
+          "5": [
+            "Von der Kompetenzlücke zur Entscheidung",
+            "Anforderungen, Nachweise und Teamprojektionen bleiben getrennt nachvollziehbar.",
+            "Beim Arbeitspaket beginnen",
+            "Benötigte Fähigkeiten, Kapazität und Termin festhalten, bevor Kandidaten geprüft werden.",
+            "Fachliche Nachweise prüfen",
+            "Relevante Erfahrung mit den Anforderungen vergleichen und offene Fragen benennen.",
+            "Verfügbarkeit abgleichen",
+            "Starttermin und verfügbare Kapazität zusätzlich zur fachlichen Passung prüfen.",
+            "Das Teamszenario betrachten",
+            "Den modellierten Beitrag zum vereinbarten Teamindikator getrennt vom Kandidaten-Matchwert lesen."
+          ],
+          "6": [
+            "Von der Lücke zur geprüften Auswahlliste",
+            "Ausgangslage in der Demo",
+            "Das Arbeitspaket benötigt zwei Vollzeitäquivalente.",
+            "Die Fähigkeit wird innerhalb von acht Wochen gebraucht.",
+            "Fachliche Anforderungen brauchen belastbare Nachweise.",
+            "Die Verfügbarkeit der Kandidaten ist noch zu prüfen.",
+            "Das Team braucht vereinbarte Auswahlkriterien.",
+            "Geprüftes Entscheidungsszenario",
+            "Die Kompetenzlücke ist mit einem Rollenprofil verbunden.",
+            "Rollenprofil",
+            "Nachweise stehen den jeweiligen Anforderungen gegenüber.",
+            "Nachweise",
+            "Verfügbarkeit lässt sich mit dem nötigen Termin abgleichen.",
+            "Termin",
+            "Die modellierte Teamwirkung steht getrennt neben der Passung.",
+            "Der Auswahlvermerk erklärt die Empfehlung.",
+            "Entscheidung"
+          ],
+          "7": [
+            "Talent Pool nach Rollenpassung durchsuchen.",
+            "Fähigkeiten und Verifizierungsnachweise vergleichen.",
+            "Prognose je Transformationsziel lesen."
+          ],
+          "8": [
+            "Was muss die Fachkraft können?",
+            "Bringen Sie ein Rollenprofil mit. Gemeinsam klären wir, welche Anforderungen belegt werden müssen.",
+            "Rollenprofil besprechen"
+          ]
+        }
+      },
+      "EN": {
+        "sections": {
+          "1": [
+            "Talent Matching Platform",
+            "Workforce Intelligence · Talent Matching"
+          ],
+          "2": [
+            "Compare role requirements and evidence",
+            "Talent Matching converts role requirements, skills, experience and company context into a decision-ready shortlist."
+          ],
+          "3": [
+            "Which specialist closes the commissioning gap?",
+            "We derive the criteria from your work package and calibrate evidence requirements and targets with you. In a review, you can see which assumptions influence candidate ranking and the team projection.",
+            "Define the technical requirements of the work package.",
+            "Check start date and available working capacity.",
+            "Review evidence against each selection criterion.",
+            "Separate role fit from the projected effect on the team."
+          ],
+          "4": [
+            "The project lead and hiring team decide",
+            "Agreed matching criteria, a talent pool and a documented selection decision. The project lead and hiring team review the criteria, evidence and availability. They assess the team projection separately from the specialist’s fit for the role.",
+            "See the matching case"
+          ],
+          "5": [
+            "Follow the gap through to the decision",
+            "Keep work requirements, evidence and team projections distinct.",
+            "Start with the work package",
+            "Record the required skills, capacity and timing before reviewing candidates.",
+            "Inspect the skill evidence",
+            "Compare relevant experience with the technical requirements and identify unanswered questions.",
+            "Check practical availability",
+            "Review the start date and available capacity alongside skill fit.",
+            "Examine the team scenario",
+            "Read the projected effect on the agreed team indicator separately from the candidate match score."
+          ],
+          "6": [
+            "From capability gap to reviewed shortlist",
+            "Demo starting point",
+            "The work package needs two full-time equivalents.",
+            "The required capability is needed within eight weeks.",
+            "Technical requirements need supporting evidence.",
+            "Candidate availability still needs to be checked.",
+            "The team needs agreed selection criteria.",
+            "Reviewed decision scenario",
+            "The capability gap is linked to a role profile.",
+            "Role brief",
+            "Candidate evidence is visible against the requirements.",
+            "Evidence",
+            "Availability can be checked against the required date.",
+            "Timing",
+            "The projected team effect is shown separately from role fit.",
+            "The selection record explains the recommendation.",
+            "Decision"
+          ],
+          "7": [
+            "Explore the talent pool by role fit.",
+            "Compare skills and verification evidence.",
+            "Read the projection for each transformation goal."
+          ],
+          "8": [
+            "Which skills matter for this role?",
+            "Bring a role brief. We’ll review which requirements need evidence and how to assess fit.",
+            "Discuss role requirements"
+          ]
+        }
+      }
+    }
+  }
+}

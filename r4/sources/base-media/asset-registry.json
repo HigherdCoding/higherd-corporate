@@ -1,0 +1,4238 @@
+{
+  "version": "2026-12-01",
+  "scope": "27 canonical pages in DE and EN; original frontend structure",
+  "source_register": {
+    "placement_guide": "/workspace/scratch/1bbf4bea68cf/architecture-sources/Higherd_Website_Asset_Placement_Guide_EN.pdf",
+    "nov23_placement_copy": "/workspace/scratch/1bbf4bea68cf/figma-source-docs/Higherd_Website_Placement_and_Copy.pdf",
+    "nov23_database": "/workspace/scratch/1bbf4bea68cf/full-website/content/nov23-content-db.json",
+    "current_copy": "/workspace/scratch/1bbf4bea68cf/full-website/content/canonical-copy.json",
+    "catalogue_sources": [
+      {
+        "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/Higherd_DE_A3_kompakt.pdf",
+        "bytes": 6017706,
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_00000000f11881f5ab7cd7bd34a843a4",
+        "name": "Higherd_DE_A3_kompakt.pdf"
+      },
+      {
+        "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/Higherd_EN_A3_Catalogue.pdf",
+        "bytes": 5779647,
+        "library_file_id": "libfile_fde3_f-32da903297d08191ba8dffc35ba43045_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_000000008b9081f4b85e986c318958af",
+        "name": "Higherd_EN_A3_Catalogue.pdf"
+      },
+      {
+        "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/Higherd_Visitenkarte_Minimal.pdf",
+        "bytes": 4569685,
+        "library_file_id": "libfile_fde3_f-4fb8c46c354c8191bc8fa888eb1650aa_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_0000000089648210b069c4ad9af7d6fb",
+        "name": "Higherd_Visitenkarte_Minimal.pdf"
+      },
+      {
+        "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/IMG_4237.jpeg",
+        "bytes": 180811,
+        "library_file_id": "libfile_fde3_f-cad9d2d0b360819183276fb0950e2b47_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_000000004b5c8210b37c90cbddd8d605",
+        "name": "IMG_4237.jpeg"
+      },
+      {
+        "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sources/Higherd_A4_Andruckmuster_Layoutkorrektur_EN.pdf",
+        "bytes": 1198472,
+        "library_file_id": "libfile_fde3_f-1c24ba125f1c81919523592c5680c542_ba89b855b3608191ad6ac3af199ff042",
+        "file_id": "file_000000000be481f49c660b4b7c04f744",
+        "name": "Higherd_A4_Andruckmuster_Layoutkorrektur_EN.pdf"
+      }
+    ],
+    "native_project_sources": [
+      {
+        "name": "01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "file_id": "file_00000000bb2881f4a7207fb3358600ab",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "bytes": 3145215
+      },
+      {
+        "name": "00_Bildserie_Status_und_Quellen.md",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/00_Bildserie_Status_und_Quellen.md",
+        "file_id": "file_00000000cd948243af97e509de73477d",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md",
+        "bytes": 4180
+      },
+      {
+        "name": "01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "file_id": "file_00000000d6f4821093ea381d1042f873",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "bytes": 3190335
+      },
+      {
+        "name": "02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "file_id": "file_0000000071c4821098473c05ef14aefc",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "bytes": 3342906
+      },
+      {
+        "name": "03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "file_id": "file_000000006a9081f4bfeb799387df5fee",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "bytes": 2824735
+      },
+      {
+        "name": "04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "file_id": "file_000000001be081f490382391339555fd",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "bytes": 2889627
+      },
+      {
+        "name": "05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "file_id": "file_00000000343481f4b63d68df4c1c34c3",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "bytes": 3003001
+      },
+      {
+        "name": "06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "file_id": "file_000000000f648210b88e8a694acff366",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "bytes": 3285961
+      },
+      {
+        "name": "10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "file_id": "file_00000000c82c81f48c8ab510a04378c6",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "bytes": 3706603
+      },
+      {
+        "name": "15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "file_id": "file_0000000035b481f4a5708bf2b0f1a412",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "bytes": 3262465
+      },
+      {
+        "name": "UC01_01_Main_Staggered_Portals_BIM.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_01_Main_Staggered_Portals_BIM.png",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_01_Main_Staggered_Portals_BIM.png",
+        "bytes": 2611700,
+        "modified": "2026-11-18T11:12:31Z"
+      },
+      {
+        "name": "UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "bytes": 2580077,
+        "modified": "2026-11-18T11:12:32Z"
+      },
+      {
+        "name": "01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "bytes": 3739951,
+        "modified": "2026-11-18T09:37:38Z"
+      },
+      {
+        "name": "02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "bytes": 3210610,
+        "modified": "2026-11-18T09:37:42Z"
+      },
+      {
+        "name": "03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "source_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "local_path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "bytes": 3301725,
+        "modified": "2026-11-18T09:37:47Z"
+      }
+    ],
+    "uc04_catalog": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/image-catalog.json"
+  },
+  "assets": {
+    "source": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/source.jpg",
+      "relative_path": "assets/media/source.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.source",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1316-6955"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1061
+      ],
+      "sha256": "aa4f99f38d7366b1136eaca9f5962028d49a0c91dc417d3bd23bdb8bede73f7b",
+      "page_slot_recommendations": [
+        {
+          "page": "07",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "13",
+          "slot": "views",
+          "index": 0
+        }
+      ]
+    },
+    "portal": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_01_Main_Staggered_Portals_BIM.png",
+      "relative_path": "assets/sharepoint-masters/UC01_01_Main_Staggered_Portals_BIM.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · illustratives Portalkonzept",
+        "EN": "Frankenschnellweg · illustrative portal concept"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · illustratives Portalkonzept",
+        "EN": "Frankenschnellweg · illustrative portal concept"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_01_Main_Staggered_Portals_BIM.png",
+        "file": "UC01_01_Main_Staggered_Portals_BIM.png",
+        "modified": "2026-11-18T11:12:31Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "43d6c4d8da4a6b210757c618be641a7970574ca7a1fbade83e838f89b3e8c59d",
+      "page_slot_recommendations": [
+        {
+          "page": "02",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "03",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "13",
+          "slot": "mosaic",
+          "index": 0
+        }
+      ]
+    },
+    "hbf": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankfurt Hbf · konzeptioneller Schnitt",
+        "EN": "Frankfurt Hbf · conceptual section"
+      },
+      "alt": {
+        "DE": "Frankfurt Hbf · konzeptioneller Schnitt",
+        "EN": "Frankfurt Hbf · conceptual section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "file": "01a_Higherd_Frankfurt_Hbf_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "No B1 level designation."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "76448458d9725823c98e7a95d73b4eed39b0ff021603b48975a9b444e6b14c14",
+      "page_slot_recommendations": [
+        {
+          "page": "01",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "01",
+          "slot": "hero"
+        },
+        {
+          "page": "01",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "02",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "04",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "11",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "17",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "18",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "18",
+          "slot": "hero"
+        },
+        {
+          "page": "22",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "23",
+          "slot": "optional_context"
+        }
+      ]
+    },
+    "register": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/register.jpg",
+      "relative_path": "assets/media/register.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.register",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9742-30627"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        921
+      ],
+      "sha256": "0c602492ecd0732588f9ce79464dfdfb929895cc7c7410a4dfaef809b2ced0e4",
+      "page_slot_recommendations": []
+    },
+    "railtile": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/railtile.jpg",
+      "relative_path": "assets/media/railtile.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.railtile",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1616-19690"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1031,
+        1450
+      ],
+      "sha256": "cf8c64cb4d739e76db71883e71422a001b83f25a90e96021dc9a086cf9906429",
+      "page_slot_recommendations": [
+        {
+          "page": "14",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "19",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "19",
+          "slot": "before"
+        }
+      ]
+    },
+    "match": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/match.jpg",
+      "relative_path": "assets/media/match.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.match",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1773-74742"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1235,
+        1380
+      ],
+      "sha256": "84ab52c0403d7d241ec226dffed8e44b12ac7b87082eaabf03dece74631bc8d0",
+      "page_slot_recommendations": [
+        {
+          "page": "14",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "19",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "19",
+          "slot": "action"
+        }
+      ]
+    },
+    "rail": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Coburg · konzeptioneller Gebäudeschnitt",
+        "EN": "Coburg · conceptual building section"
+      },
+      "alt": {
+        "DE": "Coburg · konzeptioneller Gebäudeschnitt",
+        "EN": "Coburg · conceptual building section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "file": "05_Higherd_Alstom_DB_ESTW_Coburg_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "b537ca4dee9b285d25ee59e50a35d2227858f0a6a96384cb6a287c16c165cca8",
+      "page_slot_recommendations": [
+        {
+          "page": "01",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "01",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "02",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "14",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "15",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "17",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "19",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "19",
+          "slot": "hero"
+        },
+        {
+          "page": "20",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "22",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "24",
+          "slot": "optional_context"
+        }
+      ]
+    },
+    "pdf": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/pdf.jpg",
+      "relative_path": "assets/media/pdf.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.pdf",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1001-17"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        921
+      ],
+      "sha256": "9e78d975d16d4f97a1ae875edc8279b16c9b86657c89138ede128ad8ac481c36",
+      "page_slot_recommendations": [
+        {
+          "page": "12",
+          "slot": "views",
+          "index": 0
+        }
+      ]
+    },
+    "converter": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Unterweser · konzeptioneller Anlagenschnitt",
+        "EN": "Unterweser · conceptual converter section"
+      },
+      "alt": {
+        "DE": "Unterweser · konzeptioneller Anlagenschnitt",
+        "EN": "Unterweser · conceptual converter section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "file": "03_Higherd_BalWin4_Unterweser_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Shared Unterweser context. Schematic arrangement and construction stage; no independently verified dimensions for separate plants."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "6a4f98a864de7144a4aa5cb5c2d81b1ef9624507601defff596229fabc4361b4",
+      "page_slot_recommendations": [
+        {
+          "page": "01",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "02",
+          "slot": "cards",
+          "index": 3
+        },
+        {
+          "page": "10",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "16",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "17",
+          "slot": "cards",
+          "index": 3
+        },
+        {
+          "page": "21",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "21",
+          "slot": "hero"
+        },
+        {
+          "page": "22",
+          "slot": "cards",
+          "index": 3
+        }
+      ]
+    },
+    "bim": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/bim.jpg",
+      "relative_path": "assets/media/bim.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.bim",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9742-30627"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        921
+      ],
+      "sha256": "173cf9cd4fc9f47505e59221007d6d51770b73fc991b250dad00ba97b04f5fb6",
+      "page_slot_recommendations": []
+    },
+    "s21": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Bahn-/Straßenquerung · illustrative Gesamtansicht",
+        "EN": "Rail/road crossing · illustrative whole view"
+      },
+      "alt": {
+        "DE": "Bahn-/Straßenquerung · illustrative Gesamtansicht",
+        "EN": "Rail/road crossing · illustrative whole view"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "file": "01_UC05_S21_Blendschutzwaende_BIM_Gesamtansicht_Konzept.png",
+        "modified": "2026-11-18T09:37:38Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "5dd8317cd91c5713e5b3c9fe09777db23faaa326a982ec7a194b14032bdc5218",
+      "page_slot_recommendations": [
+        {
+          "page": "12",
+          "slot": "mosaic",
+          "index": 0
+        }
+      ]
+    },
+    "canopy": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/canopy.jpg",
+      "relative_path": "assets/media/canopy.jpg",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Illustrative Projektansicht",
+        "EN": "Illustrative project view"
+      },
+      "alt": {
+        "DE": "Illustrative Projektansicht",
+        "EN": "Illustrative project view"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.canopy",
+        "figma_urls": []
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [],
+      "dimensions": [
+        1450,
+        816
+      ],
+      "sha256": "ebe3f8709b0b5b20c2630ede0be5945772787d32dc034f1e34188785f6cbb001",
+      "page_slot_recommendations": [
+        {
+          "page": "15",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "17",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "20",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "20",
+          "slot": "hero"
+        },
+        {
+          "page": "22",
+          "slot": "cards",
+          "index": 2
+        }
+      ]
+    },
+    "release": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/release.jpg",
+      "relative_path": "assets/media/release.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.release",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9742-30627"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        921
+      ],
+      "sha256": "179c6c0ce7268745d9d4ca6bb045101e30e4f0a7fc67dc8215a16dbc2c82629d",
+      "page_slot_recommendations": []
+    },
+    "wtasks": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/wtasks.jpg",
+      "relative_path": "assets/media/wtasks.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.wtasks",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1000-1695"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1250,
+        794
+      ],
+      "sha256": "f2d2267f4916bd3a444fc41e9d40c4228658ad11b021d8a0019b3ba7e1a36503",
+      "page_slot_recommendations": [
+        {
+          "page": "12",
+          "slot": "views",
+          "index": 2
+        }
+      ]
+    },
+    "model": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/model.jpg",
+      "relative_path": "assets/media/model.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.model",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1262-5946"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1061
+      ],
+      "sha256": "dc25a9201df62b60c03c47fa6eea77db87650d71ca4b340049532fa480201276",
+      "page_slot_recommendations": [
+        {
+          "page": "13",
+          "slot": "views",
+          "index": 1
+        }
+      ]
+    },
+    "task": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/task.jpg",
+      "relative_path": "assets/media/task.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.task",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1268-5971"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1061
+      ],
+      "sha256": "1d0758b6bebe94560053f82cdc9933033d6c47889e9a9b93f53ff91ec6143b74",
+      "page_slot_recommendations": [
+        {
+          "page": "03",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "06",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "10",
+          "slot": "views",
+          "index": 0
+        }
+      ]
+    },
+    "capacity": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/capacity.jpg",
+      "relative_path": "assets/media/capacity.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.capacity",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1164-2130"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1009
+      ],
+      "sha256": "fa58c2b0069ac0dfaf29f703c6ffdd6631f7eb84e734dbbfb57226141dc22eb6",
+      "page_slot_recommendations": [
+        {
+          "page": "08",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "15",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "20",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "20",
+          "slot": "before"
+        },
+        {
+          "page": "24",
+          "slot": "cards",
+          "index": 0
+        }
+      ]
+    },
+    "plant": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Charlottenburg · konzeptioneller Anlagenschnitt",
+        "EN": "Charlottenburg · conceptual plant section"
+      },
+      "alt": {
+        "DE": "Charlottenburg · konzeptioneller Anlagenschnitt",
+        "EN": "Charlottenburg · conceptual plant section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "file": "02_Higherd_BEW_Charlottenburg_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "7f0ed35be8744690ca94f2cf0c87b3d3ce340bf8085333bf3c87a97e84937a75",
+      "page_slot_recommendations": [
+        {
+          "page": "01",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "10",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "16",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "21",
+          "slot": "mosaic",
+          "index": 2
+        }
+      ]
+    },
+    "drawing": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/drawing.jpg",
+      "relative_path": "assets/media/drawing.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.drawing",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1268-7185"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1061
+      ],
+      "sha256": "492a8d4a0e24e6f1d9af6b5268fc6e7bb0c3b4a8d16ce02ffbd94621bcdaf771",
+      "page_slot_recommendations": [
+        {
+          "page": "03",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "10",
+          "slot": "views",
+          "index": 1
+        }
+      ]
+    },
+    "uc6report": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc6report.jpg",
+      "relative_path": "assets/media/uc6report.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.uc6report",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9338-2468"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1400,
+        1021
+      ],
+      "sha256": "bf1db2fa6f379413f5da57a8aac973c40517d84cded1178cd37e2fd24a5a4f42",
+      "page_slot_recommendations": [
+        {
+          "page": "09",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "16",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "21",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "21",
+          "slot": "after"
+        },
+        {
+          "page": "24",
+          "slot": "cards",
+          "index": 1
+        }
+      ]
+    },
+    "team": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/team.jpg",
+      "relative_path": "assets/media/team.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.team",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1156-1877"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1009
+      ],
+      "sha256": "cb42de83eccbe32f8d1b1229358f2fc5c94d24b4771ce33f92537596f32f7e94",
+      "page_slot_recommendations": [
+        {
+          "page": "15",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "20",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "20",
+          "slot": "action"
+        }
+      ]
+    },
+    "uc6dash": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc6dash.jpg",
+      "relative_path": "assets/media/uc6dash.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.uc6dash",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9338-1794"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1400,
+        1182
+      ],
+      "sha256": "7b532cf91c2fdfbf15325b22bbd0096bc13ec8ec28223b5031a5d148255f9a59",
+      "page_slot_recommendations": [
+        {
+          "page": "05",
+          "slot": "cards",
+          "index": 3
+        },
+        {
+          "page": "09",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "16",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "21",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "21",
+          "slot": "action"
+        }
+      ]
+    },
+    "workflow": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/workflow.jpg",
+      "relative_path": "assets/media/workflow.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.workflow",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1000-1117"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        921
+      ],
+      "sha256": "d04183fac351e3e6fb8efbab0ebad05b903621e2242ca6d429779c84198ebb9b",
+      "page_slot_recommendations": [
+        {
+          "page": "05",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "07",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "12",
+          "slot": "views",
+          "index": 1
+        }
+      ]
+    },
+    "hiring": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/hiring.jpg",
+      "relative_path": "assets/media/hiring.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.hiring",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1773-73946"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1380,
+        1099
+      ],
+      "sha256": "46558aa72293bbbb3470edc56c92d20287df6deb5ad77b2418377b6fd71078f8",
+      "page_slot_recommendations": [
+        {
+          "page": "05",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "08",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "14",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "19",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "19",
+          "slot": "after"
+        }
+      ]
+    },
+    "cable": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "SuedLink-Kontext · illustrative Trasse",
+        "EN": "SuedLink context · illustrative route"
+      },
+      "alt": {
+        "DE": "SuedLink-Kontext · illustrative Trasse",
+        "EN": "SuedLink context · illustrative route"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "file": "06_Higherd_Suedlink_Wuerzburg_Goettingen_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Exact user project segment not verified."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "628004c5216815a84e548a6c0c5db26800fd1bd9d6840e862d43608a895a30e0",
+      "page_slot_recommendations": []
+    },
+    "overview": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/overview.jpg",
+      "relative_path": "assets/media/overview.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.overview",
+        "figma_urls": [
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1270-6450",
+          "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1270-6450"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1450,
+        1061
+      ],
+      "sha256": "4c1c85504acb6cc0842da5c0e12aad92633fabfb2d94b330264359bd8d8beff1",
+      "page_slot_recommendations": [
+        {
+          "page": "01",
+          "slot": "dashboard"
+        },
+        {
+          "page": "01",
+          "slot": "product"
+        },
+        {
+          "page": "02",
+          "slot": "dashboard"
+        },
+        {
+          "page": "03",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "03",
+          "slot": "approach"
+        },
+        {
+          "page": "05",
+          "slot": "cards",
+          "index": 0
+        },
+        {
+          "page": "06",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "10",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "13",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "23",
+          "slot": "cards",
+          "index": 1
+        }
+      ]
+    },
+    "uc6gap": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc6gap.jpg",
+      "relative_path": "assets/media/uc6gap.jpg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel",
+        "EN": "Higherd product example"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.uc6gap",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9272-504"
+        ]
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1400,
+        1158
+      ],
+      "sha256": "b4f93410ca9901d6494f22985dbc2c2f20bbe6b363c4a24e9fbff69ed0c782b4",
+      "page_slot_recommendations": [
+        {
+          "page": "21",
+          "slot": "before"
+        }
+      ]
+    },
+    "hbf_whole": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankfurt Hbf · illustrative Gesamtansicht",
+        "EN": "Frankfurt Hbf · illustrative whole view"
+      },
+      "alt": {
+        "DE": "Frankfurt Hbf · illustrative Gesamtansicht",
+        "EN": "Frankfurt Hbf · illustrative whole view"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "file": "01b_Higherd_Frankfurt_Hbf_BIM_ohne_Schnitt_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "No B1 level designation."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "9447076e91d717f11a3a44ad29e2dc757891b3e6e4951a95db1e6c6bad6816c7",
+      "page_slot_recommendations": [
+        {
+          "page": "04",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "11",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "18",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "converter_construction": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Unterweser · illustrativer Bauzustand",
+        "EN": "Unterweser · illustrative construction stage"
+      },
+      "alt": {
+        "DE": "Unterweser · illustrativer Bauzustand",
+        "EN": "Unterweser · illustrative construction stage"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "file": "04_Higherd_LanWin1_Unterweser_Bauzustand_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Shared Unterweser context. Schematic arrangement and construction stage; no independently verified dimensions for separate plants."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "d431618e4ffd064e33a085baeb8b1f6a5d4df21681376e0cb28d2ab25d55436c",
+      "page_slot_recommendations": [
+        {
+          "page": "10",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "16",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "21",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "funkturm": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Funkturm · konzeptioneller Tragwerksschnitt",
+        "EN": "Funkturm · conceptual structural section"
+      },
+      "alt": {
+        "DE": "Funkturm · konzeptioneller Tragwerksschnitt",
+        "EN": "Funkturm · conceptual structural section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "file": "10_Higherd_Autobahndreieck_Funkturm_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "16907db5ebbac6c74c4e9f78b242067da9fd7e2ce62ce676817f0453c1740e98",
+      "page_slot_recommendations": []
+    },
+    "portal_wide": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · illustratives Tunnelkonzept",
+        "EN": "Frankenschnellweg · illustrative tunnel concept"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · illustratives Tunnelkonzept",
+        "EN": "Frankenschnellweg · illustrative tunnel concept"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/Website%20-%20Alle%20Projektbilder%20BIM/15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "file": "15_Higherd_Frankenschnellweg_Nuernberg_Konzept.png",
+        "modified": "2026-11-15",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "2862a90851fc5dc2ca2071f1f4bcc0a618d65cee7c27fdb6c360baffaf648ee9",
+      "page_slot_recommendations": [
+        {
+          "page": "03",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "13",
+          "slot": "mosaic",
+          "index": 2
+        }
+      ]
+    },
+    "portal_cut": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+      "relative_path": "assets/sharepoint-masters/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Frankenschnellweg · konzeptioneller Stützwandschnitt",
+        "EN": "Frankenschnellweg · conceptual retaining-wall section"
+      },
+      "alt": {
+        "DE": "Frankenschnellweg · konzeptioneller Stützwandschnitt",
+        "EN": "Frankenschnellweg · conceptual retaining-wall section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC01/UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "file": "UC01_02_Cutaway_Retaining_Wall_BIM.png",
+        "modified": "2026-11-18T11:12:32Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "Planning/tunnel concept, not a photograph of a built tunnel. Preserve visible source watermark/credits."
+      ],
+      "dimensions": [
+        1671,
+        941
+      ],
+      "sha256": "74459ea4a38c2003a6882f1b8f0cd13ea7f3db891a66527172de43af6a846c45",
+      "page_slot_recommendations": [
+        {
+          "page": "03",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "13",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "s21_perspective": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Blendschutzwand · illustrative Perspektive",
+        "EN": "Glare-protection wall · illustrative perspective"
+      },
+      "alt": {
+        "DE": "Blendschutzwand · illustrative Perspektive",
+        "EN": "Glare-protection wall · illustrative perspective"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "file": "02_UC05_S21_Blendschutzwaende_BIM_Perspektive_Konzept.png",
+        "modified": "2026-11-18T09:37:42Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "92f66d52fdf386a491bc96815349bbb0515be292b13f641d257f847cdd9d6810",
+      "page_slot_recommendations": [
+        {
+          "page": "12",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "s21_section": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+      "relative_path": "assets/sharepoint-masters/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Blendschutzwand · konzeptioneller Schnitt",
+        "EN": "Glare-protection wall · conceptual section"
+      },
+      "alt": {
+        "DE": "Blendschutzwand · konzeptioneller Schnitt",
+        "EN": "Glare-protection wall · conceptual section"
+      },
+      "source": {
+        "sharepoint_url": "https://higherd.sharepoint.com/sites/MarketingOperations/Freigegebene%20Dokumente/01%20Shared%20Brand%20and%20Portfolio/01%20Portfolio%20and%20Four%20Streams/Project%20Management%20Assets/UC05/03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "file": "03_UC05_S21_Blendschutzwaende_BIM_Schnitt_Konzept.png",
+        "modified": "2026-11-18T09:37:47Z",
+        "status_document": "/workspace/scratch/1bbf4bea68cf/full-website/assets/sharepoint-masters/00_Bildserie_Status_und_Quellen.md"
+      },
+      "truth_classification": "existing_illustrative_project_concept",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Existing created concept, not a measured existing-condition model or an approved construction plan.",
+        "Source rights/status: 00_Bildserie_Status_und_Quellen.md; no blanket commercial photo licence verified there.",
+        "The filename references S21; the user’s exact rail/road crossing and real site identification remain unconfirmed. Do not label this an actual S21 project photograph."
+      ],
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "65ec13638a50008b10cb8d152f9e0a79400c558b3ff6a50e594a880682e86932",
+      "page_slot_recommendations": [
+        {
+          "page": "12",
+          "slot": "mosaic",
+          "index": 2
+        }
+      ]
+    },
+    "photo_hbf": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_hbf.jpeg",
+      "relative_path": "assets/media/photo_hbf.jpeg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Frankfurt Hauptbahnhof · Projektkontext",
+        "EN": "Frankfurt Central Station · project context"
+      },
+      "alt": {
+        "DE": "Frankfurt Hauptbahnhof · Projektkontext",
+        "EN": "Frankfurt Central Station · project context"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          4
+        ],
+        "pdf_xref": 72,
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Frankfurt_(Main)_Hauptbahnhof.jpg",
+        "credit_as_printed_in_catalogue": "Nicolas Vigier, 2018 · CC0",
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Historical context photograph, not proof of Higherd work or measured client result. Preserve the catalogue credit."
+      ],
+      "dimensions": [
+        720,
+        699
+      ],
+      "sha256": "d6570b39a8dfccc106c0c4238fb7ab837e9d85812d15c84a91b18c76d36113ab",
+      "credit": "Nicolas Vigier, 2018 · CC0",
+      "page_slot_recommendations": [
+        {
+          "page": "02",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "02",
+          "slot": "hero"
+        },
+        {
+          "page": "04",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "11",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "17",
+          "slot": "mosaic",
+          "index": 0
+        },
+        {
+          "page": "18",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "22",
+          "slot": "mosaic",
+          "index": 0
+        }
+      ]
+    },
+    "photo_plant": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_plant.jpeg",
+      "relative_path": "assets/media/photo_plant.jpeg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Kraftwerk Charlottenburg · Projektkontext",
+        "EN": "Charlottenburg power plant · project context"
+      },
+      "alt": {
+        "DE": "Kraftwerk Charlottenburg · Projektkontext",
+        "EN": "Charlottenburg power plant · project context"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          6
+        ],
+        "pdf_xref": 143,
+        "photo_url": "https://commons.wikimedia.org/wiki/File:Kraftwerk_Charlottenburg_Berlin-Charlottenburg_2026-07-10_02.jpg",
+        "credit_as_printed_in_catalogue": "Leonhard Lenz, 2026 · CC0",
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Historical context photograph, not proof of Higherd work or measured client result. Preserve the catalogue credit."
+      ],
+      "dimensions": [
+        720,
+        362
+      ],
+      "sha256": "e57c6a31954cf7852a285e55149514bd0ff06e27a5f6ac9701dd71199492fac9",
+      "credit": "Leonhard Lenz, 2026 · CC0",
+      "page_slot_recommendations": [
+        {
+          "page": "02",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "17",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "22",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "photo_gateway": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/photo_gateway.jpeg",
+      "relative_path": "assets/media/photo_gateway.jpeg",
+      "kind": "photo",
+      "caption": {
+        "DE": "Gateway Gardens · Projektkontext",
+        "EN": "Gateway Gardens · project context"
+      },
+      "alt": {
+        "DE": "Gateway Gardens · Projektkontext",
+        "EN": "Gateway Gardens · project context"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          11
+        ],
+        "pdf_xref": 262,
+        "photo_url": "https://commons.wikimedia.org/wiki/File:20191215-gateway-gardens-station-platforms-eastwards.jpg",
+        "credit_as_printed_in_catalogue": "Paul Sladen, 2019 · CC0",
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "real_project_context_photograph",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Historical context photograph, not proof of Higherd work or measured client result. Preserve the catalogue credit."
+      ],
+      "dimensions": [
+        720,
+        480
+      ],
+      "sha256": "09e3222b628980ab27d7d0935c5af4e4cf8fce2d60cf426ff207e878ca4a321d",
+      "credit": "Paul Sladen, 2019 · CC0",
+      "page_slot_recommendations": [
+        {
+          "page": "02",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "15",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "17",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "20",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "22",
+          "slot": "mosaic",
+          "index": 2
+        }
+      ]
+    },
+    "site_person": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/site_person.jpeg",
+      "relative_path": "assets/media/site_person.jpeg",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Illustrative Baustellenszene",
+        "EN": "Illustrative site scene"
+      },
+      "alt": {
+        "DE": "Illustrative Baustellenszene",
+        "EN": "Illustrative site scene"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          15
+        ],
+        "pdf_xref": 313,
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "existing_illustrative_people_scene",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Catalogue labels these illustrative. Do not describe the people as real Higherd field staff or clients."
+      ],
+      "dimensions": [
+        720,
+        460
+      ],
+      "sha256": "33e20e72d561a4a4435225af7a9018f79d8fa0658cbc2f15e322ae4e1e802e1b",
+      "page_slot_recommendations": [
+        {
+          "page": "14",
+          "slot": "mosaic",
+          "index": 1
+        },
+        {
+          "page": "19",
+          "slot": "mosaic",
+          "index": 1
+        }
+      ]
+    },
+    "site_team": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/site_team.jpeg",
+      "relative_path": "assets/media/site_team.jpeg",
+      "kind": "project_concept",
+      "caption": {
+        "DE": "Illustrative Teamszene",
+        "EN": "Illustrative team scene"
+      },
+      "alt": {
+        "DE": "Illustrative Teamszene",
+        "EN": "Illustrative team scene"
+      },
+      "source": {
+        "pdf": "Higherd_DE_A3_kompakt.pdf",
+        "library_file_id": "libfile_fde3_f-56ae54ac35408191b1eaac4db04756c4_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          15
+        ],
+        "pdf_xref": 316,
+        "extraction": "Original embedded bytes; no resize or recompression."
+      },
+      "truth_classification": "existing_illustrative_people_scene",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Catalogue labels these illustrative. Do not describe the people as real Higherd field staff or clients."
+      ],
+      "dimensions": [
+        720,
+        461
+      ],
+      "sha256": "9af76b54d3bf757df9fbac502f817939e7998ef3c4fc3b8d1a16db85e9be4842",
+      "page_slot_recommendations": [
+        {
+          "page": "14",
+          "slot": "mosaic",
+          "index": 2
+        },
+        {
+          "page": "19",
+          "slot": "mosaic",
+          "index": 2
+        }
+      ]
+    },
+    "uc04_register": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc04_revision_b_register.png",
+      "relative_path": "assets/media/uc04_revision_b_register.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel · Index B in Prüfung",
+        "EN": "Higherd product example · revision B in review"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel · Index B in Prüfung",
+        "EN": "Higherd product example · revision B in review"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9816-111464",
+        "node_id": "9816:111464",
+        "verification_catalog": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/image-catalog.json"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Not evidence of measured client outcome."
+      ],
+      "dimensions": [
+        1920,
+        1219
+      ],
+      "sha256": "c6c88930614c990203fdafa7412c06fe5fb69451538db70b630d2d2a81895904",
+      "page_slot_recommendations": [
+        {
+          "page": "04",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "06",
+          "slot": "cards",
+          "index": 1
+        },
+        {
+          "page": "07",
+          "slot": "cards",
+          "index": 2
+        },
+        {
+          "page": "11",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "18",
+          "slot": "views",
+          "index": 0
+        },
+        {
+          "page": "18",
+          "slot": "before"
+        },
+        {
+          "page": "23",
+          "slot": "cards",
+          "index": 0
+        }
+      ]
+    },
+    "uc04_m04": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc04_index_a_maintenance_access_m04.png",
+      "relative_path": "assets/media/uc04_index_a_maintenance_access_m04.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel · Wartungszugang M-04, archivierter Index A",
+        "EN": "Higherd product example · maintenance access M-04, archived revision A"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel · Wartungszugang M-04, archivierter Index A",
+        "EN": "Higherd product example · maintenance access M-04, archived revision A"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9816-111926",
+        "node_id": "9816:111926",
+        "verification_catalog": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/image-catalog.json"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Not evidence of measured client outcome.",
+        "This is the actual M-04 condition in archived Revision A / Review A01. It is not proof that Revision B satisfied it."
+      ],
+      "dimensions": [
+        1920,
+        1219
+      ],
+      "sha256": "b8fe1324352bb3a9339c5024492b779d881edcb93cb347bb5a44b4ce148a1acf",
+      "page_slot_recommendations": [
+        {
+          "page": "04",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "11",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "18",
+          "slot": "views",
+          "index": 1
+        },
+        {
+          "page": "18",
+          "slot": "action"
+        }
+      ]
+    },
+    "uc04_review_b": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc04_revision_b_review_evidence.png",
+      "relative_path": "assets/media/uc04_revision_b_review_evidence.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel · Prüfnachweise zu Index B",
+        "EN": "Higherd product example · revision B review evidence"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel · Prüfnachweise zu Index B",
+        "EN": "Higherd product example · revision B review evidence"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9816-112529",
+        "node_id": "9816:112529",
+        "verification_catalog": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/image-catalog.json"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Not evidence of measured client outcome.",
+        "Does not literally display M-04; do not substitute for a caption that explicitly promises M-04."
+      ],
+      "dimensions": [
+        1920,
+        1219
+      ],
+      "sha256": "8feefb0489e31b44d33daf7c9f9321a672f32ae6f51cd6019fac97d45a0e7fbc",
+      "page_slot_recommendations": []
+    },
+    "uc04_release": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc04_released_issue.png",
+      "relative_path": "assets/media/uc04_released_issue.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel · Index B zur Ausführung freigegeben",
+        "EN": "Higherd product example · revision B released for construction"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel · Index B zur Ausführung freigegeben",
+        "EN": "Higherd product example · revision B released for construction"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9816-113734",
+        "node_id": "9816:113734",
+        "verification_catalog": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/image-catalog.json"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Demo/scenario interface. Not evidence of measured client outcome."
+      ],
+      "dimensions": [
+        1920,
+        1219
+      ],
+      "sha256": "68ca65ad1d655f6a58c08c943651cbc7d4e88d81b9224d1ab85ba63eeaaa51cb",
+      "page_slot_recommendations": [
+        {
+          "page": "04",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "11",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "18",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "18",
+          "slot": "after"
+        }
+      ]
+    },
+    "vitena_owner": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/vitena-owner-ceo.png",
+      "relative_path": "assets/media/vitena-owner-ceo.png",
+      "kind": "photo",
+      "caption": {
+        "DE": "Vitena Xhori · Bauingenieurin, Owner & CEO",
+        "EN": "Vitena Xhori · Civil engineer, Owner & CEO"
+      },
+      "alt": {
+        "DE": "Vitena Xhori · Bauingenieurin, Owner & CEO",
+        "EN": "Vitena Xhori · Civil engineer, Owner & CEO"
+      },
+      "source": {
+        "pdf": "Higherd_Visitenkarte_Minimal.pdf",
+        "library_file_id": "libfile_fde3_f-4fb8c46c354c8191bc8fa888eb1650aa_ba89b855b3608191ad6ac3af199ff042",
+        "pdf_pages": [
+          1
+        ],
+        "pdf_xref": 3,
+        "modified": "2026-11-29",
+        "corroborating_latest_proof": {
+          "pdf": "Higherd_A4_Andruckmuster_Layoutkorrektur_EN.pdf",
+          "page": 8,
+          "library_file_id": "libfile_fde3_f-1c24ba125f1c81919523592c5680c542_ba89b855b3608191ad6ac3af199ff042",
+          "modified": "2026-12-01"
+        },
+        "extraction": "Original full-resolution PNG bytes; no crop or retouch in this task."
+      },
+      "truth_classification": "existing_edited_real_person_portrait",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Preserve original proportions; contain for cutaways. Contextual cover crop only when the depicted project and all source credits remain clear. Never widen or stretch.",
+      "limitations": [
+        "Bundle asset only. No founder portrait is prescribed in IMG-G quote. Do not use in the product AI block or as H-01 AI avatar.",
+        "Source portrait has prior user-directed edits; do not claim unretouched documentary photography."
+      ],
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "d188597ac63e33ad350779abd2879bbc92f68a8380c905fa0000542d436c67a8",
+      "selected_for_pages": [],
+      "page_slot_recommendations": []
+    },
+    "governance": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/governance-model_EN.svg",
+      "relative_path": "assets/media/governance-model_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Higherd-Modell · Entscheidungssteuerung",
+        "EN": "Higherd model · Decision governance"
+      },
+      "alt": {
+        "DE": "Higherd-Modell · Entscheidungssteuerung",
+        "EN": "Higherd model · Decision governance"
+      },
+      "source": {
+        "brief": "01_Website_Copy_Assets.docx section 9, E-DW1",
+        "placement": "Higherd_Website_Asset_Placement_Guide_EN.pdf p3",
+        "content_master_row": 34,
+        "source_status": "Needed",
+        "evidence": "/workspace/scratch/1bbf4bea68cf/corrected-website/image-assets/governance-source-evidence.json"
+      },
+      "truth_classification": "newly_rendered_exact_brief_model",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Newly rendered from the prescribed E-DW1 brief; not an existing approved Figma export.",
+        "No arrows, sequence numbering, job titles or invented relationships."
+      ],
+      "dimensions": [
+        1200,
+        900
+      ],
+      "sha256": "75b3e04e5d67a8dd63b7286232c0b3cbbbd7c9e9d42a690cae110bdab7598120",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/governance-model_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/governance-model_DE.svg",
+      "page_slot_recommendations": [
+        {
+          "page": "04",
+          "slot": "approach"
+        }
+      ]
+    },
+    "handover": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/service-handover_EN.svg",
+      "relative_path": "assets/media/service-handover_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Illustrative Service-Übergabe",
+        "EN": "Illustrative service handover"
+      },
+      "alt": {
+        "DE": "Illustrative Service-Übergabe",
+        "EN": "Illustrative service handover"
+      },
+      "source": {
+        "brief": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026) p9: Create from service handover.",
+        "explicit_authorization": "Parent implementation task: Scope/Owners/Open actions; agreed work packages and capacity; roles and deputy cover; open actions and acceptance.",
+        "source_status": "Required asset absent; authored example requested on 2026-12-01"
+      },
+      "truth_classification": "newly_authored_illustrative_service_handover",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "crop_instruction": "Contain/full frame; preserve labels, values, evidence and status. Never stretch.",
+      "limitations": [
+        "Illustrative example, not product screenshot, live client data, approved handover record or measured result."
+      ],
+      "dimensions": [
+        1200,
+        760
+      ],
+      "sha256": "b15bb4ecd9274f9c9f6161a9f88c0bbfcf60d12e0eea2a41542868269b05c88f",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/service-handover_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/service-handover_DE.svg",
+      "page_slot_recommendations": [
+        {
+          "page": "15",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "20",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "20",
+          "slot": "after"
+        }
+      ],
+      "qa": {
+        "EN": "/workspace/scratch/1bbf4bea68cf/full-website/assets/qa/handover-EN.png",
+        "DE": "/workspace/scratch/1bbf4bea68cf/full-website/assets/qa/handover-DE.png",
+        "result": "Both language variants rendered in Chromium and inspected; no clipping or overlap."
+      }
+    },
+    "uc6projection": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc6-projection-view.svg",
+      "relative_path": "assets/media/uc6-projection-view.svg",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Produktbeispiel · Prognose je Transformationsziel",
+        "EN": "Higherd product example · projection by transformation goal"
+      },
+      "alt": {
+        "DE": "Higherd Produktbeispiel · Prognose je Transformationsziel",
+        "EN": "Higherd product example · projection by transformation goal"
+      },
+      "source": {
+        "document": "Higherd_Website_Placement_and_Copy.pdf (23 November 2026)",
+        "source_pack": "nov23-source-website.html / media.uc6report",
+        "figma_urls": [
+          "https://www.figma.com/design/dah6UGzLUFAuWsfg4cIcfQ/Higherd?node-id=9338-2468"
+        ],
+        "viewport_derivation": {
+          "derived_from": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/uc6report.jpg",
+          "creation": "Lossless SVG viewport of existing approved demo screenshot; source pixels unchanged.",
+          "crop": [
+            240,
+            680,
+            1145,
+            280
+          ],
+          "included": "All six Expected Impact on Ways of Working projection cards and normalized-demo explanation.",
+          "excluded": "Upper candidate and skills panels, shown in v1.",
+          "truth": "Existing illustrative planning scenario, not measured candidate outcome."
+        }
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "visually_verified": true,
+      "crop_instruction": "Contain this exact viewport. Do not remove the scenario disclaimer.",
+      "limitations": [
+        "Demo/scenario interface. Its values are not measured client outcomes."
+      ],
+      "dimensions": [
+        1145,
+        280
+      ],
+      "sha256": "948067db89a2a0e488f5fd87113727a5c47ba602205bc2c60407a659f15714a9",
+      "focus": {
+        "source": "uc6report",
+        "panel": "Expected Impact on Ways of Working (WoW), lower part of report",
+        "rendering": "Use this existing-source SVG viewport with contain. All six goal panels and the normalized-demo disclaimer remain included."
+      },
+      "page_slot_recommendations": [
+        {
+          "page": "16",
+          "slot": "views",
+          "index": 2
+        },
+        {
+          "page": "21",
+          "slot": "views",
+          "index": 2
+        }
+      ]
+    },
+    "measure_release": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_release_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_release_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_release_DE.svg",
+      "relative_path": "assets/media/measure_release_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: Receipt and release",
+        "DE": "Messvorlage: Eingang und Freigabe"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "cce2864bc0ca2770b50bf3c982d1aba3dc9b5b6689871edfaaa239d674695919",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "measure_quality": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_quality_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_quality_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_quality_DE.svg",
+      "relative_path": "assets/media/measure_quality_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: First review and return reasons",
+        "DE": "Messvorlage: Erstprüfung und Rückgabegründe"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "738ca24e65fc57fe20631eff2e6524a0f9a8e77e408f58eaaaf75db1bf3b954d",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "measure_comparison": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_comparison_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_comparison_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_comparison_DE.svg",
+      "relative_path": "assets/media/measure_comparison_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: Baseline and follow-up",
+        "DE": "Messvorlage: Ausgangswert und Nachmessung"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "244f0fe2c20a6a1c1b522861ccf061f62598dfeb0b3154ec798d1ca457b6b112",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "measure_work": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_work_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_work_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_work_DE.svg",
+      "relative_path": "assets/media/measure_work_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: Work package and capability",
+        "DE": "Messvorlage: Arbeitspaket und Fähigkeiten"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "818026dc0cd694682008f644aabfc6a2db5f2c7b3a0cc0ac2a48633499b5eab2",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "measure_scenarios": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_scenarios_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_scenarios_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_scenarios_DE.svg",
+      "relative_path": "assets/media/measure_scenarios_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: Staffing scenarios",
+        "DE": "Messvorlage: Besetzungsszenarien"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "2a4e57da23a8e1d3d3b1f9b00d884d9a144e99fb0f204cbc929c6c979305b7ee",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "measure_followup": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_followup_EN.svg",
+      "path_en": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_followup_EN.svg",
+      "path_de": "/workspace/scratch/1bbf4bea68cf/full-website/assets/media/measure_followup_DE.svg",
+      "relative_path": "assets/media/measure_followup_EN.svg",
+      "kind": "model",
+      "caption": {
+        "DE": "Messvorlage · keine Messwerte eingetragen",
+        "EN": "Measurement template · no measured results entered"
+      },
+      "alt": {
+        "EN": "Measurement template: Target and dated follow-up",
+        "DE": "Messvorlage: Ziel und datierte Nachmessung"
+      },
+      "source": {
+        "brief": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9, C-01 / C-BI1 / C-BI2",
+        "copy": "full-website/content/case-article-slots.json, pages23/24",
+        "creation_authorization": "Parent explicit task, 2026-12-01: precise measurement templates, no result data."
+      },
+      "truth_classification": "newly_authored_blank_measurement_template",
+      "preexisting": false,
+      "created_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1200,
+        900
+      ],
+      "crop_instruction": "Contain/full frame. Preserve the visible Measurement template label and no-results notice.",
+      "limitations": [
+        "Template only. No observed values, sample sizes, client results or approved KPI outcomes were added."
+      ],
+      "sha256": "3c273ee687f4661fee812ffa5f170ebd2587fde46a9e8b9dc4331f2d85ab881c",
+      "qa": "Both DE and EN variants rendered in Chromium and visually inspected; all labels fit, no clipping or overlap."
+    },
+    "uc09_current_team": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/source-exports/uc09_current_team.png",
+      "relative_path": "assets/source-exports/uc09_current_team.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Demoszenario · acht projektübergreifend eingesetzte Personen",
+        "EN": "Higherd demo scenario · eight shared people"
+      },
+      "alt": {
+        "DE": "Higherd Demoszenario · acht projektübergreifend eingesetzte Personen",
+        "EN": "Higherd demo scenario · eight shared people"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1125-262",
+        "node_id": "1125:262",
+        "frame_name": "UC09 / 01 · Before situation",
+        "exported": "2026-12-01",
+        "verified_by": "locate_figma_copy and assemble_website_pdf; rendered source PNGs visually inspected"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1920,
+        1336
+      ],
+      "sha256": "29527734a63459210dde54835af39d59662b40f8073b886ef78fc4db5dd04990",
+      "crop_instruction": "Contain/full frame; preserve scenario labels and visible 8 people /39h information.",
+      "limitations": [
+        "Existing UC09 illustrative scenario. Percentage and point values are modelled, not measured client outcomes."
+      ]
+    },
+    "uc09_hiring_39h": {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/assets/source-exports/uc09_hiring_39h.png",
+      "relative_path": "assets/source-exports/uc09_hiring_39h.png",
+      "kind": "product_screen",
+      "caption": {
+        "DE": "Higherd Demoszenario · neue Leitung mit 39 Wochenstunden",
+        "EN": "Higherd demo scenario · new lead at 39 hours per week"
+      },
+      "alt": {
+        "DE": "Higherd Demoszenario · neue Leitung mit 39 Wochenstunden",
+        "EN": "Higherd demo scenario · new lead at 39 hours per week"
+      },
+      "source": {
+        "figma_url": "https://www.figma.com/design/AcwV9esYjKbAfhZFI8Omjl/Marketing_Higherd?node-id=1164-2435",
+        "node_id": "1164:2435",
+        "frame_name": "UC09 / 06H · Hiring decision",
+        "exported": "2026-12-01",
+        "verified_by": "locate_figma_copy and assemble_website_pdf; rendered source PNGs visually inspected"
+      },
+      "truth_classification": "existing_demo_product_screen",
+      "preexisting": true,
+      "created_this_session": false,
+      "exported_this_session": true,
+      "visually_verified": true,
+      "dimensions": [
+        1920,
+        1336
+      ],
+      "sha256": "f150b503f1be007926e0be8619642758f31f320de34e6fc2f08427655d517928",
+      "crop_instruction": "Contain/full frame; preserve scenario labels and visible 8 people /39h information.",
+      "limitations": [
+        "Existing UC09 illustrative scenario. Percentage and point values are modelled, not measured client outcomes."
+      ]
+    }
+  },
+  "page_placements": {
+    "01": {
+      "mosaic": [
+        "hbf",
+        "plant",
+        "rail"
+      ],
+      "views": [],
+      "hero": "hbf",
+      "dashboard": "overview",
+      "cards": [
+        "hbf",
+        "rail",
+        "converter"
+      ],
+      "product": "overview",
+      "portrait": null,
+      "title": "Homepage",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p2"
+    },
+    "02": {
+      "mosaic": [
+        "photo_hbf",
+        "photo_plant",
+        "photo_gateway"
+      ],
+      "views": [],
+      "hero": "photo_hbf",
+      "dashboard": "overview",
+      "cards": [
+        "hbf",
+        "portal",
+        "rail",
+        "converter"
+      ],
+      "title": "Higherd Way introduction",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p2"
+    },
+    "03": {
+      "mosaic": [
+        "portal",
+        "portal_cut",
+        "portal_wide"
+      ],
+      "views": [
+        "task",
+        "drawing",
+        "overview"
+      ],
+      "approach": "overview",
+      "title": "Project Controls",
+      "view_captions": [
+        {
+          "DE": "Wer ist für die Prüfung zuständig?",
+          "EN": "Who owns the review?"
+        },
+        {
+          "DE": "Welche Stelle ist betroffen?",
+          "EN": "Which drawing detail is affected?"
+        },
+        {
+          "DE": "Wie erscheint die Entscheidung in der Übersicht?",
+          "EN": "Where does the decision appear in the overview?"
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p3"
+    },
+    "04": {
+      "mosaic": [
+        "hbf",
+        "hbf_whole",
+        "photo_hbf"
+      ],
+      "views": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ],
+      "approach": "governance",
+      "title": "Decision Workflows",
+      "view_captions": [
+        {
+          "DE": "Index B im Planregister.",
+          "EN": "Revision B in the drawing register."
+        },
+        {
+          "DE": "Nachweise zum Wartungszugang M-04.",
+          "EN": "Review evidence for maintenance access M-04."
+        },
+        {
+          "DE": "Zur Ausführung freigegebener Planstand.",
+          "EN": "The issue released for construction."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p3"
+    },
+    "05": {
+      "mosaic": [],
+      "views": [],
+      "cards": [
+        "overview",
+        "workflow",
+        "hiring",
+        "uc6dash"
+      ],
+      "title": "Solutions overview",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p3"
+    },
+    "06": {
+      "mosaic": [],
+      "views": [],
+      "cards": [
+        "task",
+        "uc04_register",
+        "overview"
+      ],
+      "title": "Higherd Project Management",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p4"
+    },
+    "07": {
+      "mosaic": [],
+      "views": [],
+      "cards": [
+        "workflow",
+        "source",
+        "uc04_register"
+      ],
+      "title": "Higherd Project Intelligence",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p4"
+    },
+    "08": {
+      "mosaic": [],
+      "views": [],
+      "cards": [
+        "hiring",
+        "capacity"
+      ],
+      "title": "Higherd Workforce Management",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p4"
+    },
+    "09": {
+      "mosaic": [],
+      "views": [],
+      "cards": [
+        "uc6dash",
+        "uc6report"
+      ],
+      "title": "Higherd Workforce Intelligence",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p4"
+    },
+    "10": {
+      "mosaic": [
+        "converter",
+        "converter_construction",
+        "plant"
+      ],
+      "views": [
+        "task",
+        "drawing",
+        "overview"
+      ],
+      "title": "Digital Construction Management / Site.OS",
+      "view_captions": [
+        {
+          "DE": "Wer ist für die Prüfung zuständig?",
+          "EN": "Who owns the review?"
+        },
+        {
+          "DE": "Welche Stelle ist betroffen?",
+          "EN": "Which drawing detail is affected?"
+        },
+        {
+          "DE": "Wie erscheint die Entscheidung in der Übersicht?",
+          "EN": "Where does the decision appear in the overview?"
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p5",
+      "tab_views": [
+        "drawing",
+        "task",
+        "task",
+        "drawing"
+      ],
+      "tab_view_notes": [
+        "Quality: drawing inspection/comment evidence.",
+        "Effort: task register context only; the screenshot does not establish a time-recording feature or measured effort.",
+        "Time: task owners and due dates.",
+        "Lessons: retain review comments for comparable work; screenshot is a comment report, not a lessons-learned repository."
+      ]
+    },
+    "11": {
+      "mosaic": [
+        "hbf",
+        "hbf_whole",
+        "photo_hbf"
+      ],
+      "views": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ],
+      "title": "BIM & Plan Management",
+      "view_captions": [
+        {
+          "DE": "Index B im Planregister.",
+          "EN": "Revision B in the drawing register."
+        },
+        {
+          "DE": "Nachweise zum Wartungszugang M-04.",
+          "EN": "Review evidence for maintenance access M-04."
+        },
+        {
+          "DE": "Zur Ausführung freigegebener Planstand.",
+          "EN": "The issue released for construction."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p5",
+      "tab_views": [
+        "uc04_register",
+        "uc04_review_b",
+        "uc04_release",
+        "uc04_register",
+        "uc04_review_b",
+        "task"
+      ],
+      "tab_view_notes": [
+        "Plan status: current register.",
+        "Review: revision B review evidence.",
+        "Approval: released issue.",
+        "Revision: register keeps A/B states distinct.",
+        "Owner: review roles and evidence.",
+        "Due date: related UC01 plan-review task list with an actual due-date column. Kept explicitly as a Higherd product example; not presented as the same UC04 record."
+      ]
+    },
+    "12": {
+      "mosaic": [
+        "s21",
+        "s21_perspective",
+        "s21_section"
+      ],
+      "views": [
+        "pdf",
+        "workflow",
+        "wtasks"
+      ],
+      "title": "Workflow Automation",
+      "view_captions": [
+        {
+          "DE": "Felder im PDF Creator zuordnen.",
+          "EN": "Map fields in PDF Creator."
+        },
+        {
+          "DE": "Prüfrollen und Abhängigkeiten im Ablauf bearbeiten.",
+          "EN": "Edit review roles and dependencies in the workflow."
+        },
+        {
+          "DE": "Nächste Aufgabe und Fälligkeit verfolgen.",
+          "EN": "Track the next task and its due date."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p5",
+      "tab_views": [
+        "wtasks",
+        "wtasks",
+        "workflow",
+        "workflow",
+        "workflow"
+      ],
+      "tab_view_notes": [
+        "Active: existing workflow task register.",
+        "Due: existing due-date column.",
+        "Owner: workflow role configuration.",
+        "Escalation: workflow responsibility configuration only; no dedicated escalation event screen was found.",
+        "Decision: workflow includes Freigabe & Abschluss stage; no invented completed decision."
+      ]
+    },
+    "13": {
+      "mosaic": [
+        "portal",
+        "portal_cut",
+        "portal_wide"
+      ],
+      "views": [
+        "source",
+        "model",
+        "overview"
+      ],
+      "title": "Connected Project Systems",
+      "view_captions": [
+        {
+          "DE": "Quelldatei und Modellkontext identifizieren.",
+          "EN": "Identify the source file and model context."
+        },
+        {
+          "DE": "Dieselbe Stelle im gemeinsamen Modell öffnen.",
+          "EN": "Open the same location in the shared model."
+        },
+        {
+          "DE": "Prüfstatus in der Übersicht nachverfolgen.",
+          "EN": "Follow the review status in the overview."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p6"
+    },
+    "14": {
+      "mosaic": [
+        "rail",
+        "site_person",
+        "site_team"
+      ],
+      "views": [
+        "railtile",
+        "match",
+        "hiring"
+      ],
+      "title": "Engineering Recruiting & Headhunting",
+      "view_captions": [
+        {
+          "DE": "Anforderung in eine Interviewfrage übersetzen.",
+          "EN": "Turn a requirement into an interview question."
+        },
+        {
+          "DE": "Passung und Belege je Anforderung prüfen.",
+          "EN": "Review fit and evidence for each requirement."
+        },
+        {
+          "DE": "Beide Besetzungen im Dashboard entscheiden.",
+          "EN": "Review both hires on the dashboard."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p6"
+    },
+    "15": {
+      "mosaic": [
+        "canopy",
+        "photo_gateway",
+        "rail"
+      ],
+      "views": [
+        "capacity",
+        "team",
+        "handover"
+      ],
+      "title": "Digital Teams as a Service",
+      "view_captions": [
+        {
+          "DE": "Verfügbare interne Kapazität besprechen.",
+          "EN": "Review available internal capacity."
+        },
+        {
+          "DE": "Aufgaben und geteilte Kapazität abgleichen.",
+          "EN": "Compare assigned work with shared capacity."
+        },
+        {
+          "DE": "Übergabe mit Auftrag, Verantwortlichen und offenen Punkten.",
+          "EN": "Hand over the scope, owners and open actions."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p6"
+    },
+    "16": {
+      "mosaic": [
+        "converter",
+        "converter_construction",
+        "plant"
+      ],
+      "views": [
+        "uc6dash",
+        "uc6report",
+        "uc6projection"
+      ],
+      "title": "Talent Matching Platform",
+      "view_captions": [
+        {
+          "DE": "Talent Pool nach Rollenpassung durchsuchen.",
+          "EN": "Explore the talent pool by role fit."
+        },
+        {
+          "DE": "Fähigkeiten und Verifizierungsnachweise vergleichen.",
+          "EN": "Compare skills and verification evidence."
+        },
+        {
+          "DE": "Prognose je Transformationsziel lesen.",
+          "EN": "Read the projection for each transformation goal."
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8"
+    },
+    "17": {
+      "mosaic": [
+        "photo_hbf",
+        "photo_plant",
+        "photo_gateway"
+      ],
+      "views": [],
+      "cards": [
+        "hbf",
+        "rail",
+        "canopy",
+        "converter"
+      ],
+      "title": "Our Work overview",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8"
+    },
+    "18": {
+      "mosaic": [
+        "hbf",
+        "hbf_whole",
+        "photo_hbf"
+      ],
+      "views": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ],
+      "hero": "hbf",
+      "before": "uc04_register",
+      "action": "uc04_m04",
+      "after": "uc04_release",
+      "title": "Signature and Plan Process Management",
+      "view_captions": [
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8",
+      "environment": "hbf",
+      "challenge": "uc04_m04",
+      "evidence": "uc04_review_b",
+      "gallery": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ]
+    },
+    "19": {
+      "mosaic": [
+        "rail",
+        "site_person",
+        "site_team"
+      ],
+      "views": [
+        "railtile",
+        "match",
+        "hiring"
+      ],
+      "hero": "rail",
+      "before": "railtile",
+      "action": "match",
+      "after": "hiring",
+      "title": "AI Use in Complex Projects",
+      "view_captions": [
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8",
+      "environment": "rail",
+      "challenge": "railtile",
+      "evidence": "hiring",
+      "gallery": [
+        "railtile",
+        "match",
+        "hiring"
+      ]
+    },
+    "20": {
+      "mosaic": [
+        "canopy",
+        "photo_gateway",
+        "rail"
+      ],
+      "views": [
+        "uc09_current_team",
+        "uc09_hiring_39h",
+        "capacity"
+      ],
+      "hero": "canopy",
+      "before": "uc09_current_team",
+      "action": "uc09_hiring_39h",
+      "after": "capacity",
+      "title": "Strategic Personal Planning",
+      "view_captions": [
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8",
+      "environment": "photo_gateway",
+      "challenge": "uc09_hiring_39h",
+      "evidence": "capacity",
+      "gallery": [
+        "uc09_current_team",
+        "uc09_hiring_39h",
+        "capacity"
+      ],
+      "gallery_status": "Verified current team,39h external-hire,16h internal/23h retained frames match the three case captions. All are illustrative demo scenarios."
+    },
+    "21": {
+      "mosaic": [
+        "converter",
+        "converter_construction",
+        "plant"
+      ],
+      "views": [
+        "uc6dash",
+        "uc6report",
+        "uc6projection"
+      ],
+      "hero": "converter",
+      "before": "uc6gap",
+      "action": "uc6dash",
+      "after": "uc6report",
+      "title": "Matching Key Components",
+      "view_captions": [
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        },
+        {
+          "DE": "",
+          "EN": ""
+        }
+      ],
+      "view_language_rule": "Product demo source UI may remain English on both languages. Model assets have explicit path_de/path_en variants.",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p7–8",
+      "environment": "converter",
+      "challenge": "uc6gap",
+      "evidence": "uc6report",
+      "gallery": [
+        "uc6gap",
+        "uc6report",
+        "uc6projection"
+      ]
+    },
+    "22": {
+      "mosaic": [
+        "photo_hbf",
+        "photo_plant",
+        "photo_gateway"
+      ],
+      "views": [],
+      "cards": [
+        "hbf",
+        "rail",
+        "canopy",
+        "converter"
+      ],
+      "proof": null,
+      "title": "Business Impact overview",
+      "mosaic_instruction": "Three existing context views. Use native caption/truth labels; mixed examples are not before/after evidence and photographs do not prove Higherd delivery.",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9"
+    },
+    "23": {
+      "mosaic": [],
+      "views": [
+        "measure_release",
+        "measure_quality",
+        "measure_comparison"
+      ],
+      "optional_context": "hbf",
+      "cards": [
+        "uc04_register",
+        "overview"
+      ],
+      "proof": null,
+      "title": "Project & Workflow Performance",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9",
+      "environment": "measure_release",
+      "challenge": "measure_quality",
+      "evidence": "measure_comparison",
+      "gallery": [
+        "measure_release",
+        "measure_quality",
+        "measure_comparison"
+      ]
+    },
+    "24": {
+      "mosaic": [],
+      "views": [
+        "measure_work",
+        "measure_scenarios",
+        "measure_followup"
+      ],
+      "optional_context": "rail",
+      "cards": [
+        "capacity",
+        "uc6report"
+      ],
+      "proof": null,
+      "title": "Workforce & Matching Performance",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p9",
+      "environment": "measure_work",
+      "challenge": "measure_scenarios",
+      "evidence": "measure_followup",
+      "gallery": [
+        "measure_work",
+        "measure_scenarios",
+        "measure_followup"
+      ]
+    },
+    "25": {
+      "mosaic": [],
+      "views": [],
+      "instructions": "No major/decorative imagery prescribed.",
+      "title": "Contact",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf p10"
+    },
+    "26": {
+      "mosaic": [],
+      "views": [],
+      "instructions": "No major/decorative imagery prescribed.",
+      "title": "Privacy",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf; legal templates"
+    },
+    "27": {
+      "mosaic": [],
+      "views": [],
+      "instructions": "No major/decorative imagery prescribed.",
+      "title": "Terms",
+      "placement_source": "Higherd_Website_Asset_Placement_Guide_EN.pdf; legal templates"
+    }
+  },
+  "product_sequences": {
+    "03": {
+      "title": "Project Controls",
+      "views": [
+        "task",
+        "drawing",
+        "overview"
+      ],
+      "mosaic": [
+        "portal",
+        "portal_cut",
+        "portal_wide"
+      ],
+      "captions": [
+        {
+          "DE": "Wer ist für die Prüfung zuständig?",
+          "EN": "Who owns the review?"
+        },
+        {
+          "DE": "Welche Stelle ist betroffen?",
+          "EN": "Which drawing detail is affected?"
+        },
+        {
+          "DE": "Wie erscheint die Entscheidung in der Übersicht?",
+          "EN": "Where does the decision appear in the overview?"
+        }
+      ]
+    },
+    "04": {
+      "title": "Decision Workflows",
+      "views": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ],
+      "mosaic": [
+        "hbf",
+        "hbf_whole",
+        "photo_hbf"
+      ],
+      "captions": [
+        {
+          "DE": "Index B im Planregister.",
+          "EN": "Revision B in the drawing register."
+        },
+        {
+          "DE": "Nachweise zum Wartungszugang M-04.",
+          "EN": "Review evidence for maintenance access M-04."
+        },
+        {
+          "DE": "Zur Ausführung freigegebener Planstand.",
+          "EN": "The issue released for construction."
+        }
+      ]
+    },
+    "10": {
+      "title": "Digital Construction Management / Site.OS",
+      "views": [
+        "task",
+        "drawing",
+        "overview"
+      ],
+      "mosaic": [
+        "converter",
+        "converter_construction",
+        "plant"
+      ],
+      "captions": [
+        {
+          "DE": "Wer ist für die Prüfung zuständig?",
+          "EN": "Who owns the review?"
+        },
+        {
+          "DE": "Welche Stelle ist betroffen?",
+          "EN": "Which drawing detail is affected?"
+        },
+        {
+          "DE": "Wie erscheint die Entscheidung in der Übersicht?",
+          "EN": "Where does the decision appear in the overview?"
+        }
+      ]
+    },
+    "11": {
+      "title": "BIM & Plan Management",
+      "views": [
+        "uc04_register",
+        "uc04_m04",
+        "uc04_release"
+      ],
+      "mosaic": [
+        "hbf",
+        "hbf_whole",
+        "photo_hbf"
+      ],
+      "captions": [
+        {
+          "DE": "Index B im Planregister.",
+          "EN": "Revision B in the drawing register."
+        },
+        {
+          "DE": "Nachweise zum Wartungszugang M-04.",
+          "EN": "Review evidence for maintenance access M-04."
+        },
+        {
+          "DE": "Zur Ausführung freigegebener Planstand.",
+          "EN": "The issue released for construction."
+        }
+      ]
+    },
+    "12": {
+      "title": "Workflow Automation",
+      "views": [
+        "pdf",
+        "workflow",
+        "wtasks"
+      ],
+      "mosaic": [
+        "s21",
+        "s21_perspective",
+        "s21_section"
+      ],
+      "captions": [
+        {
+          "DE": "Felder im PDF Creator zuordnen.",
+          "EN": "Map fields in PDF Creator."
+        },
+        {
+          "DE": "Prüfrollen und Abhängigkeiten im Ablauf bearbeiten.",
+          "EN": "Edit review roles and dependencies in the workflow."
+        },
+        {
+          "DE": "Nächste Aufgabe und Fälligkeit verfolgen.",
+          "EN": "Track the next task and its due date."
+        }
+      ]
+    },
+    "13": {
+      "title": "Connected Project Systems",
+      "views": [
+        "source",
+        "model",
+        "overview"
+      ],
+      "mosaic": [
+        "portal",
+        "portal_cut",
+        "portal_wide"
+      ],
+      "captions": [
+        {
+          "DE": "Quelldatei und Modellkontext identifizieren.",
+          "EN": "Identify the source file and model context."
+        },
+        {
+          "DE": "Dieselbe Stelle im gemeinsamen Modell öffnen.",
+          "EN": "Open the same location in the shared model."
+        },
+        {
+          "DE": "Prüfstatus in der Übersicht nachverfolgen.",
+          "EN": "Follow the review status in the overview."
+        }
+      ]
+    },
+    "14": {
+      "title": "Engineering Recruiting & Headhunting",
+      "views": [
+        "railtile",
+        "match",
+        "hiring"
+      ],
+      "mosaic": [
+        "rail",
+        "site_person",
+        "site_team"
+      ],
+      "captions": [
+        {
+          "DE": "Anforderung in eine Interviewfrage übersetzen.",
+          "EN": "Turn a requirement into an interview question."
+        },
+        {
+          "DE": "Passung und Belege je Anforderung prüfen.",
+          "EN": "Review fit and evidence for each requirement."
+        },
+        {
+          "DE": "Beide Besetzungen im Dashboard entscheiden.",
+          "EN": "Review both hires on the dashboard."
+        }
+      ]
+    },
+    "15": {
+      "title": "Digital Teams as a Service",
+      "views": [
+        "capacity",
+        "team",
+        "handover"
+      ],
+      "mosaic": [
+        "canopy",
+        "photo_gateway",
+        "rail"
+      ],
+      "captions": [
+        {
+          "DE": "Verfügbare interne Kapazität besprechen.",
+          "EN": "Review available internal capacity."
+        },
+        {
+          "DE": "Aufgaben und geteilte Kapazität abgleichen.",
+          "EN": "Compare assigned work with shared capacity."
+        },
+        {
+          "DE": "Übergabe mit Auftrag, Verantwortlichen und offenen Punkten.",
+          "EN": "Hand over the scope, owners and open actions."
+        }
+      ]
+    },
+    "16": {
+      "title": "Talent Matching Platform",
+      "views": [
+        "uc6dash",
+        "uc6report",
+        "uc6projection"
+      ],
+      "mosaic": [
+        "converter",
+        "converter_construction",
+        "plant"
+      ],
+      "captions": [
+        {
+          "DE": "Talent Pool nach Rollenpassung durchsuchen.",
+          "EN": "Explore the talent pool by role fit."
+        },
+        {
+          "DE": "Fähigkeiten und Verifizierungsnachweise vergleichen.",
+          "EN": "Compare skills and verification evidence."
+        },
+        {
+          "DE": "Prognose je Transformationsziel lesen.",
+          "EN": "Read the projection for each transformation goal."
+        }
+      ]
+    }
+  },
+  "rules": [
+    "No Picsum, random stock or recreated existing assets.",
+    "A=context, D=demo product screen, E=explanatory model; no A/D image proves a client result.",
+    "Use existing native master; preserve image aspect ratio, source watermarks and context.",
+    "Render software contain/full frame or deliberate readable crop that preserves the relevant evidence; no decorative cover crop.",
+    "Important captions/values remain accessible HTML.",
+    "No invented KPI values; C proof slots remain unfilled when evidence absent.",
+    "No real owner portrait in AI block; H-01 product avatar is distinct. IMG-G quote is text-first with no founder portrait.",
+    "Contact and legal pages need no decorative images."
+  ],
+  "gaps_and_limits": [
+    {
+      "slot": "15 third product view / 20 handover example",
+      "status": "New illustrative SVG explicitly requested from prescribed service-handover brief; not an existing product screen."
+    },
+    {
+      "slot": "16 third product view",
+      "status": "Use report lower projection panel; existing uc6gap shows current gaps and is not the latest caption match."
+    },
+    {
+      "slot": "03 and 10 product views",
+      "status": "Available approved UC01 plan-review demo reused; dedicated native Site.OS inspection/closure screen not established."
+    },
+    {
+      "slot": "01/02 H-01 product avatar and D-04 AI workflow",
+      "status": "Do not substitute real Vitena Owner & CEO portrait. Exact current approved avatar export is not included in this recovery."
+    },
+    {
+      "slot": "01/02 E-01 four streams",
+      "status": "Prefer existing original HTML/vector identity; do not invent photographic illustration."
+    },
+    {
+      "slot": "C-01, C-BI1, C-BI2 impact proof",
+      "status": "Templates/deferred proof; no sourced measured client KPI to add."
+    },
+    {
+      "slot": "UC04 M-04",
+      "status": "Actual condition is in archived Revision A; not proof of Revision B completion."
+    },
+    {
+      "slot": "UC05 context",
+      "status": "Existing illustrative concepts only; exact user site mapping remains unconfirmed."
+    }
+  ],
+  "coverage": {
+    "canonical_pages": 27,
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "distinct_registered_assets": 55,
+    "product_sequences": 9,
+    "new_models": [
+      "governance",
+      "handover",
+      "measure_release",
+      "measure_quality",
+      "measure_comparison",
+      "measure_work",
+      "measure_scenarios",
+      "measure_followup"
+    ],
+    "owner_portrait": "Recovered latest business-card portrait corroborated by Dec1 proof; bundle only."
+  },
+  "frontend_guide_slots": {
+    "01": {
+      "source_page": 2,
+      "opening": [
+        "A-01",
+        "D-01"
+      ],
+      "inaction": [
+        "D-02",
+        "C-01"
+      ],
+      "solutions": [
+        "E-01"
+      ],
+      "ai": [
+        "H-01",
+        "D-04"
+      ],
+      "tour": [
+        "D-03"
+      ],
+      "quote": [
+        "G-01"
+      ],
+      "logos": [
+        "F-01"
+      ]
+    },
+    "02": {
+      "source_page": 2,
+      "opening": [
+        "A-01",
+        "A-07"
+      ],
+      "management": [
+        "D-02"
+      ],
+      "roi": [
+        "C-01"
+      ],
+      "streams": [
+        "E-01"
+      ],
+      "pilot": [
+        "H-01",
+        "D-04"
+      ],
+      "quote": [
+        "G-01"
+      ]
+    },
+    "03": {
+      "source_page": 3,
+      "hero": [
+        "A-01"
+      ],
+      "approach": [
+        "A-01 crop",
+        "E-PC1"
+      ],
+      "why": [
+        "E-PC1",
+        "E-PC2",
+        "E-PC3"
+      ],
+      "dashboard": [
+        "D-02"
+      ],
+      "related": [
+        "D-05",
+        "D-06"
+      ]
+    },
+    "04": {
+      "source_page": 3,
+      "hero": [
+        "E-DW1",
+        "D-05"
+      ],
+      "approach": [
+        "E-DW1"
+      ],
+      "why_optional": [
+        "C-01"
+      ],
+      "tabs_cards": [
+        "D-05"
+      ],
+      "dashboard": [
+        "D-DW1"
+      ],
+      "related": [
+        "D-02",
+        "D-WF1"
+      ]
+    },
+    "05": {
+      "source_page": 3,
+      "streams": [
+        "E-01"
+      ],
+      "cards": [
+        "D thumbnails"
+      ],
+      "new_photos": false
+    },
+    "06": {
+      "source_page": 4,
+      "opening": [
+        "E-01 crop or branded identity"
+      ],
+      "cards": [
+        "D-SITE1",
+        "D-BIM1",
+        "D-02"
+      ]
+    },
+    "07": {
+      "source_page": 4,
+      "opening": [
+        "E-01 crop or branded identity"
+      ],
+      "cards": [
+        "D-WF1",
+        "D-SYS1",
+        "D-05"
+      ]
+    },
+    "08": {
+      "source_page": 4,
+      "opening": [
+        "E-01 crop or branded identity"
+      ],
+      "cards": [
+        "D-REC1",
+        "D-DT1"
+      ]
+    },
+    "09": {
+      "source_page": 4,
+      "opening": [
+        "E-01 crop or branded identity"
+      ],
+      "cards": [
+        "D-TM1"
+      ]
+    },
+    "10": {
+      "source_page": 5,
+      "hero": [
+        "A-02",
+        "D-01"
+      ],
+      "problem": [
+        "A-02",
+        "B-SITE1"
+      ],
+      "dashboard": [
+        "D-SITE1"
+      ],
+      "proof_template": [
+        "C-01"
+      ],
+      "representative_context": [
+        "A-07",
+        "A-08",
+        "A-09",
+        "A-10"
+      ]
+    },
+    "11": {
+      "source_page": 5,
+      "hero": [
+        "A-03"
+      ],
+      "problem": [
+        "B-BIM1"
+      ],
+      "dashboard": [
+        "D-BIM1"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "12": {
+      "source_page": 5,
+      "hero": [
+        "A-04"
+      ],
+      "problem": [
+        "B-WF1"
+      ],
+      "workflow": [
+        "D-WF1"
+      ],
+      "monitor": [
+        "D-WF2"
+      ],
+      "logos": [
+        "F-01"
+      ]
+    },
+    "13": {
+      "source_page": 6,
+      "hero": [
+        "E-SYS1",
+        "D-SYS1"
+      ],
+      "before": [
+        "B-SYS1"
+      ],
+      "integrated": [
+        "D-SYS1"
+      ],
+      "interfaces": [
+        "E-SYS1"
+      ]
+    },
+    "14": {
+      "source_page": 6,
+      "hero": [
+        "A-05"
+      ],
+      "problem": [
+        "E-REC1"
+      ],
+      "qualification": [
+        "E-REC2"
+      ],
+      "shortlist": [
+        "D-REC1"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "15": {
+      "source_page": 6,
+      "hero": [
+        "A-06"
+      ],
+      "before": [
+        "B-DT1"
+      ],
+      "service": [
+        "E-DT1"
+      ],
+      "result": [
+        "D-DT1"
+      ],
+      "proof_template": [
+        "C-01"
+      ],
+      "specific_missing_image_creation_brief": "Higherd_Website_Placement_and_Copy.pdf p9, third view: Create from service handover."
+    },
+    "16": {
+      "source_page": 7,
+      "hero": [
+        "D-TM1"
+      ],
+      "logic": [
+        "E-TM1"
+      ],
+      "result": [
+        "D-TM2"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "17": {
+      "source_page": 7,
+      "case_grid": [
+        "A-OW1",
+        "A-OW2",
+        "A-OW3",
+        "A-OW4"
+      ],
+      "additional_decorative_images": false
+    },
+    "18": {
+      "source_pages": [
+        7,
+        8
+      ],
+      "opening": [
+        "A-OW1"
+      ],
+      "before": [
+        "B-OW1"
+      ],
+      "action": [
+        "E-OW1"
+      ],
+      "after": [
+        "Matching case evidence"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "19": {
+      "source_pages": [
+        7,
+        8
+      ],
+      "opening": [
+        "A-OW2"
+      ],
+      "before": [
+        "B-OW2"
+      ],
+      "action": [
+        "E-OW2"
+      ],
+      "after": [
+        "Matching case evidence"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "20": {
+      "source_pages": [
+        7,
+        8
+      ],
+      "opening": [
+        "A-OW3"
+      ],
+      "before": [
+        "B-OW3"
+      ],
+      "action": [
+        "E-OW3"
+      ],
+      "after": [
+        "Matching case evidence"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "21": {
+      "source_pages": [
+        7,
+        8
+      ],
+      "opening": [
+        "A-OW4"
+      ],
+      "before": [
+        "B-OW4"
+      ],
+      "action": [
+        "E-OW4"
+      ],
+      "after": [
+        "Matching case evidence"
+      ],
+      "proof_template": [
+        "C-01"
+      ]
+    },
+    "22": {
+      "source_page": 9,
+      "proof_template": [
+        "C-01"
+      ],
+      "case_links": true,
+      "text_first_acceptable": true
+    },
+    "23": {
+      "source_page": 9,
+      "optional_context": [
+        "A-01"
+      ],
+      "deferred_proof": [
+        "C-BI1"
+      ],
+      "existing_demo_screens_only_with_true_labels": true
+    },
+    "24": {
+      "source_page": 9,
+      "optional_context": [
+        "A-06"
+      ],
+      "deferred_proof": [
+        "C-BI2"
+      ],
+      "existing_demo_screens_only_with_true_labels": true
+    },
+    "25": {
+      "source_page": 10,
+      "major_images": false
+    },
+    "26": {
+      "source": "Original legal template",
+      "major_images": false
+    },
+    "27": {
+      "source": "Original legal template",
+      "major_images": false
+    }
+  },
+  "frontend_guide_note": "Asset IDs identify prescribed functions/briefs, not proof of completed asset availability or approval. Current copy and Nov23 placement specific images override obsolete copy/captions, while original UI structure remains fixed. No invented C outcome graphs or H AI avatar were added."
+}

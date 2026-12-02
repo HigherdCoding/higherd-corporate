@@ -1,0 +1,299 @@
+{
+  "revision": 4,
+  "checked_at_utc": "2026-12-01T20:23:57.731874+00:00",
+  "status": "passed_visual_review",
+  "method": "Full email PDF: raster-only image-stream recompression, preserving original text/vector operators, bookmarks and links. Preview: actual pages06/11/24 rendered for a small visual attachment.",
+  "email_pdf": {
+    "path": "/workspace/scratch/1bbf4bea68cf/output/full-website-revision4/Higherd_Website_DE_Email.pdf",
+    "pages": 27,
+    "bookmarks": 27,
+    "links": 988,
+    "bytes": 21305818,
+    "source_bytes": 31043964,
+    "source_sha256": "ccc0c4b37c0455a50463ffdff938a0e89099bcf4da01fdffa35341a7cdeee211",
+    "sha256": "d231827733986e49093c9603e8c885942da9a44b239e5440172b1613f55bb012",
+    "bookmarks_preserved": true,
+    "link_destinations_preserved": true,
+    "page_geometry_preserved": true,
+    "searchable_text_retained": true,
+    "text_extraction_note": "Extracted text is exactly identical to the final compact source on all27 pages; only raster image streams changed.",
+    "extracted_text_identical_to_source": true,
+    "page_checks": [
+      {
+        "page": 1,
+        "links": 38,
+        "text_characters": 3967,
+        "source_token_coverage": 1.0,
+        "fonts": 72,
+        "vector_drawing_objects": 3595
+      },
+      {
+        "page": 2,
+        "links": 36,
+        "text_characters": 3505,
+        "source_token_coverage": 1.0,
+        "fonts": 32,
+        "vector_drawing_objects": 3102
+      },
+      {
+        "page": 3,
+        "links": 37,
+        "text_characters": 5035,
+        "source_token_coverage": 1.0,
+        "fonts": 48,
+        "vector_drawing_objects": 4550
+      },
+      {
+        "page": 4,
+        "links": 37,
+        "text_characters": 5807,
+        "source_token_coverage": 1.0,
+        "fonts": 74,
+        "vector_drawing_objects": 5198
+      },
+      {
+        "page": 5,
+        "links": 29,
+        "text_characters": 2059,
+        "source_token_coverage": 1.0,
+        "fonts": 25,
+        "vector_drawing_objects": 1886
+      },
+      {
+        "page": 6,
+        "links": 42,
+        "text_characters": 5513,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4951
+      },
+      {
+        "page": 7,
+        "links": 42,
+        "text_characters": 5194,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4642
+      },
+      {
+        "page": 8,
+        "links": 43,
+        "text_characters": 5282,
+        "source_token_coverage": 1.0,
+        "fonts": 53,
+        "vector_drawing_objects": 4731
+      },
+      {
+        "page": 9,
+        "links": 44,
+        "text_characters": 5794,
+        "source_token_coverage": 1.0,
+        "fonts": 49,
+        "vector_drawing_objects": 5190
+      },
+      {
+        "page": 10,
+        "links": 37,
+        "text_characters": 4955,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4437
+      },
+      {
+        "page": 11,
+        "links": 38,
+        "text_characters": 5180,
+        "source_token_coverage": 1.0,
+        "fonts": 46,
+        "vector_drawing_objects": 4637
+      },
+      {
+        "page": 12,
+        "links": 38,
+        "text_characters": 4944,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4431
+      },
+      {
+        "page": 13,
+        "links": 37,
+        "text_characters": 5244,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4717
+      },
+      {
+        "page": 14,
+        "links": 38,
+        "text_characters": 5192,
+        "source_token_coverage": 1.0,
+        "fonts": 46,
+        "vector_drawing_objects": 4652
+      },
+      {
+        "page": 15,
+        "links": 38,
+        "text_characters": 5126,
+        "source_token_coverage": 1.0,
+        "fonts": 53,
+        "vector_drawing_objects": 4599
+      },
+      {
+        "page": 16,
+        "links": 38,
+        "text_characters": 5234,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4698
+      },
+      {
+        "page": 17,
+        "links": 31,
+        "text_characters": 2309,
+        "source_token_coverage": 1.0,
+        "fonts": 30,
+        "vector_drawing_objects": 2075
+      },
+      {
+        "page": 18,
+        "links": 38,
+        "text_characters": 5195,
+        "source_token_coverage": 1.0,
+        "fonts": 46,
+        "vector_drawing_objects": 4643
+      },
+      {
+        "page": 19,
+        "links": 38,
+        "text_characters": 5475,
+        "source_token_coverage": 1.0,
+        "fonts": 46,
+        "vector_drawing_objects": 4899
+      },
+      {
+        "page": 20,
+        "links": 38,
+        "text_characters": 5332,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4787
+      },
+      {
+        "page": 21,
+        "links": 38,
+        "text_characters": 5369,
+        "source_token_coverage": 1.0,
+        "fonts": 45,
+        "vector_drawing_objects": 4831
+      },
+      {
+        "page": 22,
+        "links": 30,
+        "text_characters": 2249,
+        "source_token_coverage": 1.0,
+        "fonts": 42,
+        "vector_drawing_objects": 2022
+      },
+      {
+        "page": 23,
+        "links": 41,
+        "text_characters": 7126,
+        "source_token_coverage": 1.0,
+        "fonts": 78,
+        "vector_drawing_objects": 6353
+      },
+      {
+        "page": 24,
+        "links": 43,
+        "text_characters": 7919,
+        "source_token_coverage": 1.0,
+        "fonts": 87,
+        "vector_drawing_objects": 7030
+      },
+      {
+        "page": 25,
+        "links": 29,
+        "text_characters": 1534,
+        "source_token_coverage": 1.0,
+        "fonts": 29,
+        "vector_drawing_objects": 1424
+      },
+      {
+        "page": 26,
+        "links": 25,
+        "text_characters": 1676,
+        "source_token_coverage": 1.0,
+        "fonts": 26,
+        "vector_drawing_objects": 1532
+      },
+      {
+        "page": 27,
+        "links": 25,
+        "text_characters": 1683,
+        "source_token_coverage": 1.0,
+        "fonts": 26,
+        "vector_drawing_objects": 1535
+      }
+    ]
+  },
+  "preview_pdf": {
+    "path": "/workspace/scratch/1bbf4bea68cf/output/full-website-revision4/Higherd_Visual_Loop_Preview.pdf",
+    "pages": 3,
+    "source_page_numbers": [
+      6,
+      11,
+      24
+    ],
+    "bookmarks": [
+      [
+        1,
+        "06 · Project Management",
+        1
+      ],
+      [
+        1,
+        "11 · BIM und Planmanagement",
+        2
+      ],
+      [
+        1,
+        "24 · Personal- und Matchingleistung",
+        3
+      ]
+    ],
+    "links": 123,
+    "link_policy_counts": {
+      "hosted_full_review": 106,
+      "within_preview": 11,
+      "existing_external": 3,
+      "existing_other_language_pdf": 3
+    },
+    "bytes": 1490006,
+    "maximum_attachment_bytes": 3000000,
+    "below_attachment_limit": true,
+    "geometry_matches_email_pages": true,
+    "rasterized_visual_attachment": true,
+    "render_width_pixels": 1000,
+    "searchable_text_preserved_in_preview": false,
+    "complete_email_pdf_preserves_original_text_and_vectors": true,
+    "companion_url": "https://higherd-my.sharepoint.com/personal/vitena_xhori_higherd_de/Documents/Higherd_Website_DE_Email_2026-12-01.pdf",
+    "sha256": "78fd0758214663b5826e604dcdfc76a9b427d5908c3980cc5946b5baa787fdde"
+  },
+  "qa_images": [
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/preview-page-06.png",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/preview-page-11.png",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/preview-page-24.png",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/three-page-preview.png",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/source-email-comparison.png",
+    "/workspace/scratch/1bbf4bea68cf/full-website/revision4/qa/email-review/roi-model-email-detail.png"
+  ],
+  "visual_review_required": false,
+  "limits": "The full email PDF preserves searchable text. The three-page visual attachment is rasterized. HTML calculator controls remain a static printed state in PDFs.",
+  "visual_pages_checked": [
+    6,
+    11,
+    24
+  ],
+  "visual_findings": "Inspected the three actual preview pages, original/email typography comparison and ROI detail. Page layout, complete image sequences, footer, original arrow glyphs and ROI labels render correctly. The visual attachment uses1000px page renders; the complete email copy retains exactly identical extracted text, vector content and988 source link destinations."
+}

@@ -1,0 +1,34 @@
+{
+  "revision": 4,
+  "status": "pass",
+  "desktop_pages_rendered": 54,
+  "desktop_render_source_hashes_current": true,
+  "desktop_width": 1440,
+  "mobile_width": 390,
+  "mobile_pages": [
+    "home",
+    "bim-plan-management",
+    "workforce-matching-performance",
+    "contact"
+  ],
+  "visually_reviewed": [
+    "DE/home",
+    "DE/bim-plan-management",
+    "DE/workforce-intelligence section6",
+    "DE/workforce-matching-performance ROI component",
+    "mobile/bim-plan-management",
+    "mobile/workforce-matching-performance ROI"
+  ],
+  "findings": [
+    "Named context remains with the image and purpose caption.",
+    "Landscape project views retain full proportions.",
+    "Native product views are contained; labels and controls remain intact.",
+    "Gallery captions and actions flow beneath their images.",
+    "Navigation and ROI summaries are visible and outside decorative layers.",
+    "Mobile controls fit without horizontal overflow."
+  ],
+  "images_unchanged": true,
+  "runtime_report": "interaction-audit.json",
+  "internal_link_report": "journey-link-audit.json",
+  "media_report": "image-usage-audit.json"
+}

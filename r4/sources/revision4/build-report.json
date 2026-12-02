@@ -1,0 +1,556 @@
+{
+  "revision": 4,
+  "source": "https://hgwebsite.netlify.app",
+  "request": [
+    "Show a named visual story from work context to decision, impact and the next action.",
+    "Connect each use case to business impact and its relevant offer; preserve contact context.",
+    "Make the 800% ROI model visible with source assumptions and interactive calculation.",
+    "Use each content motif once wherever possible and never more than twice per language.",
+    "Use the full existing project-image range, especially on Project Management and Project Intelligence.",
+    "Use people in operational settings for Workforce Management and relevant platform views for Workforce Intelligence.",
+    "Follow the original frontend image architecture: reality, responsibility, workflow, evidence.",
+    "Remove decorative pink/violet image overlays while preserving the original layout and brand controls."
+  ],
+  "pages": [
+    {
+      "id": "01",
+      "slug": "home",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/home.html",
+      "original_reference": "home",
+      "final_sections": 6,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "02",
+      "slug": "higherd-way",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/higherd-way.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "03",
+      "slug": "project-controls",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/project-controls.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "04",
+      "slug": "decision-workflows",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/decision-workflows.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "05",
+      "slug": "solutions",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/solutions.html",
+      "original_reference": "project-management",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "06",
+      "slug": "project-management",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/project-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "07",
+      "slug": "project-intelligence",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/project-intelligence.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "08",
+      "slug": "workforce-management",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "09",
+      "slug": "workforce-intelligence",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-intelligence.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "10",
+      "slug": "digital-construction-management",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/digital-construction-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "11",
+      "slug": "bim-plan-management",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/bim-plan-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "12",
+      "slug": "workflow-automation",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workflow-automation.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "13",
+      "slug": "connected-project-systems",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/connected-project-systems.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "14",
+      "slug": "engineering-recruiting",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/engineering-recruiting.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "15",
+      "slug": "digital-teams",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/digital-teams.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "16",
+      "slug": "talent-matching",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/talent-matching.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "17",
+      "slug": "our-work",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/our-work.html",
+      "original_reference": "our-work",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "18",
+      "slug": "signature-plan-process",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/signature-plan-process.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "19",
+      "slug": "ai-complex-projects",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/ai-complex-projects.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "20",
+      "slug": "strategic-personal-planning",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/strategic-personal-planning.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "21",
+      "slug": "matching-key-components",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/matching-key-components.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "22",
+      "slug": "business-impact",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/business-impact.html",
+      "original_reference": "business-impact",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "23",
+      "slug": "project-workflow-performance",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/project-workflow-performance.html",
+      "original_reference": "project-workflow-performance",
+      "final_sections": 9,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "24",
+      "slug": "workforce-matching-performance",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-matching-performance.html",
+      "original_reference": "workforce-matching-performance",
+      "final_sections": 9,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "25",
+      "slug": "contact",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "original_reference": "contact",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "26",
+      "slug": "privacy",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/privacy.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "legal-text-pending"
+    },
+    {
+      "id": "27",
+      "slug": "terms",
+      "language": "DE",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/terms.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "legal-text-pending"
+    },
+    {
+      "id": "01",
+      "slug": "home",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/home.html",
+      "original_reference": "home",
+      "final_sections": 6,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "02",
+      "slug": "higherd-way",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/higherd-way.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "03",
+      "slug": "project-controls",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/project-controls.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "04",
+      "slug": "decision-workflows",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/decision-workflows.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "05",
+      "slug": "solutions",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/solutions.html",
+      "original_reference": "project-management",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "06",
+      "slug": "project-management",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/project-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "07",
+      "slug": "project-intelligence",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/project-intelligence.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "08",
+      "slug": "workforce-management",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "09",
+      "slug": "workforce-intelligence",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-intelligence.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "10",
+      "slug": "digital-construction-management",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/digital-construction-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "11",
+      "slug": "bim-plan-management",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/bim-plan-management.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "12",
+      "slug": "workflow-automation",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workflow-automation.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "13",
+      "slug": "connected-project-systems",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/connected-project-systems.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "14",
+      "slug": "engineering-recruiting",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/engineering-recruiting.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "15",
+      "slug": "digital-teams",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/digital-teams.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "16",
+      "slug": "talent-matching",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/talent-matching.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "17",
+      "slug": "our-work",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/our-work.html",
+      "original_reference": "our-work",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "18",
+      "slug": "signature-plan-process",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/signature-plan-process.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "19",
+      "slug": "ai-complex-projects",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/ai-complex-projects.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "20",
+      "slug": "strategic-personal-planning",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/strategic-personal-planning.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "21",
+      "slug": "matching-key-components",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/matching-key-components.html",
+      "original_reference": "signature-plan-process",
+      "final_sections": 8,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "22",
+      "slug": "business-impact",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/business-impact.html",
+      "original_reference": "business-impact",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "23",
+      "slug": "project-workflow-performance",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/project-workflow-performance.html",
+      "original_reference": "project-workflow-performance",
+      "final_sections": 9,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "24",
+      "slug": "workforce-matching-performance",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-matching-performance.html",
+      "original_reference": "workforce-matching-performance",
+      "final_sections": 9,
+      "removed_decorations": 5,
+      "status": "prepared"
+    },
+    {
+      "id": "25",
+      "slug": "contact",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "original_reference": "contact",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "prepared"
+    },
+    {
+      "id": "26",
+      "slug": "privacy",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/privacy.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "legal-text-pending"
+    },
+    {
+      "id": "27",
+      "slug": "terms",
+      "language": "EN",
+      "html": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/terms.html",
+      "original_reference": "higherd-way",
+      "final_sections": 1,
+      "removed_decorations": 0,
+      "status": "legal-text-pending"
+    }
+  ]
+}

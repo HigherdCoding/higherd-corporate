@@ -1,0 +1,161 @@
+{
+  "templateFeatureSlotIndexing": "section5 string offsets2,4,6,8 are the four H3 feature titles; itemIndex is zero-based.",
+  "pages": {
+    "06": {
+      "section4CaseTarget": "18",
+      "section5Links": [
+        {
+          "itemIndex": 0,
+          "canonicalPageId": "10",
+          "titles": {
+            "DE": "Digitale Bauleitung · Site.OS",
+            "EN": "Digital Construction Management · Site.OS"
+          }
+        },
+        {
+          "itemIndex": 1,
+          "canonicalPageId": "11",
+          "titles": {
+            "DE": "BIM und Planmanagement",
+            "EN": "BIM & Plan Management"
+          }
+        },
+        {
+          "itemIndex": 2,
+          "canonicalPageId": "04",
+          "titles": {
+            "DE": "Prüfverantwortung klären",
+            "EN": "Agree review responsibilities"
+          }
+        },
+        {
+          "itemIndex": 3,
+          "canonicalPageId": "03",
+          "titles": {
+            "DE": "Übergabe vorbereiten",
+            "EN": "Prepare the handover"
+          }
+        }
+      ]
+    },
+    "07": {
+      "section4CaseTarget": "UC05",
+      "section5Links": [
+        {
+          "itemIndex": 0,
+          "canonicalPageId": "12",
+          "titles": {
+            "DE": "Workflow Automation",
+            "EN": "Workflow Automation"
+          }
+        },
+        {
+          "itemIndex": 1,
+          "canonicalPageId": "13",
+          "titles": {
+            "DE": "Vernetzte Projektsysteme",
+            "EN": "Connected Project Systems"
+          }
+        },
+        {
+          "itemIndex": 2,
+          "titles": {
+            "DE": "Higherd AI",
+            "EN": "Higherd AI"
+          },
+          "canonicalPageId": "19",
+          "sourceReason": "Higherd AI feature points to the canonical AI Use in Complex Projects case, per root instruction."
+        },
+        {
+          "itemIndex": 3,
+          "canonicalPageId": "04",
+          "titles": {
+            "DE": "Entscheidung nachvollziehbar halten",
+            "EN": "Keep the decision traceable"
+          }
+        }
+      ]
+    },
+    "08": {
+      "section4CaseTarget": "19",
+      "section5Links": [
+        {
+          "itemIndex": 0,
+          "canonicalPageId": "14",
+          "titles": {
+            "DE": "Engineering Recruiting und Headhunting",
+            "EN": "Engineering Recruiting & Headhunting"
+          }
+        },
+        {
+          "itemIndex": 1,
+          "canonicalPageId": "15",
+          "titles": {
+            "DE": "Digital Teams as a Service",
+            "EN": "Digital Teams as a Service"
+          }
+        },
+        {
+          "itemIndex": 2,
+          "canonicalPageId": "16",
+          "titles": {
+            "DE": "An der Aufgabe qualifizieren",
+            "EN": "Qualify against the work"
+          }
+        },
+        {
+          "itemIndex": 3,
+          "canonicalPageId": "15",
+          "titles": {
+            "DE": "Start und Übergabe klären",
+            "EN": "Agree the start and handover"
+          }
+        }
+      ]
+    },
+    "09": {
+      "section4CaseTarget": "20",
+      "section5Links": [
+        {
+          "itemIndex": 0,
+          "canonicalPageId": "24",
+          "titles": {
+            "DE": "Sechs Dimensionen betrachten",
+            "EN": "Read the six dimensions"
+          }
+        },
+        {
+          "itemIndex": 1,
+          "canonicalPageId": "20",
+          "titles": {
+            "DE": "Besetzungsoptionen vergleichen",
+            "EN": "Compare staffing options"
+          }
+        },
+        {
+          "itemIndex": 2,
+          "canonicalPageId": "16",
+          "titles": {
+            "DE": "Talent Matching Platform",
+            "EN": "Talent Matching Platform"
+          }
+        },
+        {
+          "itemIndex": 3,
+          "canonicalPageId": "24",
+          "titles": {
+            "DE": "Entwicklung nachmessen",
+            "EN": "Track the result afterward"
+          }
+        }
+      ],
+      "note": "Keep the first two items on company/team transformation and staffing options. Third H3 is the exact current offer name Talent Matching Platform."
+    }
+  },
+  "allDetailPagesSection8Target": "25",
+  "demoUrls": {
+    "UC01": "https://hi-gherd.com/pi-demo-2026-UC01/",
+    "UC05": "https://hi-gherd.com/pi-demo-2026-UC05/",
+    "UC07": "https://hi-gherd.com/wi-demo-2026-UC07/"
+  }
+}

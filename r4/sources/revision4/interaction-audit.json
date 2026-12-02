@@ -1,0 +1,3920 @@
+{
+  "generated_at": "2026-12-01T20:04:09.629790+00:00",
+  "method": "Local Chromium CLI --dump-dom on temporary copies of delivered HTML, preserving original scripts; no CDP or external websites.",
+  "chromium_binary": "/workspace/scratch/1bbf4bea68cf/corrected-website/renderer/debian-root/usr/lib/chromium/chromium-headless-shell",
+  "chromium_version": "Chromium 156.0.8078.114",
+  "source_pages": [
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/home.html",
+      "sha256": "f4e6ec5a4e8e06527d01cd550afe9b158d42c972422c0f8c44ede47a9fc4c001",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-matching-performance.html",
+      "sha256": "4ed92b27d79eb312fcb141df3d6382756f476cfc04921d3590ecdda16a395b32",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/home.html",
+      "sha256": "ccec898ee693ccac1253a023d9b841b035186fb818d7bf135dd1b634f4f6134b",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    },
+    {
+      "path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-matching-performance.html",
+      "sha256": "3eba2ac91b36636629fd29e2df38799eca0205c50abe8eb9e337c2313ec474f6",
+      "inline_script_sha256": [
+        "392878b60f69d4adaf5fcbbccc9782584513c5fa7b68e937fded0d4e6a9a2cb8"
+      ]
+    }
+  ],
+  "logic_sha256": {
+    "roi_component.py": "0d4b9aef583add532d5b231a7b7f961570102371d5f3018d5411a83b2181ba08",
+    "journey_enhancements.py": "5199513dd11134384bddf0acd1cc34050e004a7af076499877b74447f9ccae67",
+    "build_website.py": "15a0a54d14df397a75c464d5e6ba6d240cd710a2e3b036df82ea9b74a0985177"
+  },
+  "summary": {
+    "cases": 30,
+    "passed_cases": 30,
+    "assertions": 526,
+    "failed_assertions": 0,
+    "fatal_cases": 0
+  },
+  "failures": [],
+  "fatal_cases": [],
+  "results": [
+    {
+      "name": "DE-roi-1440",
+      "language": "DE",
+      "page": "workforce-matching-performance",
+      "kind": "roi",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "One canonical model on page 24",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "Annual initial cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual initial benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual initial ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Annual initial net benefit",
+          "passed": true,
+          "actual": "9,6 Mio. €",
+          "expected": "9,6 Mio. €"
+        },
+        {
+          "name": "Annual 1.2 / 12 produces 900% ROI",
+          "passed": true,
+          "actual": "900%",
+          "expected": "900%"
+        },
+        {
+          "name": "Annual changed net benefit",
+          "passed": true,
+          "actual": "10,8 Mio. €",
+          "expected": "10,8 Mio. €"
+        },
+        {
+          "name": "Three-year preset cost",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Three-year preset benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Three-year preset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Three-year preset net benefit",
+          "passed": true,
+          "actual": "160 Mio. €",
+          "expected": "160 Mio. €"
+        },
+        {
+          "name": "Three-year scope data",
+          "passed": true,
+          "actual": "3-years",
+          "expected": "3-years"
+        },
+        {
+          "name": "Three-year visible period is explicit",
+          "passed": true,
+          "actual": "WIRKUNG VOR DER ENTSCHEIDUNG PRÜFENWas braucht es für mehr als 800% ROI?Verbinden Sie Ihre Personalentscheidung mit Nutzen und vollständigen Kosten. Ändern Sie die Annahmen und vergleichen Sie den Business Case.Modellierter Business Case; keine gemessenen Kundenergebnisse.JahresmodellTransformation · 3 JahreTransformationsmodell · vollständige Programmkosten und kumulierter Nutzen über 3 Jahre, ohne Abzinsung.Gesamte TransformationskostenMio. €Alle Kosten im gewählten Umfang und Zeitraum einbeziehen.Zurechenbarer Nutzen über 3 JahreMio. €Bruttonutzen vor Abzug der eingegebenen Kosten.Netto-ROI800%Nettonutzen160 Mio. €Nutzen / Kosten9,0×Für mehr als 800% Netto-ROI braucht dieses Szenario mehr als 180 Mio. € zurechenbaren Nutzen.Netto-ROI = (zurechenbarer Nutzen − Gesamtkosten) ÷ Gesamtkosten × 100.Annahmen zurücksetzenDas Ergebnis schließt den Kreis.Entscheidung umsetzen → Wirkung messen → Annahmen aktualisieren. Vergleichen Sie die tatsächlichen Ergebnisse mit diesem Modell, bevor Sie die nächste Entscheidung treffen.Quellen: Higherd, SHRM Commercial Evidence, 2. Nov. 2026, S. 4 (Jahresmodell); Higherd Market Research, 1. Nov. 2026, S. 6 (3-Jahres-Modell).",
+          "expected": "3 years / 3 Jahre"
+        },
+        {
+          "name": "Zero cost raises accessible invalid state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "Zero cost shows error",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Zero cost error has explanation",
+          "passed": true,
+          "actual": "Geben Sie Kosten größer als 0 und einen Nutzen ab 0 ein. Beide Werte müssen endliche Zahlen sein.",
+          "expected": "Nonempty localized explanation"
+        },
+        {
+          "name": "Zero cost clears roi",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears net",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears ratio",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Reset preserves selected three-year preset",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Reset restores benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Reset restores 800%",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Reset clears error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Changed denominator recalculates ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Changed denominator updates target benefit",
+          "passed": true,
+          "actual": "Für mehr als 800% Netto-ROI braucht dieses Szenario mehr als 21,6 Mio. € zurechenbaren Nutzen.",
+          "expected": "21,6"
+        },
+        {
+          "name": "Zero benefit is a valid negative ROI",
+          "passed": true,
+          "actual": "-100%",
+          "expected": "-100%"
+        },
+        {
+          "name": "Zero benefit is not an input error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Annual reset cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual reset benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual reset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Evidence classification is modelled",
+          "passed": true,
+          "actual": "modelled-scenario",
+          "expected": "modelled-scenario"
+        },
+        {
+          "name": "ROI panel remains within viewport",
+          "passed": true,
+          "actual": {
+            "left": 104.5,
+            "right": 1320.5,
+            "viewport": 1440
+          },
+          "expected": "No horizontal clipping"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "4ed92b27d79eb312fcb141df3d6382756f476cfc04921d3590ecdda16a395b32",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-matching-performance.html",
+      "query": {}
+    },
+    {
+      "name": "DE-roi-390",
+      "language": "DE",
+      "page": "workforce-matching-performance",
+      "kind": "roi",
+      "width": 390,
+      "tests": [
+        {
+          "name": "One canonical model on page 24",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "Annual initial cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual initial benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual initial ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Annual initial net benefit",
+          "passed": true,
+          "actual": "9,6 Mio. €",
+          "expected": "9,6 Mio. €"
+        },
+        {
+          "name": "Annual 1.2 / 12 produces 900% ROI",
+          "passed": true,
+          "actual": "900%",
+          "expected": "900%"
+        },
+        {
+          "name": "Annual changed net benefit",
+          "passed": true,
+          "actual": "10,8 Mio. €",
+          "expected": "10,8 Mio. €"
+        },
+        {
+          "name": "Three-year preset cost",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Three-year preset benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Three-year preset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Three-year preset net benefit",
+          "passed": true,
+          "actual": "160 Mio. €",
+          "expected": "160 Mio. €"
+        },
+        {
+          "name": "Three-year scope data",
+          "passed": true,
+          "actual": "3-years",
+          "expected": "3-years"
+        },
+        {
+          "name": "Three-year visible period is explicit",
+          "passed": true,
+          "actual": "WIRKUNG VOR DER ENTSCHEIDUNG PRÜFENWas braucht es für mehr als 800% ROI?Verbinden Sie Ihre Personalentscheidung mit Nutzen und vollständigen Kosten. Ändern Sie die Annahmen und vergleichen Sie den Business Case.Modellierter Business Case; keine gemessenen Kundenergebnisse.JahresmodellTransformation · 3 JahreTransformationsmodell · vollständige Programmkosten und kumulierter Nutzen über 3 Jahre, ohne Abzinsung.Gesamte TransformationskostenMio. €Alle Kosten im gewählten Umfang und Zeitraum einbeziehen.Zurechenbarer Nutzen über 3 JahreMio. €Bruttonutzen vor Abzug der eingegebenen Kosten.Netto-ROI800%Nettonutzen160 Mio. €Nutzen / Kosten9,0×Für mehr als 800% Netto-ROI braucht dieses Szenario mehr als 180 Mio. € zurechenbaren Nutzen.Netto-ROI = (zurechenbarer Nutzen − Gesamtkosten) ÷ Gesamtkosten × 100.Annahmen zurücksetzenDas Ergebnis schließt den Kreis.Entscheidung umsetzen → Wirkung messen → Annahmen aktualisieren. Vergleichen Sie die tatsächlichen Ergebnisse mit diesem Modell, bevor Sie die nächste Entscheidung treffen.Quellen: Higherd, SHRM Commercial Evidence, 2. Nov. 2026, S. 4 (Jahresmodell); Higherd Market Research, 1. Nov. 2026, S. 6 (3-Jahres-Modell).",
+          "expected": "3 years / 3 Jahre"
+        },
+        {
+          "name": "Zero cost raises accessible invalid state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "Zero cost shows error",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Zero cost error has explanation",
+          "passed": true,
+          "actual": "Geben Sie Kosten größer als 0 und einen Nutzen ab 0 ein. Beide Werte müssen endliche Zahlen sein.",
+          "expected": "Nonempty localized explanation"
+        },
+        {
+          "name": "Zero cost clears roi",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears net",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears ratio",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Reset preserves selected three-year preset",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Reset restores benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Reset restores 800%",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Reset clears error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Changed denominator recalculates ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Changed denominator updates target benefit",
+          "passed": true,
+          "actual": "Für mehr als 800% Netto-ROI braucht dieses Szenario mehr als 21,6 Mio. € zurechenbaren Nutzen.",
+          "expected": "21,6"
+        },
+        {
+          "name": "Zero benefit is a valid negative ROI",
+          "passed": true,
+          "actual": "-100%",
+          "expected": "-100%"
+        },
+        {
+          "name": "Zero benefit is not an input error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Annual reset cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual reset benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual reset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Evidence classification is modelled",
+          "passed": true,
+          "actual": "modelled-scenario",
+          "expected": "modelled-scenario"
+        },
+        {
+          "name": "ROI panel remains within viewport",
+          "passed": true,
+          "actual": {
+            "left": 16,
+            "right": 359,
+            "viewport": 390
+          },
+          "expected": "No horizontal clipping"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "4ed92b27d79eb312fcb141df3d6382756f476cfc04921d3590ecdda16a395b32",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/workforce-matching-performance.html",
+      "query": {}
+    },
+    {
+      "name": "DE-home-tabs",
+      "language": "DE",
+      "page": "home",
+      "kind": "home",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "home-product-preview has a clear linked action",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "home-preview-1 image follows selected view",
+          "passed": true,
+          "actual": "../assets/dc25a9201df62b60.jpg",
+          "expected": "../assets/dc25a9201df62b60.jpg"
+        },
+        {
+          "name": "home-preview-1 source asset identity",
+          "passed": true,
+          "actual": "model",
+          "expected": "model"
+        },
+        {
+          "name": "home-preview-1 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/43d6c4d8da4a6b21.png",
+            "after": "../assets/dc25a9201df62b60.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-1 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-1 alt text updates",
+          "passed": true,
+          "actual": "Projektmodell und angebundene Systeme",
+          "expected": "Projektmodell und angebundene Systeme"
+        },
+        {
+          "name": "home-preview-1 evidence caption updates",
+          "passed": true,
+          "actual": "Beispielansicht; simulierte Daten",
+          "expected": "Beispielansicht; simulierte Daten"
+        },
+        {
+          "name": "home-preview-1 purpose updates",
+          "passed": true,
+          "actual": "Das Bauteil im Modell verorten und Zuständigkeit klären.",
+          "expected": "Das Bauteil im Modell verorten und Zuständigkeit klären."
+        },
+        {
+          "name": "home-preview-1 destination updates",
+          "passed": true,
+          "actual": "connected-project-systems.html",
+          "expected": "connected-project-systems.html"
+        },
+        {
+          "name": "home-preview-1 CTA text updates",
+          "passed": true,
+          "actual": "Vernetzte Projektsysteme →",
+          "expected": "Vernetzte Projektsysteme →"
+        },
+        {
+          "name": "home-preview-1 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-1 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-1 panel label updates",
+          "passed": true,
+          "actual": "home-preview-1",
+          "expected": "home-preview-1"
+        },
+        {
+          "name": "home-preview-2 image follows selected view",
+          "passed": true,
+          "actual": "../assets/492a8d4a0e24e6f1.jpg",
+          "expected": "../assets/492a8d4a0e24e6f1.jpg"
+        },
+        {
+          "name": "home-preview-2 source asset identity",
+          "passed": true,
+          "actual": "drawing",
+          "expected": "drawing"
+        },
+        {
+          "name": "home-preview-2 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/dc25a9201df62b60.jpg",
+            "after": "../assets/492a8d4a0e24e6f1.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-2 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-2 alt text updates",
+          "passed": true,
+          "actual": "Planprüfung mit Kommentaren",
+          "expected": "Planprüfung mit Kommentaren"
+        },
+        {
+          "name": "home-preview-2 evidence caption updates",
+          "passed": true,
+          "actual": "Beispielansicht; simulierte Daten",
+          "expected": "Beispielansicht; simulierte Daten"
+        },
+        {
+          "name": "home-preview-2 purpose updates",
+          "passed": true,
+          "actual": "Den zugehörigen Plan prüfen; den Kommentar am richtigen Stand halten.",
+          "expected": "Den zugehörigen Plan prüfen; den Kommentar am richtigen Stand halten."
+        },
+        {
+          "name": "home-preview-2 destination updates",
+          "passed": true,
+          "actual": "workflow-automation.html",
+          "expected": "workflow-automation.html"
+        },
+        {
+          "name": "home-preview-2 CTA text updates",
+          "passed": true,
+          "actual": "Workflow Automation →",
+          "expected": "Workflow Automation →"
+        },
+        {
+          "name": "home-preview-2 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-2 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-2 panel label updates",
+          "passed": true,
+          "actual": "home-preview-2",
+          "expected": "home-preview-2"
+        },
+        {
+          "name": "home-preview-3 image follows selected view",
+          "passed": true,
+          "actual": "../assets/1d0758b6bebe9456.jpg",
+          "expected": "../assets/1d0758b6bebe9456.jpg"
+        },
+        {
+          "name": "home-preview-3 source asset identity",
+          "passed": true,
+          "actual": "task",
+          "expected": "task"
+        },
+        {
+          "name": "home-preview-3 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/492a8d4a0e24e6f1.jpg",
+            "after": "../assets/1d0758b6bebe9456.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-3 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-3 alt text updates",
+          "passed": true,
+          "actual": "Teamaufgaben und Zuständigkeiten",
+          "expected": "Teamaufgaben und Zuständigkeiten"
+        },
+        {
+          "name": "home-preview-3 evidence caption updates",
+          "passed": true,
+          "actual": "Beispielansicht; simulierte Daten",
+          "expected": "Beispielansicht; simulierte Daten"
+        },
+        {
+          "name": "home-preview-3 purpose updates",
+          "passed": true,
+          "actual": "Die offene Aufgabe einer verantwortlichen Person zuordnen und den nächsten Schritt verfolgen.",
+          "expected": "Die offene Aufgabe einer verantwortlichen Person zuordnen und den nächsten Schritt verfolgen."
+        },
+        {
+          "name": "home-preview-3 destination updates",
+          "passed": true,
+          "actual": "project-workflow-performance.html",
+          "expected": "project-workflow-performance.html"
+        },
+        {
+          "name": "home-preview-3 CTA text updates",
+          "passed": true,
+          "actual": "Projekt- und Workflowleistung →",
+          "expected": "Projekt- und Workflowleistung →"
+        },
+        {
+          "name": "home-preview-3 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-3 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-3 panel label updates",
+          "passed": true,
+          "actual": "home-preview-3",
+          "expected": "home-preview-3"
+        },
+        {
+          "name": "home-preview-0 image follows selected view",
+          "passed": true,
+          "actual": "../assets/43d6c4d8da4a6b21.png",
+          "expected": "../assets/43d6c4d8da4a6b21.png"
+        },
+        {
+          "name": "home-preview-0 source asset identity",
+          "passed": true,
+          "actual": "portal",
+          "expected": "portal"
+        },
+        {
+          "name": "home-preview-0 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/1d0758b6bebe9456.jpg",
+            "after": "../assets/43d6c4d8da4a6b21.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-0 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1672
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-0 alt text updates",
+          "passed": true,
+          "actual": "Frankenschnellweg · illustratives Portalkonzept",
+          "expected": "Frankenschnellweg · illustratives Portalkonzept"
+        },
+        {
+          "name": "home-preview-0 evidence caption updates",
+          "passed": true,
+          "actual": "Illustratives Projektkonzept",
+          "expected": "Illustratives Projektkonzept"
+        },
+        {
+          "name": "home-preview-0 purpose updates",
+          "passed": true,
+          "actual": "Projekt und betroffenen Abschnitt verstehen.",
+          "expected": "Projekt und betroffenen Abschnitt verstehen."
+        },
+        {
+          "name": "home-preview-0 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "home-preview-0 CTA text updates",
+          "passed": true,
+          "actual": "Project Intelligence →",
+          "expected": "Project Intelligence →"
+        },
+        {
+          "name": "home-preview-0 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-0 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-0 panel label updates",
+          "passed": true,
+          "actual": "home-preview-0",
+          "expected": "home-preview-0"
+        },
+        {
+          "name": "home-product-preview keyboard right advances focus",
+          "passed": true,
+          "actual": "home-preview-1",
+          "expected": "home-preview-1"
+        },
+        {
+          "name": "home-product-preview keyboard right selects",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-product-preview keyboard End selects final",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-product-preview keyboard Home selects first",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams has a clear linked action",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "tab-01-streams-1 image follows selected view",
+          "passed": true,
+          "actual": "../assets/4c1c85504acb6cc0.jpg",
+          "expected": "../assets/4c1c85504acb6cc0.jpg"
+        },
+        {
+          "name": "tab-01-streams-1 source asset identity",
+          "passed": true,
+          "actual": "overview",
+          "expected": "overview"
+        },
+        {
+          "name": "tab-01-streams-1 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/d5bf4f94a3959f19.png",
+            "after": "../assets/4c1c85504acb6cc0.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-1 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-1 alt text updates",
+          "passed": true,
+          "actual": "Projektübersicht mit offenen Aufgaben",
+          "expected": "Projektübersicht mit offenen Aufgaben"
+        },
+        {
+          "name": "tab-01-streams-1 evidence caption updates",
+          "passed": true,
+          "actual": "Beispielansicht; simulierte Daten",
+          "expected": "Beispielansicht; simulierte Daten"
+        },
+        {
+          "name": "tab-01-streams-1 purpose updates",
+          "passed": true,
+          "actual": "Projektinformationen mit Prüfung, Zuständigkeit und nächster Aufgabe verbinden.",
+          "expected": "Projektinformationen mit Prüfung, Zuständigkeit und nächster Aufgabe verbinden."
+        },
+        {
+          "name": "tab-01-streams-1 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-1 CTA text updates",
+          "passed": true,
+          "actual": "Project Intelligence entdecken",
+          "expected": "Project Intelligence entdecken"
+        },
+        {
+          "name": "tab-01-streams-1 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-1 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-1 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Project Intelligence entdecken",
+          "expected": "Project Intelligence entdecken"
+        },
+        {
+          "name": "tab-01-streams-1 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-1 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-1 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-1",
+          "expected": "tab-01-streams-1"
+        },
+        {
+          "name": "tab-01-streams-2 image follows selected view",
+          "passed": true,
+          "actual": "../assets/59eb0c66027f801c.png",
+          "expected": "../assets/59eb0c66027f801c.png"
+        },
+        {
+          "name": "tab-01-streams-2 source asset identity",
+          "passed": true,
+          "actual": "people_substation_day_review",
+          "expected": "people_substation_day_review"
+        },
+        {
+          "name": "tab-01-streams-2 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/4c1c85504acb6cc0.jpg",
+            "after": "../assets/59eb0c66027f801c.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-2 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 941
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-2 alt text updates",
+          "passed": true,
+          "actual": "Drei Fachkräfte in Schutzkleidung prüfen einen Plan in einer Umspannanlage.",
+          "expected": "Drei Fachkräfte in Schutzkleidung prüfen einen Plan in einer Umspannanlage."
+        },
+        {
+          "name": "tab-01-streams-2 evidence caption updates",
+          "passed": true,
+          "actual": "Illustrative Szene",
+          "expected": "Illustrative Szene"
+        },
+        {
+          "name": "tab-01-streams-2 purpose updates",
+          "passed": true,
+          "actual": "Aus der konkreten Arbeit ein Mandat machen; die passenden Menschen einbinden.",
+          "expected": "Aus der konkreten Arbeit ein Mandat machen; die passenden Menschen einbinden."
+        },
+        {
+          "name": "tab-01-streams-2 destination updates",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "tab-01-streams-2 CTA text updates",
+          "passed": true,
+          "actual": "Workforce Management entdecken",
+          "expected": "Workforce Management entdecken"
+        },
+        {
+          "name": "tab-01-streams-2 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-2 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "tab-01-streams-2 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Workforce Management entdecken",
+          "expected": "Workforce Management entdecken"
+        },
+        {
+          "name": "tab-01-streams-2 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-2 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-2 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-2",
+          "expected": "tab-01-streams-2"
+        },
+        {
+          "name": "tab-01-streams-3 image follows selected view",
+          "passed": true,
+          "actual": "../assets/d5bf4f94a3959f19.png",
+          "expected": "../assets/d5bf4f94a3959f19.png"
+        },
+        {
+          "name": "tab-01-streams-3 source asset identity",
+          "passed": true,
+          "actual": "wi_enterprise_overview",
+          "expected": "wi_enterprise_overview"
+        },
+        {
+          "name": "tab-01-streams-3 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/59eb0c66027f801c.png",
+            "after": "../assets/d5bf4f94a3959f19.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-3 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1920
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-3 alt text updates",
+          "passed": true,
+          "actual": "Unternehmensübersicht zu Workforce und Transformation. Originale Higherd-Produktansicht mit illustrativen Demodaten.",
+          "expected": "Unternehmensübersicht zu Workforce und Transformation. Originale Higherd-Produktansicht mit illustrativen Demodaten."
+        },
+        {
+          "name": "tab-01-streams-3 evidence caption updates",
+          "passed": true,
+          "actual": "Beispielansicht; simulierte Daten",
+          "expected": "Beispielansicht; simulierte Daten"
+        },
+        {
+          "name": "tab-01-streams-3 purpose updates",
+          "passed": true,
+          "actual": "Unternehmensziel, Fähigkeiten und Kapazität vergleichen; Wirkung nach der Entscheidung prüfen.",
+          "expected": "Unternehmensziel, Fähigkeiten und Kapazität vergleichen; Wirkung nach der Entscheidung prüfen."
+        },
+        {
+          "name": "tab-01-streams-3 destination updates",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-3 CTA text updates",
+          "passed": true,
+          "actual": "Workforce Intelligence entdecken",
+          "expected": "Workforce Intelligence entdecken"
+        },
+        {
+          "name": "tab-01-streams-3 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-3 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-3 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Workforce Intelligence entdecken",
+          "expected": "Workforce Intelligence entdecken"
+        },
+        {
+          "name": "tab-01-streams-3 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-3 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-3 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-3",
+          "expected": "tab-01-streams-3"
+        },
+        {
+          "name": "tab-01-streams-0 image follows selected view",
+          "passed": true,
+          "actual": "../assets/bab8c0ccebd1f3f1.jpg",
+          "expected": "../assets/bab8c0ccebd1f3f1.jpg"
+        },
+        {
+          "name": "tab-01-streams-0 source asset identity",
+          "passed": true,
+          "actual": "gateway_canopy_photo_mid",
+          "expected": "gateway_canopy_photo_mid"
+        },
+        {
+          "name": "tab-01-streams-0 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/d5bf4f94a3959f19.png",
+            "after": "../assets/bab8c0ccebd1f3f1.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-0 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1480
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-0 alt text updates",
+          "passed": true,
+          "actual": "Gateway Gardens · Dachmontage",
+          "expected": "Gateway Gardens · Dachmontage"
+        },
+        {
+          "name": "tab-01-streams-0 evidence caption updates",
+          "passed": true,
+          "actual": "Gateway Gardens · Dachmontage; Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026",
+          "expected": "Gateway Gardens · Dachmontage; Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026"
+        },
+        {
+          "name": "tab-01-streams-0 purpose updates",
+          "passed": true,
+          "actual": "Arbeit und Bauabschnitt koordinieren; zur passenden Projektentscheidung wechseln.",
+          "expected": "Arbeit und Bauabschnitt koordinieren; zur passenden Projektentscheidung wechseln."
+        },
+        {
+          "name": "tab-01-streams-0 destination updates",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "tab-01-streams-0 CTA text updates",
+          "passed": true,
+          "actual": "Project Management entdecken",
+          "expected": "Project Management entdecken"
+        },
+        {
+          "name": "tab-01-streams-0 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-0 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "tab-01-streams-0 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Project Management entdecken",
+          "expected": "Project Management entdecken"
+        },
+        {
+          "name": "tab-01-streams-0 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-0 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-0 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-0",
+          "expected": "tab-01-streams-0"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard right advances focus",
+          "passed": true,
+          "actual": "tab-01-streams-1",
+          "expected": "tab-01-streams-1"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard right selects",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard End selects final",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard Home selects first",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "f4e6ec5a4e8e06527d01cd550afe9b158d42c972422c0f8c44ede47a9fc4c001",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/home.html",
+      "query": {}
+    },
+    {
+      "name": "DE-contact-18",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-management",
+          "expected": "project-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Unterschriften- und Planlaufmanagement",
+          "expected": "Unterschriften- und Planlaufmanagement"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Unterschriften- und Planlaufmanagement",
+          "expected": "Unterschriften- und Planlaufmanagement"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "project-management",
+        "case": "18",
+        "from": "06"
+      }
+    },
+    {
+      "name": "DE-contact-19",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-intelligence",
+          "expected": "project-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "KI in komplexen Projekten",
+          "expected": "KI in komplexen Projekten"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: KI in komplexen Projekten",
+          "expected": "KI in komplexen Projekten"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "project-intelligence",
+        "case": "19",
+        "from": "07"
+      }
+    },
+    {
+      "name": "DE-contact-20",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-management",
+          "expected": "workforce-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Strategische Personalplanung",
+          "expected": "Strategische Personalplanung"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Strategische Personalplanung",
+          "expected": "Strategische Personalplanung"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-management",
+        "case": "20",
+        "from": "08"
+      }
+    },
+    {
+      "name": "DE-contact-21",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "09"
+      }
+    },
+    {
+      "name": "DE-contact-scenario",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Illustrativer Workforce Business Case · Nutzen und Kosten prüfen",
+          "expected": "Illustrativer Workforce Business Case · Nutzen und Kosten prüfen"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Illustrativer Workforce Business Case · Nutzen und Kosten prüfen",
+          "expected": "Illustrativer Workforce Business Case · Nutzen und Kosten prüfen"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-matching-performance.html",
+          "expected": "workforce-matching-performance.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "20",
+        "from": "24",
+        "scenario": "commercial_800"
+      }
+    },
+    {
+      "name": "DE-contact-unknown",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "unknown",
+        "case": "99",
+        "from": "https://example.invalid/untrusted",
+        "scenario": "unapproved"
+      }
+    },
+    {
+      "name": "DE-contact-prototype-constructor",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "constructor",
+        "case": "constructor",
+        "from": "constructor",
+        "scenario": "constructor"
+      }
+    },
+    {
+      "name": "DE-contact-prototype-__proto__",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "__proto__",
+        "case": "__proto__",
+        "from": "__proto__",
+        "scenario": "__proto__"
+      }
+    },
+    {
+      "name": "DE-contact-prototype-toString",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "toString",
+        "case": "toString",
+        "from": "toString",
+        "scenario": "toString"
+      }
+    },
+    {
+      "name": "DE-contact-return-fallback",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "matching-key-components.html",
+          "expected": "matching-key-components.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "https://example.invalid/untrusted",
+        "scenario": "unapproved"
+      }
+    },
+    {
+      "name": "DE-contact-return-prototype",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "matching-key-components.html",
+          "expected": "matching-key-components.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "constructor"
+      }
+    },
+    {
+      "name": "DE-contact-preserve-edits",
+      "language": "DE",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-management",
+          "expected": "project-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Existing edited enquiry",
+          "expected": "Existing edited enquiry"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Ihr Gespräch startet bei: Illustrativer Workforce Business Case · Nutzen und Kosten prüfen",
+          "expected": "Illustrativer Workforce Business Case · Nutzen und Kosten prüfen"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-matching-performance.html",
+          "expected": "workforce-matching-performance.html"
+        },
+        {
+          "name": "Edited interest remains after initialization",
+          "passed": true,
+          "actual": "project-intelligence",
+          "expected": "project-intelligence"
+        },
+        {
+          "name": "Edited subject remains after initialization",
+          "passed": true,
+          "actual": "User edited project scope — retain this",
+          "expected": "User edited project scope — retain this"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "601f7bbd5b35478ce2132d7bf12df01ab9ba4785eaf390fd5a636c6344c56ea8",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/DE/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "20",
+        "from": "24",
+        "scenario": "commercial_800"
+      }
+    },
+    {
+      "name": "EN-roi-1440",
+      "language": "EN",
+      "page": "workforce-matching-performance",
+      "kind": "roi",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "One canonical model on page 24",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "Annual initial cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual initial benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual initial ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Annual initial net benefit",
+          "passed": true,
+          "actual": "€9.6M",
+          "expected": "€9.6M"
+        },
+        {
+          "name": "Annual 1.2 / 12 produces 900% ROI",
+          "passed": true,
+          "actual": "900%",
+          "expected": "900%"
+        },
+        {
+          "name": "Annual changed net benefit",
+          "passed": true,
+          "actual": "€10.8M",
+          "expected": "€10.8M"
+        },
+        {
+          "name": "Three-year preset cost",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Three-year preset benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Three-year preset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Three-year preset net benefit",
+          "passed": true,
+          "actual": "€160M",
+          "expected": "€160M"
+        },
+        {
+          "name": "Three-year scope data",
+          "passed": true,
+          "actual": "3-years",
+          "expected": "3-years"
+        },
+        {
+          "name": "Three-year visible period is explicit",
+          "passed": true,
+          "actual": "TEST THE IMPACT BEFORE THE DECISIONWhat would it take to exceed 800% ROI?Connect the workforce decision to benefits and full costs. Change the assumptions and compare the business case.Modelled business case; not measured customer results.Annual modelTransformation · 3 yearsTransformation model · full programme costs and cumulative benefits over 3 years, without discounting.Total transformation costs€MInclude all costs within the selected scope and period.Attributable benefit over 3 years€MGross benefit before deducting the entered costs.Net ROI800%Net benefit€160MBenefit / cost9.0×To exceed 800% net ROI, this scenario needs more than €180M in attributable benefits.Net ROI = (attributable benefit − total cost) ÷ total cost × 100.Reset assumptionsThe outcome completes the loop.Implement the decision → measure the impact → update the assumptions. Compare the observed results with this model before making the next decision.Sources: Higherd, SHRM Commercial Evidence, 2 Nov 2026, p. 4 (annual model); Higherd Market Research, 1 Nov 2026, p. 6 (3-year model).",
+          "expected": "3 years / 3 Jahre"
+        },
+        {
+          "name": "Zero cost raises accessible invalid state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "Zero cost shows error",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Zero cost error has explanation",
+          "passed": true,
+          "actual": "Enter costs above 0 and benefits of 0 or more. Both values must be finite numbers.",
+          "expected": "Nonempty localized explanation"
+        },
+        {
+          "name": "Zero cost clears roi",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears net",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears ratio",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Reset preserves selected three-year preset",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Reset restores benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Reset restores 800%",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Reset clears error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Changed denominator recalculates ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Changed denominator updates target benefit",
+          "passed": true,
+          "actual": "To exceed 800% net ROI, this scenario needs more than €21.6M in attributable benefits.",
+          "expected": "21.6"
+        },
+        {
+          "name": "Zero benefit is a valid negative ROI",
+          "passed": true,
+          "actual": "-100%",
+          "expected": "-100%"
+        },
+        {
+          "name": "Zero benefit is not an input error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Annual reset cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual reset benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual reset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Evidence classification is modelled",
+          "passed": true,
+          "actual": "modelled-scenario",
+          "expected": "modelled-scenario"
+        },
+        {
+          "name": "ROI panel remains within viewport",
+          "passed": true,
+          "actual": {
+            "left": 104.5,
+            "right": 1320.5,
+            "viewport": 1440
+          },
+          "expected": "No horizontal clipping"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "3eba2ac91b36636629fd29e2df38799eca0205c50abe8eb9e337c2313ec474f6",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-matching-performance.html",
+      "query": {}
+    },
+    {
+      "name": "EN-roi-390",
+      "language": "EN",
+      "page": "workforce-matching-performance",
+      "kind": "roi",
+      "width": 390,
+      "tests": [
+        {
+          "name": "One canonical model on page 24",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "Annual initial cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual initial benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual initial ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Annual initial net benefit",
+          "passed": true,
+          "actual": "€9.6M",
+          "expected": "€9.6M"
+        },
+        {
+          "name": "Annual 1.2 / 12 produces 900% ROI",
+          "passed": true,
+          "actual": "900%",
+          "expected": "900%"
+        },
+        {
+          "name": "Annual changed net benefit",
+          "passed": true,
+          "actual": "€10.8M",
+          "expected": "€10.8M"
+        },
+        {
+          "name": "Three-year preset cost",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Three-year preset benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Three-year preset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Three-year preset net benefit",
+          "passed": true,
+          "actual": "€160M",
+          "expected": "€160M"
+        },
+        {
+          "name": "Three-year scope data",
+          "passed": true,
+          "actual": "3-years",
+          "expected": "3-years"
+        },
+        {
+          "name": "Three-year visible period is explicit",
+          "passed": true,
+          "actual": "TEST THE IMPACT BEFORE THE DECISIONWhat would it take to exceed 800% ROI?Connect the workforce decision to benefits and full costs. Change the assumptions and compare the business case.Modelled business case; not measured customer results.Annual modelTransformation · 3 yearsTransformation model · full programme costs and cumulative benefits over 3 years, without discounting.Total transformation costs€MInclude all costs within the selected scope and period.Attributable benefit over 3 years€MGross benefit before deducting the entered costs.Net ROI800%Net benefit€160MBenefit / cost9.0×To exceed 800% net ROI, this scenario needs more than €180M in attributable benefits.Net ROI = (attributable benefit − total cost) ÷ total cost × 100.Reset assumptionsThe outcome completes the loop.Implement the decision → measure the impact → update the assumptions. Compare the observed results with this model before making the next decision.Sources: Higherd, SHRM Commercial Evidence, 2 Nov 2026, p. 4 (annual model); Higherd Market Research, 1 Nov 2026, p. 6 (3-year model).",
+          "expected": "3 years / 3 Jahre"
+        },
+        {
+          "name": "Zero cost raises accessible invalid state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "Zero cost shows error",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Zero cost error has explanation",
+          "passed": true,
+          "actual": "Enter costs above 0 and benefits of 0 or more. Both values must be finite numbers.",
+          "expected": "Nonempty localized explanation"
+        },
+        {
+          "name": "Zero cost clears roi",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears net",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Zero cost clears ratio",
+          "passed": true,
+          "actual": "—",
+          "expected": "—"
+        },
+        {
+          "name": "Reset preserves selected three-year preset",
+          "passed": true,
+          "actual": "20",
+          "expected": "20"
+        },
+        {
+          "name": "Reset restores benefit",
+          "passed": true,
+          "actual": "180",
+          "expected": "180"
+        },
+        {
+          "name": "Reset restores 800%",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Reset clears error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Changed denominator recalculates ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Changed denominator updates target benefit",
+          "passed": true,
+          "actual": "To exceed 800% net ROI, this scenario needs more than €21.6M in attributable benefits.",
+          "expected": "21.6"
+        },
+        {
+          "name": "Zero benefit is a valid negative ROI",
+          "passed": true,
+          "actual": "-100%",
+          "expected": "-100%"
+        },
+        {
+          "name": "Zero benefit is not an input error",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Annual reset cost",
+          "passed": true,
+          "actual": "1.2",
+          "expected": "1.2"
+        },
+        {
+          "name": "Annual reset benefit",
+          "passed": true,
+          "actual": "10.8",
+          "expected": "10.8"
+        },
+        {
+          "name": "Annual reset ROI",
+          "passed": true,
+          "actual": "800%",
+          "expected": "800%"
+        },
+        {
+          "name": "Evidence classification is modelled",
+          "passed": true,
+          "actual": "modelled-scenario",
+          "expected": "modelled-scenario"
+        },
+        {
+          "name": "ROI panel remains within viewport",
+          "passed": true,
+          "actual": {
+            "left": 16,
+            "right": 359,
+            "viewport": 390
+          },
+          "expected": "No horizontal clipping"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "3eba2ac91b36636629fd29e2df38799eca0205c50abe8eb9e337c2313ec474f6",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/workforce-matching-performance.html",
+      "query": {}
+    },
+    {
+      "name": "EN-home-tabs",
+      "language": "EN",
+      "page": "home",
+      "kind": "home",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "home-product-preview has a clear linked action",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "home-preview-1 image follows selected view",
+          "passed": true,
+          "actual": "../assets/dc25a9201df62b60.jpg",
+          "expected": "../assets/dc25a9201df62b60.jpg"
+        },
+        {
+          "name": "home-preview-1 source asset identity",
+          "passed": true,
+          "actual": "model",
+          "expected": "model"
+        },
+        {
+          "name": "home-preview-1 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/43d6c4d8da4a6b21.png",
+            "after": "../assets/dc25a9201df62b60.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-1 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-1 alt text updates",
+          "passed": true,
+          "actual": "Project model and connected systems",
+          "expected": "Project model and connected systems"
+        },
+        {
+          "name": "home-preview-1 evidence caption updates",
+          "passed": true,
+          "actual": "Example view; simulated data",
+          "expected": "Example view; simulated data"
+        },
+        {
+          "name": "home-preview-1 purpose updates",
+          "passed": true,
+          "actual": "Locate the component in the model and agree responsibility.",
+          "expected": "Locate the component in the model and agree responsibility."
+        },
+        {
+          "name": "home-preview-1 destination updates",
+          "passed": true,
+          "actual": "connected-project-systems.html",
+          "expected": "connected-project-systems.html"
+        },
+        {
+          "name": "home-preview-1 CTA text updates",
+          "passed": true,
+          "actual": "Connected Project Systems →",
+          "expected": "Connected Project Systems →"
+        },
+        {
+          "name": "home-preview-1 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-1 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-1 panel label updates",
+          "passed": true,
+          "actual": "home-preview-1",
+          "expected": "home-preview-1"
+        },
+        {
+          "name": "home-preview-2 image follows selected view",
+          "passed": true,
+          "actual": "../assets/492a8d4a0e24e6f1.jpg",
+          "expected": "../assets/492a8d4a0e24e6f1.jpg"
+        },
+        {
+          "name": "home-preview-2 source asset identity",
+          "passed": true,
+          "actual": "drawing",
+          "expected": "drawing"
+        },
+        {
+          "name": "home-preview-2 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/dc25a9201df62b60.jpg",
+            "after": "../assets/492a8d4a0e24e6f1.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-2 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-2 alt text updates",
+          "passed": true,
+          "actual": "Drawing review with comments",
+          "expected": "Drawing review with comments"
+        },
+        {
+          "name": "home-preview-2 evidence caption updates",
+          "passed": true,
+          "actual": "Example view; simulated data",
+          "expected": "Example view; simulated data"
+        },
+        {
+          "name": "home-preview-2 purpose updates",
+          "passed": true,
+          "actual": "Review the related drawing; keep the comment with the correct revision.",
+          "expected": "Review the related drawing; keep the comment with the correct revision."
+        },
+        {
+          "name": "home-preview-2 destination updates",
+          "passed": true,
+          "actual": "workflow-automation.html",
+          "expected": "workflow-automation.html"
+        },
+        {
+          "name": "home-preview-2 CTA text updates",
+          "passed": true,
+          "actual": "Workflow Automation →",
+          "expected": "Workflow Automation →"
+        },
+        {
+          "name": "home-preview-2 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-2 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-2 panel label updates",
+          "passed": true,
+          "actual": "home-preview-2",
+          "expected": "home-preview-2"
+        },
+        {
+          "name": "home-preview-3 image follows selected view",
+          "passed": true,
+          "actual": "../assets/1d0758b6bebe9456.jpg",
+          "expected": "../assets/1d0758b6bebe9456.jpg"
+        },
+        {
+          "name": "home-preview-3 source asset identity",
+          "passed": true,
+          "actual": "task",
+          "expected": "task"
+        },
+        {
+          "name": "home-preview-3 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/492a8d4a0e24e6f1.jpg",
+            "after": "../assets/1d0758b6bebe9456.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-3 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-3 alt text updates",
+          "passed": true,
+          "actual": "Team tasks and responsibilities",
+          "expected": "Team tasks and responsibilities"
+        },
+        {
+          "name": "home-preview-3 evidence caption updates",
+          "passed": true,
+          "actual": "Example view; simulated data",
+          "expected": "Example view; simulated data"
+        },
+        {
+          "name": "home-preview-3 purpose updates",
+          "passed": true,
+          "actual": "Assign the open task to an accountable person and track the next action.",
+          "expected": "Assign the open task to an accountable person and track the next action."
+        },
+        {
+          "name": "home-preview-3 destination updates",
+          "passed": true,
+          "actual": "project-workflow-performance.html",
+          "expected": "project-workflow-performance.html"
+        },
+        {
+          "name": "home-preview-3 CTA text updates",
+          "passed": true,
+          "actual": "Project & Workflow Performance →",
+          "expected": "Project & Workflow Performance →"
+        },
+        {
+          "name": "home-preview-3 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-3 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-3 panel label updates",
+          "passed": true,
+          "actual": "home-preview-3",
+          "expected": "home-preview-3"
+        },
+        {
+          "name": "home-preview-0 image follows selected view",
+          "passed": true,
+          "actual": "../assets/43d6c4d8da4a6b21.png",
+          "expected": "../assets/43d6c4d8da4a6b21.png"
+        },
+        {
+          "name": "home-preview-0 source asset identity",
+          "passed": true,
+          "actual": "portal",
+          "expected": "portal"
+        },
+        {
+          "name": "home-preview-0 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/1d0758b6bebe9456.jpg",
+            "after": "../assets/43d6c4d8da4a6b21.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "home-preview-0 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1672
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "home-preview-0 alt text updates",
+          "passed": true,
+          "actual": "Frankenschnellweg · illustrative portal concept",
+          "expected": "Frankenschnellweg · illustrative portal concept"
+        },
+        {
+          "name": "home-preview-0 evidence caption updates",
+          "passed": true,
+          "actual": "Illustrative project concept",
+          "expected": "Illustrative project concept"
+        },
+        {
+          "name": "home-preview-0 purpose updates",
+          "passed": true,
+          "actual": "Understand the project and affected section.",
+          "expected": "Understand the project and affected section."
+        },
+        {
+          "name": "home-preview-0 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "home-preview-0 CTA text updates",
+          "passed": true,
+          "actual": "Project Intelligence →",
+          "expected": "Project Intelligence →"
+        },
+        {
+          "name": "home-preview-0 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "home-preview-0 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-preview-0 panel label updates",
+          "passed": true,
+          "actual": "home-preview-0",
+          "expected": "home-preview-0"
+        },
+        {
+          "name": "home-product-preview keyboard right advances focus",
+          "passed": true,
+          "actual": "home-preview-1",
+          "expected": "home-preview-1"
+        },
+        {
+          "name": "home-product-preview keyboard right selects",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-product-preview keyboard End selects final",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "home-product-preview keyboard Home selects first",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams has a clear linked action",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "tab-01-streams-1 image follows selected view",
+          "passed": true,
+          "actual": "../assets/4c1c85504acb6cc0.jpg",
+          "expected": "../assets/4c1c85504acb6cc0.jpg"
+        },
+        {
+          "name": "tab-01-streams-1 source asset identity",
+          "passed": true,
+          "actual": "overview",
+          "expected": "overview"
+        },
+        {
+          "name": "tab-01-streams-1 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/d5bf4f94a3959f19.png",
+            "after": "../assets/4c1c85504acb6cc0.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-1 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1450
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-1 alt text updates",
+          "passed": true,
+          "actual": "Project overview and open tasks",
+          "expected": "Project overview and open tasks"
+        },
+        {
+          "name": "tab-01-streams-1 evidence caption updates",
+          "passed": true,
+          "actual": "Example view; simulated data",
+          "expected": "Example view; simulated data"
+        },
+        {
+          "name": "tab-01-streams-1 purpose updates",
+          "passed": true,
+          "actual": "Connect project information with review, responsibility and the next task.",
+          "expected": "Connect project information with review, responsibility and the next task."
+        },
+        {
+          "name": "tab-01-streams-1 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-1 CTA text updates",
+          "passed": true,
+          "actual": "Explore Project Intelligence",
+          "expected": "Explore Project Intelligence"
+        },
+        {
+          "name": "tab-01-streams-1 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-1 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-1 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Explore Project Intelligence",
+          "expected": "Explore Project Intelligence"
+        },
+        {
+          "name": "tab-01-streams-1 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-1 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-1 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-1",
+          "expected": "tab-01-streams-1"
+        },
+        {
+          "name": "tab-01-streams-2 image follows selected view",
+          "passed": true,
+          "actual": "../assets/59eb0c66027f801c.png",
+          "expected": "../assets/59eb0c66027f801c.png"
+        },
+        {
+          "name": "tab-01-streams-2 source asset identity",
+          "passed": true,
+          "actual": "people_substation_day_review",
+          "expected": "people_substation_day_review"
+        },
+        {
+          "name": "tab-01-streams-2 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/4c1c85504acb6cc0.jpg",
+            "after": "../assets/59eb0c66027f801c.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-2 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 941
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-2 alt text updates",
+          "passed": true,
+          "actual": "Three engineers in protective clothing review a drawing inside a substation.",
+          "expected": "Three engineers in protective clothing review a drawing inside a substation."
+        },
+        {
+          "name": "tab-01-streams-2 evidence caption updates",
+          "passed": true,
+          "actual": "Illustrative scene",
+          "expected": "Illustrative scene"
+        },
+        {
+          "name": "tab-01-streams-2 purpose updates",
+          "passed": true,
+          "actual": "Turn the work into a mandate; involve the right people.",
+          "expected": "Turn the work into a mandate; involve the right people."
+        },
+        {
+          "name": "tab-01-streams-2 destination updates",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "tab-01-streams-2 CTA text updates",
+          "passed": true,
+          "actual": "Explore Workforce Management",
+          "expected": "Explore Workforce Management"
+        },
+        {
+          "name": "tab-01-streams-2 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-2 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "tab-01-streams-2 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Explore Workforce Management",
+          "expected": "Explore Workforce Management"
+        },
+        {
+          "name": "tab-01-streams-2 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-2 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-2 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-2",
+          "expected": "tab-01-streams-2"
+        },
+        {
+          "name": "tab-01-streams-3 image follows selected view",
+          "passed": true,
+          "actual": "../assets/d5bf4f94a3959f19.png",
+          "expected": "../assets/d5bf4f94a3959f19.png"
+        },
+        {
+          "name": "tab-01-streams-3 source asset identity",
+          "passed": true,
+          "actual": "wi_enterprise_overview",
+          "expected": "wi_enterprise_overview"
+        },
+        {
+          "name": "tab-01-streams-3 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/59eb0c66027f801c.png",
+            "after": "../assets/d5bf4f94a3959f19.png"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-3 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1920
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-3 alt text updates",
+          "passed": true,
+          "actual": "Enterprise workforce and transformation overview. Native Higherd product view with illustrative demo data.",
+          "expected": "Enterprise workforce and transformation overview. Native Higherd product view with illustrative demo data."
+        },
+        {
+          "name": "tab-01-streams-3 evidence caption updates",
+          "passed": true,
+          "actual": "Example view; simulated data",
+          "expected": "Example view; simulated data"
+        },
+        {
+          "name": "tab-01-streams-3 purpose updates",
+          "passed": true,
+          "actual": "Compare company goals, skills and capacity; review the impact after the decision.",
+          "expected": "Compare company goals, skills and capacity; review the impact after the decision."
+        },
+        {
+          "name": "tab-01-streams-3 destination updates",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-3 CTA text updates",
+          "passed": true,
+          "actual": "Explore Workforce Intelligence",
+          "expected": "Explore Workforce Intelligence"
+        },
+        {
+          "name": "tab-01-streams-3 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-3 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "tab-01-streams-3 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Explore Workforce Intelligence",
+          "expected": "Explore Workforce Intelligence"
+        },
+        {
+          "name": "tab-01-streams-3 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-3 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-3 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-3",
+          "expected": "tab-01-streams-3"
+        },
+        {
+          "name": "tab-01-streams-0 image follows selected view",
+          "passed": true,
+          "actual": "../assets/bab8c0ccebd1f3f1.jpg",
+          "expected": "../assets/bab8c0ccebd1f3f1.jpg"
+        },
+        {
+          "name": "tab-01-streams-0 source asset identity",
+          "passed": true,
+          "actual": "gateway_canopy_photo_mid",
+          "expected": "gateway_canopy_photo_mid"
+        },
+        {
+          "name": "tab-01-streams-0 image actually changed",
+          "passed": true,
+          "actual": {
+            "before": "../assets/d5bf4f94a3959f19.png",
+            "after": "../assets/bab8c0ccebd1f3f1.jpg"
+          },
+          "expected": "Different image"
+        },
+        {
+          "name": "tab-01-streams-0 image loads",
+          "passed": true,
+          "actual": {
+            "complete": true,
+            "width": 1480
+          },
+          "expected": "Decoded local asset"
+        },
+        {
+          "name": "tab-01-streams-0 alt text updates",
+          "passed": true,
+          "actual": "Gateway Gardens · canopy assembly",
+          "expected": "Gateway Gardens · canopy assembly"
+        },
+        {
+          "name": "tab-01-streams-0 evidence caption updates",
+          "passed": true,
+          "actual": "Gateway Gardens · canopy assembly; Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026",
+          "expected": "Gateway Gardens · canopy assembly; Schmittchen / Deutsches Architekturforum · publiziert 29.10.2026"
+        },
+        {
+          "name": "tab-01-streams-0 purpose updates",
+          "passed": true,
+          "actual": "Coordinate the work and construction area; move into the relevant project decision.",
+          "expected": "Coordinate the work and construction area; move into the relevant project decision."
+        },
+        {
+          "name": "tab-01-streams-0 destination updates",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "tab-01-streams-0 CTA text updates",
+          "passed": true,
+          "actual": "Explore Project Management",
+          "expected": "Explore Project Management"
+        },
+        {
+          "name": "tab-01-streams-0 outer stream CTA exists",
+          "passed": true,
+          "actual": 1,
+          "expected": "At least one CTA outside the image panel"
+        },
+        {
+          "name": "tab-01-streams-0 outer CTA 0 destination updates",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "tab-01-streams-0 outer CTA 0 text updates",
+          "passed": true,
+          "actual": "Explore Project Management",
+          "expected": "Explore Project Management"
+        },
+        {
+          "name": "tab-01-streams-0 exactly one selected tab",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "tab-01-streams-0 selected state",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-01-streams-0 panel label updates",
+          "passed": true,
+          "actual": "tab-01-streams-0",
+          "expected": "tab-01-streams-0"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard right advances focus",
+          "passed": true,
+          "actual": "tab-01-streams-1",
+          "expected": "tab-01-streams-1"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard right selects",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard End selects final",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "tab-panel-01-streams keyboard Home selects first",
+          "passed": true,
+          "actual": "true",
+          "expected": "true"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "ccec898ee693ccac1253a023d9b841b035186fb818d7bf135dd1b634f4f6134b",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/home.html",
+      "query": {}
+    },
+    {
+      "name": "EN-contact-18",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-management",
+          "expected": "project-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Signature and Plan Process Management",
+          "expected": "Signature and Plan Process Management"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Signature and Plan Process Management",
+          "expected": "Signature and Plan Process Management"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "project-management.html",
+          "expected": "project-management.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "project-management",
+        "case": "18",
+        "from": "06"
+      }
+    },
+    {
+      "name": "EN-contact-19",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-intelligence",
+          "expected": "project-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "AI Use in Complex Projects",
+          "expected": "AI Use in Complex Projects"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: AI Use in Complex Projects",
+          "expected": "AI Use in Complex Projects"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "project-intelligence.html",
+          "expected": "project-intelligence.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "project-intelligence",
+        "case": "19",
+        "from": "07"
+      }
+    },
+    {
+      "name": "EN-contact-20",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-management",
+          "expected": "workforce-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Strategic Workforce Planning",
+          "expected": "Strategic Workforce Planning"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Strategic Workforce Planning",
+          "expected": "Strategic Workforce Planning"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-management.html",
+          "expected": "workforce-management.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-management",
+        "case": "20",
+        "from": "08"
+      }
+    },
+    {
+      "name": "EN-contact-21",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-intelligence.html",
+          "expected": "workforce-intelligence.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "09"
+      }
+    },
+    {
+      "name": "EN-contact-scenario",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Illustrative workforce business case · Review benefits and costs",
+          "expected": "Illustrative workforce business case · Review benefits and costs"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Illustrative workforce business case · Review benefits and costs",
+          "expected": "Illustrative workforce business case · Review benefits and costs"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-matching-performance.html",
+          "expected": "workforce-matching-performance.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "20",
+        "from": "24",
+        "scenario": "commercial_800"
+      }
+    },
+    {
+      "name": "EN-contact-unknown",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "unknown",
+        "case": "99",
+        "from": "https://example.invalid/untrusted",
+        "scenario": "unapproved"
+      }
+    },
+    {
+      "name": "EN-contact-prototype-constructor",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "constructor",
+        "case": "constructor",
+        "from": "constructor",
+        "scenario": "constructor"
+      }
+    },
+    {
+      "name": "EN-contact-prototype-__proto__",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "__proto__",
+        "case": "__proto__",
+        "from": "__proto__",
+        "scenario": "__proto__"
+      }
+    },
+    {
+      "name": "EN-contact-prototype-toString",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "",
+          "expected": ""
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "Rejected context is not displayed",
+          "passed": true,
+          "actual": {
+            "hidden": true,
+            "text": ""
+          },
+          "expected": "Hidden empty banner"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "toString",
+        "case": "toString",
+        "from": "toString",
+        "scenario": "toString"
+      }
+    },
+    {
+      "name": "EN-contact-return-fallback",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "matching-key-components.html",
+          "expected": "matching-key-components.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "https://example.invalid/untrusted",
+        "scenario": "unapproved"
+      }
+    },
+    {
+      "name": "EN-contact-return-prototype",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "workforce-intelligence",
+          "expected": "workforce-intelligence"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Matching Key Components",
+          "expected": "Matching Key Components"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "matching-key-components.html",
+          "expected": "matching-key-components.html"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "21",
+        "from": "constructor"
+      }
+    },
+    {
+      "name": "EN-contact-preserve-edits",
+      "language": "EN",
+      "page": "contact",
+      "kind": "contact",
+      "width": 1440,
+      "tests": [
+        {
+          "name": "Interest accepts only allowed values",
+          "passed": true,
+          "actual": "project-management",
+          "expected": "project-management"
+        },
+        {
+          "name": "Subject contains only approved case/scenario or prior edit",
+          "passed": true,
+          "actual": "Existing edited enquiry",
+          "expected": "Existing edited enquiry"
+        },
+        {
+          "name": "Context banner visibility",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Context banner uses approved localized text",
+          "passed": true,
+          "actual": "Your conversation starts with: Illustrative workforce business case · Review benefits and costs",
+          "expected": "Illustrative workforce business case · Review benefits and costs"
+        },
+        {
+          "name": "Context return link is visible",
+          "passed": true,
+          "actual": false,
+          "expected": false
+        },
+        {
+          "name": "Return route is whitelisted or safe case fallback",
+          "passed": true,
+          "actual": "workforce-matching-performance.html",
+          "expected": "workforce-matching-performance.html"
+        },
+        {
+          "name": "Edited interest remains after initialization",
+          "passed": true,
+          "actual": "project-intelligence",
+          "expected": "project-intelligence"
+        },
+        {
+          "name": "Edited subject remains after initialization",
+          "passed": true,
+          "actual": "User edited project scope — retain this",
+          "expected": "User edited project scope — retain this"
+        },
+        {
+          "name": "No runtime JavaScript exceptions",
+          "passed": true,
+          "actual": [],
+          "expected": []
+        }
+      ],
+      "passed": true,
+      "fatal": null,
+      "runtimeErrors": [],
+      "source_sha256": "cbae120f36f8bdb677c01373d0a2f97b534fd9103d95aea0a37b9d0f67242094",
+      "source_path": "/workspace/scratch/1bbf4bea68cf/full-website/revision4/html/EN/contact.html",
+      "query": {
+        "interest": "workforce-intelligence",
+        "case": "20",
+        "from": "24",
+        "scenario": "commercial_800"
+      }
+    }
+  ],
+  "source_files_modified_by_audit": false,
+  "temporary_work": "/tmp/higherd-r4-interaction-42y3fvfg"
+}

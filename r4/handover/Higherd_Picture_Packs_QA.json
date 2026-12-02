@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-01T20:41:46.709561+00:00",
+  "source": "actual final R4 HTML and refreshed image-usage audit",
+  "audit_timestamp": "2026-12-01T20:39:29.283119+00:00",
+  "status": "pass",
+  "asset_ids": 96,
+  "unique_image_files": 104,
+  "project_assets": 39,
+  "placement_rows": 284,
+  "placements_per_language": {
+    "DE": 142,
+    "EN": 142
+  },
+  "homepage_tab_states_per_language": {
+    "DE": 8,
+    "EN": 8
+  },
+  "source_family_counts": {
+    "DE": 88,
+    "EN": 88
+  },
+  "maximum_source_family_uses": {
+    "DE": 2,
+    "EN": 2
+  },
+  "all_registered_original_and_html_hashes_match": true,
+  "all_archive_file_hashes_match": true,
+  "all_archives_below_95MB_decimal": true,
+  "archives": [
+    {
+      "archive": "Higherd_R4_Project_Concepts.zip",
+      "bytes": 80741314,
+      "size_MB_decimal": 80.74,
+      "asset_ids": 26,
+      "image_files": 26,
+      "placement_rows": 60,
+      "source_bytes_unchanged": true,
+      "archive_sha256": "b41bf0da66a70c30ce86488aaa6892409bd4368d33a0cca446ad92aa10288c43"
+    },
+    {
+      "archive": "Higherd_R4_Project_and_People_Photos.zip",
+      "bytes": 41941117,
+      "size_MB_decimal": 41.94,
+      "asset_ids": 26,
+      "image_files": 26,
+      "placement_rows": 68,
+      "source_bytes_unchanged": true,
+      "archive_sha256": "7d4d3fbf18b9b2a1b90efc08e5b39245cd8e2cccde663ae9993d95379a311301"
+    },
+    {
+      "archive": "Higherd_R4_Product_Platform_and_Models.zip",
+      "bytes": 7143477,
+      "size_MB_decimal": 7.14,
+      "asset_ids": 44,
+      "image_files": 52,
+      "placement_rows": 156,
+      "source_bytes_unchanged": true,
+      "archive_sha256": "1414f2ebfe9c60881d94ec48c4008b02826808b63acbeda8e560eb0f340ea246"
+    }
+  ],
+  "derivations": {
+    "uc6projection": "uc6report"
+  },
+  "architecture_note": "Source Figma links are not an R4 Figma writeback. R4 implementation is the delivered HTML."
+}

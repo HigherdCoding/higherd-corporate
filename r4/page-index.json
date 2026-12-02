@@ -1,0 +1,434 @@
+[
+  {
+    "id": "01",
+    "language": "DE",
+    "title": "Startseite",
+    "html": "DE/home.html",
+    "canonical_route": "/",
+    "status": "prepared"
+  },
+  {
+    "id": "02",
+    "language": "DE",
+    "title": "The Higherd Way",
+    "html": "DE/higherd-way.html",
+    "canonical_route": "/higherd-way",
+    "status": "prepared"
+  },
+  {
+    "id": "03",
+    "language": "DE",
+    "title": "Projektsteuerung",
+    "html": "DE/project-controls.html",
+    "canonical_route": "/higherd-way/project-controls",
+    "status": "prepared"
+  },
+  {
+    "id": "04",
+    "language": "DE",
+    "title": "Entscheidungsprozesse",
+    "html": "DE/decision-workflows.html",
+    "canonical_route": "/higherd-way/decision-workflow",
+    "status": "prepared"
+  },
+  {
+    "id": "05",
+    "language": "DE",
+    "title": "Angebote und Produkte",
+    "html": "DE/solutions.html",
+    "canonical_route": "/solutions",
+    "status": "prepared"
+  },
+  {
+    "id": "06",
+    "language": "DE",
+    "title": "Project Management",
+    "html": "DE/project-management.html",
+    "canonical_route": "/solution-category/hpm",
+    "status": "prepared"
+  },
+  {
+    "id": "07",
+    "language": "DE",
+    "title": "Project Intelligence",
+    "html": "DE/project-intelligence.html",
+    "canonical_route": "/solution-category/hpi",
+    "status": "prepared"
+  },
+  {
+    "id": "08",
+    "language": "DE",
+    "title": "Workforce Management",
+    "html": "DE/workforce-management.html",
+    "canonical_route": "/solution-category/hwm",
+    "status": "prepared"
+  },
+  {
+    "id": "09",
+    "language": "DE",
+    "title": "Workforce Intelligence",
+    "html": "DE/workforce-intelligence.html",
+    "canonical_route": "/solution-category/hwi",
+    "status": "prepared"
+  },
+  {
+    "id": "10",
+    "language": "DE",
+    "title": "Digitale Bauleitung · Site.OS",
+    "html": "DE/digital-construction-management.html",
+    "canonical_route": "/solution/digital-construction-management",
+    "status": "prepared"
+  },
+  {
+    "id": "11",
+    "language": "DE",
+    "title": "BIM und Planmanagement",
+    "html": "DE/bim-plan-management.html",
+    "canonical_route": "/solution/bim-plan-management",
+    "status": "prepared"
+  },
+  {
+    "id": "12",
+    "language": "DE",
+    "title": "Workflow Automation",
+    "html": "DE/workflow-automation.html",
+    "canonical_route": "/solution/workflow-automation",
+    "status": "prepared"
+  },
+  {
+    "id": "13",
+    "language": "DE",
+    "title": "Vernetzte Projektsysteme",
+    "html": "DE/connected-project-systems.html",
+    "canonical_route": "/solution/connected-project-systems",
+    "status": "prepared"
+  },
+  {
+    "id": "14",
+    "language": "DE",
+    "title": "Engineering Recruiting und Headhunting",
+    "html": "DE/engineering-recruiting.html",
+    "canonical_route": "/solution/engineering-recruiting-and-headhunting",
+    "status": "prepared"
+  },
+  {
+    "id": "15",
+    "language": "DE",
+    "title": "Digital Teams as a Service",
+    "html": "DE/digital-teams.html",
+    "canonical_route": "/solution/digital-teams-as-a-service",
+    "status": "prepared"
+  },
+  {
+    "id": "16",
+    "language": "DE",
+    "title": "Talent Matching Platform",
+    "html": "DE/talent-matching.html",
+    "canonical_route": "/solution/talent-matching-platform",
+    "status": "prepared"
+  },
+  {
+    "id": "17",
+    "language": "DE",
+    "title": "Welche Entscheidung steht bei Ihnen an?",
+    "html": "DE/our-work.html",
+    "canonical_route": "/our-work",
+    "status": "prepared"
+  },
+  {
+    "id": "18",
+    "language": "DE",
+    "title": "Unterschriften- und Planlaufmanagement",
+    "html": "DE/signature-plan-process.html",
+    "canonical_route": "/our-work/signature-and-plan-process-management",
+    "status": "prepared"
+  },
+  {
+    "id": "19",
+    "language": "DE",
+    "title": "KI in komplexen Projekten",
+    "html": "DE/ai-complex-projects.html",
+    "canonical_route": "/our-work/ai-use-in-complex-projects",
+    "status": "prepared"
+  },
+  {
+    "id": "20",
+    "language": "DE",
+    "title": "Strategische Personalplanung",
+    "html": "DE/strategic-personal-planning.html",
+    "canonical_route": "/our-work/strategic-personal-planning",
+    "status": "prepared"
+  },
+  {
+    "id": "21",
+    "language": "DE",
+    "title": "Matching Key Components",
+    "html": "DE/matching-key-components.html",
+    "canonical_route": "/our-work/matching-key-components",
+    "status": "prepared"
+  },
+  {
+    "id": "22",
+    "language": "DE",
+    "title": "Was ändert sich nach der Entscheidung?",
+    "html": "DE/business-impact.html",
+    "canonical_route": "/business-impact",
+    "status": "prepared"
+  },
+  {
+    "id": "23",
+    "language": "DE",
+    "title": "Projekt- und Workflowleistung",
+    "html": "DE/project-workflow-performance.html",
+    "canonical_route": "/business-impact/project-and-workflow-performance",
+    "status": "prepared"
+  },
+  {
+    "id": "24",
+    "language": "DE",
+    "title": "Personal- und Matchingleistung",
+    "html": "DE/workforce-matching-performance.html",
+    "canonical_route": "/business-impact/workforce-and-matching-performance",
+    "status": "prepared"
+  },
+  {
+    "id": "25",
+    "language": "DE",
+    "title": "Gespräch mit Higherd anfragen",
+    "html": "DE/contact.html",
+    "canonical_route": "/contact",
+    "status": "prepared"
+  },
+  {
+    "id": "26",
+    "language": "DE",
+    "title": "Datenschutz",
+    "html": "DE/privacy.html",
+    "canonical_route": "/privacy",
+    "status": "legal-text-pending"
+  },
+  {
+    "id": "27",
+    "language": "DE",
+    "title": "Nutzungsbedingungen",
+    "html": "DE/terms.html",
+    "canonical_route": "/terms",
+    "status": "legal-text-pending"
+  },
+  {
+    "id": "01",
+    "language": "EN",
+    "title": "Home",
+    "html": "EN/home.html",
+    "canonical_route": "/",
+    "status": "prepared"
+  },
+  {
+    "id": "02",
+    "language": "EN",
+    "title": "The Higherd Way",
+    "html": "EN/higherd-way.html",
+    "canonical_route": "/higherd-way",
+    "status": "prepared"
+  },
+  {
+    "id": "03",
+    "language": "EN",
+    "title": "Project Controls",
+    "html": "EN/project-controls.html",
+    "canonical_route": "/higherd-way/project-controls",
+    "status": "prepared"
+  },
+  {
+    "id": "04",
+    "language": "EN",
+    "title": "Decision Workflows",
+    "html": "EN/decision-workflows.html",
+    "canonical_route": "/higherd-way/decision-workflow",
+    "status": "prepared"
+  },
+  {
+    "id": "05",
+    "language": "EN",
+    "title": "Services and products",
+    "html": "EN/solutions.html",
+    "canonical_route": "/solutions",
+    "status": "prepared"
+  },
+  {
+    "id": "06",
+    "language": "EN",
+    "title": "Project Management",
+    "html": "EN/project-management.html",
+    "canonical_route": "/solution-category/hpm",
+    "status": "prepared"
+  },
+  {
+    "id": "07",
+    "language": "EN",
+    "title": "Project Intelligence",
+    "html": "EN/project-intelligence.html",
+    "canonical_route": "/solution-category/hpi",
+    "status": "prepared"
+  },
+  {
+    "id": "08",
+    "language": "EN",
+    "title": "Workforce Management",
+    "html": "EN/workforce-management.html",
+    "canonical_route": "/solution-category/hwm",
+    "status": "prepared"
+  },
+  {
+    "id": "09",
+    "language": "EN",
+    "title": "Workforce Intelligence",
+    "html": "EN/workforce-intelligence.html",
+    "canonical_route": "/solution-category/hwi",
+    "status": "prepared"
+  },
+  {
+    "id": "10",
+    "language": "EN",
+    "title": "Digital Construction Management · Site.OS",
+    "html": "EN/digital-construction-management.html",
+    "canonical_route": "/solution/digital-construction-management",
+    "status": "prepared"
+  },
+  {
+    "id": "11",
+    "language": "EN",
+    "title": "BIM & Plan Management",
+    "html": "EN/bim-plan-management.html",
+    "canonical_route": "/solution/bim-plan-management",
+    "status": "prepared"
+  },
+  {
+    "id": "12",
+    "language": "EN",
+    "title": "Workflow Automation",
+    "html": "EN/workflow-automation.html",
+    "canonical_route": "/solution/workflow-automation",
+    "status": "prepared"
+  },
+  {
+    "id": "13",
+    "language": "EN",
+    "title": "Connected Project Systems",
+    "html": "EN/connected-project-systems.html",
+    "canonical_route": "/solution/connected-project-systems",
+    "status": "prepared"
+  },
+  {
+    "id": "14",
+    "language": "EN",
+    "title": "Engineering Recruiting & Headhunting",
+    "html": "EN/engineering-recruiting.html",
+    "canonical_route": "/solution/engineering-recruiting-and-headhunting",
+    "status": "prepared"
+  },
+  {
+    "id": "15",
+    "language": "EN",
+    "title": "Digital Teams as a Service",
+    "html": "EN/digital-teams.html",
+    "canonical_route": "/solution/digital-teams-as-a-service",
+    "status": "prepared"
+  },
+  {
+    "id": "16",
+    "language": "EN",
+    "title": "Talent Matching Platform",
+    "html": "EN/talent-matching.html",
+    "canonical_route": "/solution/talent-matching-platform",
+    "status": "prepared"
+  },
+  {
+    "id": "17",
+    "language": "EN",
+    "title": "Which decision is your team facing?",
+    "html": "EN/our-work.html",
+    "canonical_route": "/our-work",
+    "status": "prepared"
+  },
+  {
+    "id": "18",
+    "language": "EN",
+    "title": "Signature and Plan Process Management",
+    "html": "EN/signature-plan-process.html",
+    "canonical_route": "/our-work/signature-and-plan-process-management",
+    "status": "prepared"
+  },
+  {
+    "id": "19",
+    "language": "EN",
+    "title": "AI Use in Complex Projects",
+    "html": "EN/ai-complex-projects.html",
+    "canonical_route": "/our-work/ai-use-in-complex-projects",
+    "status": "prepared"
+  },
+  {
+    "id": "20",
+    "language": "EN",
+    "title": "Strategic Workforce Planning",
+    "html": "EN/strategic-personal-planning.html",
+    "canonical_route": "/our-work/strategic-personal-planning",
+    "status": "prepared"
+  },
+  {
+    "id": "21",
+    "language": "EN",
+    "title": "Matching Key Components",
+    "html": "EN/matching-key-components.html",
+    "canonical_route": "/our-work/matching-key-components",
+    "status": "prepared"
+  },
+  {
+    "id": "22",
+    "language": "EN",
+    "title": "What changes after the decision?",
+    "html": "EN/business-impact.html",
+    "canonical_route": "/business-impact",
+    "status": "prepared"
+  },
+  {
+    "id": "23",
+    "language": "EN",
+    "title": "Project & Workflow Performance",
+    "html": "EN/project-workflow-performance.html",
+    "canonical_route": "/business-impact/project-and-workflow-performance",
+    "status": "prepared"
+  },
+  {
+    "id": "24",
+    "language": "EN",
+    "title": "Workforce & Matching Performance",
+    "html": "EN/workforce-matching-performance.html",
+    "canonical_route": "/business-impact/workforce-and-matching-performance",
+    "status": "prepared"
+  },
+  {
+    "id": "25",
+    "language": "EN",
+    "title": "Request a conversation with Higherd",
+    "html": "EN/contact.html",
+    "canonical_route": "/contact",
+    "status": "prepared"
+  },
+  {
+    "id": "26",
+    "language": "EN",
+    "title": "Privacy",
+    "html": "EN/privacy.html",
+    "canonical_route": "/privacy",
+    "status": "legal-text-pending"
+  },
+  {
+    "id": "27",
+    "language": "EN",
+    "title": "Terms",
+    "html": "EN/terms.html",
+    "canonical_route": "/terms",
+    "status": "legal-text-pending"
+  }
+]

@@ -1,0 +1,2168 @@
+{
+  "revision": 4,
+  "status": "implemented_and_verified",
+  "created": "2026-12-01",
+  "scope": "DE/EN causal bridge copy and visitor journey for all 27 existing pages; no builder edits.",
+  "diagnosis": [
+    {
+      "issue": "Source links replace visitor journeys",
+      "evidence": "revision3/build_website.py build_detail prefers Figma/photo/SharePoint before case_link for every gallery anchor.",
+      "fix": "Store provenance in sources manifests; visible gallery actions point to canonical cases/impact or explicitly labelled existing public demos."
+    },
+    {
+      "issue": "Every final CTA goes immediately to Contact",
+      "evidence": "build_detail final_section anchors all map to25.",
+      "fix": "Keep direct contact as secondary; connect use cases to impact and impact back to their relevant offer/context."
+    },
+    {
+      "issue": "Home product tab changes a picture without a narrative action",
+      "evidence": "Home section 2 has four tabs and no links; patch_home only changes the image/label, not the stage-specific journey.",
+      "fix": "One scenario in four ordered states with a shared case CTA and visible transition copy."
+    },
+    {
+      "issue": "Contact loses the selected case",
+      "evidence": "CTA query interest=page-slug is not consumed; requestType accepts only four stream slugs.",
+      "fix": "Normalize interest and carry case/from; prefill existing fields and a contextual return link."
+    },
+    {
+      "issue": "Photo variety has become a disconnected portfolio",
+      "evidence": "R3 gallery captions describe unrelated projects/objects but do not state cause, action or change.",
+      "fix": "Keep one proof sequence per story; place other project assets as explicitly related applications, not false steps."
+    }
+  ],
+  "source_principles": [
+    {
+      "source": "full-website/work/Higherd_Website_Picture_Architecture_Reference.txt",
+      "location": "Table 10 Case Studies",
+      "principle": "Environment → pain state → relevant Higherd process → after visual and KPI → related case."
+    },
+    {
+      "source": "full-website/work/Higherd_Website_Picture_Architecture_Reference.txt",
+      "location": "Table 11 Business Impact",
+      "principle": "Quantification sits next to operational proof; outcome claims need clear case context."
+    },
+    {
+      "source": "full-website/work/01_Website_Copy_Assets.txt",
+      "location": "Website workflow / downloads",
+      "principle": "An internal SharePoint link is not automatically usable by visitors; each page has an actual CTA and destination."
+    },
+    {
+      "source": "full-website/build_website.py",
+      "location": "build_hub page 02 intro",
+      "principle": "Bottleneck → pilot decision → daily use → measure change → next deployment already exists in source copy."
+    }
+  ],
+  "closed_routes": [
+    {
+      "name": "Project Management; Gateway capacity",
+      "path": [
+        "05",
+        "06",
+        "20",
+        "24",
+        "06"
+      ],
+      "discovery": "25?interest=project-management&case=20"
+    },
+    {
+      "name": "Project Management; related drawing process",
+      "path": [
+        "05",
+        "06",
+        "11",
+        "18",
+        "23",
+        "06"
+      ],
+      "discovery": "25?interest=project-management&case=18"
+    },
+    {
+      "name": "Project Intelligence",
+      "path": [
+        "05",
+        "07",
+        "12",
+        "18",
+        "23",
+        "07"
+      ],
+      "discovery": "25?interest=project-intelligence&case=18"
+    },
+    {
+      "name": "Workforce Management; Recruiting",
+      "path": [
+        "05",
+        "08",
+        "14",
+        "19",
+        "24",
+        "08"
+      ],
+      "discovery": "25?interest=workforce-management&case=19"
+    },
+    {
+      "name": "Workforce Management; Teams",
+      "path": [
+        "05",
+        "08",
+        "15",
+        "20",
+        "24",
+        "08"
+      ],
+      "discovery": "25?interest=workforce-management&case=20"
+    },
+    {
+      "name": "Workforce Intelligence",
+      "path": [
+        "05",
+        "09",
+        "16",
+        "21",
+        "24",
+        "09"
+      ],
+      "discovery": "25?interest=workforce-intelligence&case=21"
+    },
+    {
+      "name": "Workforce Intelligence; Scenario",
+      "path": [
+        "05",
+        "09",
+        "20",
+        "24",
+        "09"
+      ],
+      "discovery": "25?interest=workforce-intelligence&case=20"
+    }
+  ],
+  "public_demo_urls_from_existing_source": {
+    "UC01": "https://hi-gherd.com/pi-demo-2026-UC01/",
+    "UC05": "https://hi-gherd.com/pi-demo-2026-UC05/",
+    "UC06": "https://hi-gherd.com/wi-demo-2026/",
+    "UC07": "https://hi-gherd.com/wi-demo-2026-UC07/",
+    "UC09": "https://hi-gherd.com/wi-demo-2026-UC09/"
+  },
+  "demo_policy": "These are existing source destinations, not newly verified live URLs. Label them Product demo / Interactive example explicitly; use the correct matching UC only. No public UC04 demo is established in the inspected map; use canonical page 18, not a guessed URL.",
+  "roi_policy": {
+    "owner": "root/roi_evidence",
+    "source_file": "roi-evidence.json",
+    "source_key": "commercial_800",
+    "value": "The source establishes a hypothetical annual 800% net ROI hurdle: €10.8M attributable benefit against €1.2M full annual cost. It does not establish a measured customer result. Keep this illustrative model separate from named operational cases.",
+    "required_visible_context": [
+      "case_or_model_scope",
+      "measured_vs_modelled",
+      "period",
+      "cost_basis",
+      "benefit_basis"
+    ],
+    "loop_copy": {
+      "DE": "Prüfen Sie Ausgangswert, Zeitraum, Nutzen und Kosten, bevor Sie die Annahmen auf Ihr Projekt übertragen. Nach der Entscheidung wird die tatsächliche Wirkung gemessen und das Szenario angepasst.",
+      "EN": "Check the baseline, period, benefit and costs before applying the assumptions to your project. After the decision, measure the actual impact and update the scenario."
+    }
+  },
+  "implementation_constraints": [
+    "Keep all 27 pages and original outer section counts.",
+    "Use existing section 7 heading/intro locations or compact text inside the existing section; do not build a new site architecture.",
+    "Keep Contact available without forcing a read through all stages.",
+    "No Figma/private SharePoint source URL as the default visitor CTA.",
+    "No unrelated gallery thumbnail presented as the same project.",
+    "No ROI claim as a real result unless source evidence establishes it.",
+    "No automatic email, CRM submission or booking behavior claim unless implemented and verified."
+  ],
+  "pages": {
+    "01": {
+      "slug": "home",
+      "role": "entry",
+      "primary_targets": [
+        "02",
+        "05",
+        "17"
+      ],
+      "home_product_stage_labels": [
+        {
+          "DE": "Ausgangslage",
+          "EN": "Baseline"
+        },
+        {
+          "DE": "Prüfung",
+          "EN": "Review"
+        },
+        {
+          "DE": "Entscheidung",
+          "EN": "Decision"
+        },
+        {
+          "DE": "Nachweis",
+          "EN": "Evidence"
+        }
+      ],
+      "home_product_intro": {
+        "DE": "Ein Vorgang bleibt vom offenen Punkt bis zum Nachweis verbunden. Folgen Sie demselben Beispiel durch die vier Ansichten.",
+        "EN": "One case stays connected from the open issue to its evidence. Follow the same example through the four views."
+      },
+      "tab_interaction": "Use one case across all four product tabs; update visible stage caption, alt text and case CTA together. Do not turn a static screenshot into a fake product control.",
+      "stream_targets": [
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "stream_bridge": {
+        "DE": "Menschen führen die Arbeit aus; Projektdaten machen sie prüfbar; Entscheidungen und Messung schließen den Kreis.",
+        "EN": "People carry out the work; project information makes it traceable; decisions and measurement complete the cycle."
+      }
+    },
+    "02": {
+      "slug": "higherd-way",
+      "role": "method-hub",
+      "primary_targets": [
+        "03",
+        "04",
+        "12",
+        "13",
+        "14",
+        "16",
+        "10",
+        "15"
+      ],
+      "loop_intro": {
+        "DE": "Engpass erkennen; Verantwortung klären; einen Vorgang durchführen; Wirkung messen; den nächsten Einsatz entscheiden. Jede Ansicht zeigt einen Schritt desselben Arbeitswegs.",
+        "EN": "Find the bottleneck; agree responsibility; complete one case; measure its impact; decide the next use. Each view shows a step in the same working process."
+      },
+      "impact_link": {
+        "target_page": "22",
+        "label": {
+          "DE": "So wird die Wirkung geprüft",
+          "EN": "How the impact is assessed"
+        }
+      }
+    },
+    "03": {
+      "slug": "project-controls",
+      "stream_page": "06",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Unterweser; Anlagenprüfung",
+          "EN": "Unterweser; inspection scope"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Vom Bauteil zur verantworteten Prüfung",
+        "EN": "From component to accountable inspection"
+      },
+      "section7_intro": {
+        "DE": "Ein offener Punkt erhält Planbezug, Verantwortung und einen überprüfbaren Abschluss. Danach wird derselbe Ablauf am nächsten Abschnitt angewendet.",
+        "EN": "An open issue receives a drawing reference, an owner and a verifiable closure. The same process can then be applied to the next section."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Bauteil abgrenzen",
+            "EN": "Define the component"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Schnittstelle prüfen",
+            "EN": "Check the interface"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Verantwortung festlegen",
+            "EN": "Assign responsibility"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-management",
+          "case": "18",
+          "from": "03"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "06",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "04": {
+      "slug": "decision-workflows",
+      "stream_page": "07",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Freigabe als geschlossener Prozess",
+          "EN": "A complete approval loop"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Freigabe, Qualität und Aufwand prüfen",
+        "EN": "Check release, quality and effort"
+      },
+      "section7_intro": {
+        "DE": "Die Auflage aus Index A bleibt bei der Prüfung von Index B sichtbar. Freigaberecht, Nachweis und nutzbarer Planstand schließen den Vorgang.",
+        "EN": "The condition in revision A remains visible when revision B is reviewed. Approval authority, evidence and the usable drawing revision close the case."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Freigabezeit erfassen",
+            "EN": "Record release time"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Aufwand vergleichen",
+            "EN": "Compare effort"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Prüfqualität rückmelden",
+            "EN": "Review quality"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-intelligence",
+          "case": "18",
+          "from": "04"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "07",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "05": {
+      "slug": "solutions",
+      "role": "stream-hub",
+      "primary_targets": [
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "intro": {
+        "DE": "Wählen Sie Ihren Einstieg. Jeder Bereich führt vom Projekt oder der Teamaufgabe über den passenden Anwendungsfall zur Wirkung und zum nächsten Gespräch.",
+        "EN": "Choose where to start. Each area connects a project or team task to a relevant use case, its impact and the next conversation."
+      },
+      "card_bridges": {
+        "06": {
+          "DE": "Abschnitt klären; Prüfung koordinieren; Übergabe nachweisen.",
+          "EN": "Define the section; coordinate the review; record the handover."
+        },
+        "07": {
+          "DE": "Quelle verbinden; Entscheidung führen; Ergebnis nachweisen.",
+          "EN": "Connect the source; manage the decision; record the outcome."
+        },
+        "08": {
+          "DE": "Arbeit verstehen; Menschen finden; Zusammenarbeit starten.",
+          "EN": "Understand the work; find the people; start the collaboration."
+        },
+        "09": {
+          "DE": "Ziel klären; Optionen vergleichen; Entwicklung nachmessen.",
+          "EN": "Agree the goal; compare options; measure subsequent change."
+        }
+      }
+    },
+    "06": {
+      "slug": "project-management",
+      "stream_page": "06",
+      "canonical_case_page": "20",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "20",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Gateway Gardens; Bau und Kapazität",
+          "EN": "Gateway Gardens; construction and capacity"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Vom Baustellendetail zum nutzbaren Kontext",
+        "EN": "From construction detail to the built context"
+      },
+      "section7_intro": {
+        "DE": "Die Projektansichten zeigen den Umfang der Bauaufgabe. Das zugehörige Planungsszenario vergleicht anschließend interne Verstärkung und eine neue Besetzung für die Projektleitung.",
+        "EN": "The project views show the scope of the construction work. The related planning scenario then compares internal support with a new appointment for project leadership."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Montagedetail verstehen",
+            "EN": "Read the assembly detail"
+          },
+          "narrative_position": 1,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Bauabschnitt koordinieren",
+            "EN": "Coordinate the work area"
+          },
+          "narrative_position": 2,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Nutzungskontext sehen",
+            "EN": "See the operating context"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-management",
+          "case": "20",
+          "from": "06"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "06",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "07": {
+      "slug": "project-intelligence",
+      "stream_page": "07",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Frankenschnellweg; Projekt und Prozess",
+          "EN": "Frankenschnellweg; project and process"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Ein Bauteil; drei verbundene Ansichten",
+        "EN": "One component; three connected views"
+      },
+      "section7_intro": {
+        "DE": "Quelle, Prüfweg und zuständige Person gehören zu demselben Vorgang. Der abgeschlossene Vorgang liefert die Grundlage für Messung und den nächsten Durchlauf.",
+        "EN": "The source, review route and accountable person belong to the same case. The completed case provides the basis for measurement and the next cycle."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Im Modell lokalisieren",
+            "EN": "Locate in the model"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Am Plan prüfen",
+            "EN": "Review on the drawing"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Nächste Aufgabe zuweisen",
+            "EN": "Assign the next task"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-intelligence",
+          "case": "18",
+          "from": "07"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "07",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "08": {
+      "slug": "workforce-management",
+      "stream_page": "08",
+      "canonical_case_page": "19",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "19",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Arbeit; Mandat; Ausführung",
+          "EN": "Work; mandate; delivery"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Verantwortung im Arbeitsalltag",
+        "EN": "Responsibility in daily work"
+      },
+      "section7_intro": {
+        "DE": "Das Arbeitspaket erklärt, welche Unterstützung fehlt. Daraus entstehen Rollen, Kapazität und ein vereinbarter Start; anschließend wird geprüft, ob die Arbeit tatsächlich übernommen wird.",
+        "EN": "The work package explains what support is missing. It leads to roles, capacity and an agreed start; afterward, the team checks whether the work is actually being covered."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Mandat abstimmen",
+            "EN": "Agree the mandate"
+          },
+          "narrative_position": 1,
+          "target_page": "19",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Arbeit vor Ort prüfen",
+            "EN": "Review the work on site"
+          },
+          "narrative_position": 2,
+          "target_page": "19",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Rückmeldung einholen",
+            "EN": "Get field feedback"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "19",
+        "label": {
+          "DE": "Zwei Rollen im Bahnszenario ansehen",
+          "EN": "Explore the two-role rail scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "19",
+        "label": {
+          "DE": "Zwei Rollen im Bahnszenario ansehen",
+          "EN": "Explore the two-role rail scenario"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-management",
+          "case": "19",
+          "from": "08"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "08",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "09": {
+      "slug": "workforce-intelligence",
+      "stream_page": "09",
+      "canonical_case_page": "20",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "20",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Unternehmensziel; Maßnahme; Entscheidung",
+          "EN": "Company goal; measure; decision"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Annahmen vergleichen; Entscheidung zurückführen",
+        "EN": "Compare assumptions; feed back the decision"
+      },
+      "section7_intro": {
+        "DE": "Ein gemeinsamer Ausgangswert verbindet die sechs Ziele mit den Besetzungsoptionen. Nach der Entscheidung wird die tatsächliche Entwicklung mit dem Szenario verglichen.",
+        "EN": "A common baseline connects the six goals to the staffing options. After the decision, actual development is compared with the scenario."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Ausgangswert setzen",
+            "EN": "Set the baseline"
+          },
+          "narrative_position": 1,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Alternativen vergleichen",
+            "EN": "Compare alternatives"
+          },
+          "narrative_position": 2,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Entscheidung übergeben",
+            "EN": "Hand over the decision"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-intelligence",
+          "case": "20",
+          "from": "09"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "09",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence",
+      "roi_panel_copy": {
+        "source_file": "roi-evidence.json",
+        "source_key": "commercial_800",
+        "source_verified": true,
+        "scope": "Illustrative multinational buyer, annual software-related business case; not the outcome of a named use case or an entire transformation programme.",
+        "eyebrow": {
+          "DE": "WIRKUNG VOR DER ENTSCHEIDUNG PRÜFEN",
+          "EN": "TEST THE IMPACT BEFORE THE DECISION"
+        },
+        "heading": {
+          "DE": "Was braucht es für mehr als 800% ROI?",
+          "EN": "What would it take to exceed 800% ROI?"
+        },
+        "body": {
+          "DE": "Verknüpfen Sie Ihre Personalentscheidung mit dem erwarteten Nutzen und den vollständigen Kosten. Ändern Sie die Annahmen, vergleichen Sie Szenarien und prüfen Sie nach der Umsetzung, was tatsächlich eingetreten ist.",
+          "EN": "Connect the workforce decision to expected benefits and full costs. Change the assumptions, compare scenarios and check what actually happens after implementation."
+        },
+        "metric": {
+          "DE": "800% Netto-ROI · Modellziel",
+          "EN": "800% net ROI · modelled target"
+        },
+        "metric_detail": {
+          "DE": "Bei 1,2 Mio. € jährlichen Gesamtkosten liegt die Schwelle bei 10,8 Mio. € zurechenbarem Jahresnutzen.",
+          "EN": "With €1.2M in total annual costs, the threshold is €10.8M in attributable annual benefits."
+        },
+        "evidence_note": {
+          "DE": "Illustrative Modellrechnung; kein gemessenes Kundenergebnis.",
+          "EN": "Illustrative scenario; not a measured customer result."
+        },
+        "return_step": {
+          "DE": "Ergebnis messen · Annahmen aktualisieren",
+          "EN": "Measure the outcome · Update assumptions"
+        },
+        "render_rule": "Render numerical copy only with the source classification, period, total cost and attributable benefit visible. At €10.8M benefit the model equals 800%; exceeding 800% requires more than €10.8M under the same assumptions.",
+        "cta": {
+          "target_page": "24",
+          "anchor": "roi-model",
+          "label": {
+            "DE": "ROI und Annahmen prüfen",
+            "EN": "Review ROI and assumptions"
+          }
+        }
+      }
+    },
+    "10": {
+      "slug": "digital-construction-management",
+      "stream_page": "06",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "S21; Bauteil und Prüfpaket",
+          "EN": "S21; component and review package"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Detail; Prüfschritt; Aufgabe",
+        "EN": "Detail; review step; task"
+      },
+      "section7_intro": {
+        "DE": "Der Befund bleibt mit seiner Modellstelle und der zuständigen Person verbunden. Prüfung und Übergabe schließen den Abschnitt; offene Punkte gehen mit klarer Verantwortung weiter.",
+        "EN": "The issue stays connected to its model location and accountable person. Review and handover close the section; open actions continue with clear ownership."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Schnitt prüfen",
+            "EN": "Inspect the section"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Prüfweg festlegen",
+            "EN": "Define the review route"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Aufgabe übernehmen",
+            "EN": "Take ownership of the task"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-management",
+          "case": "18",
+          "from": "10"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "06",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "11": {
+      "slug": "bim-plan-management",
+      "stream_page": "06",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Frankfurt Hbf B-Ebene; Planrevision",
+          "EN": "Frankfurt Hbf Level B; drawing revision"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Revision A; Revision B; Freigabe",
+        "EN": "Revision A; revision B; release"
+      },
+      "section7_intro": {
+        "DE": "Die betroffene Stelle führt zur richtigen Unterlage. Prüfung und Freigabe gelten für denselben Index; der Nachweis bleibt mit dem Planstand verbunden.",
+        "EN": "The affected location leads to the correct document. Review and approval apply to the same revision; the record remains linked to it."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Bedingung in Revision A",
+            "EN": "Condition in revision A"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Antwort in Revision B",
+            "EN": "Response in revision B"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Ausgabe freigeben",
+            "EN": "Release the drawing"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-management",
+          "case": "18",
+          "from": "11"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "06",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "12": {
+      "slug": "workflow-automation",
+      "stream_page": "07",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Wiederkehrende Unterlagenprüfung",
+          "EN": "Recurring document review"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Quelle; Prüfpaket; Bearbeitung",
+        "EN": "Source; review package; action"
+      },
+      "section7_intro": {
+        "DE": "Aus den Quellangaben entsteht der benötigte Prüfsatz. Jede Aufgabe hat einen Auslöser, eine verantwortliche Person und einen Abschluss; gemessene Ausnahmen verbessern den nächsten Durchlauf.",
+        "EN": "Source information produces the required review package. Each task has a trigger, an owner and a closure; measured exceptions improve the next cycle."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Unterlage strukturieren",
+            "EN": "Structure the document"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Prüfaufgabe verfolgen",
+            "EN": "Track the review task"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Quelle zuordnen",
+            "EN": "Map the source"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-intelligence",
+          "case": "18",
+          "from": "12"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "07",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "13": {
+      "slug": "connected-project-systems",
+      "stream_page": "07",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Bestand; Modell; gemeinsame Identität",
+          "EN": "Reality; model; shared identity"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Derselbe Informationsfluss in anderen Anlagen",
+        "EN": "The same information flow in other assets"
+      },
+      "section7_intro": {
+        "DE": "Eine eindeutige Kennung hält den Informationsweg zusammen. So führt die Modellstelle zur Prüfung und die Entscheidung wieder zum richtigen Arbeitsstand zurück.",
+        "EN": "A unique identifier holds the information route together. The model location leads to the review, and the decision returns to the correct work status."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "SuedLink; Trassenidentität",
+            "EN": "SuedLink; route identity"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Bahn; Abschnitt zuordnen",
+            "EN": "Rail; identify the section"
+          },
+          "narrative_position": 2,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Funkturm; Modellbezug",
+            "EN": "Funkturm; model reference"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "18",
+        "label": {
+          "DE": "Verwandten Planlauf am Frankfurt Hbf ansehen",
+          "EN": "Explore the related Frankfurt Hbf drawing workflow"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-intelligence",
+          "case": "18",
+          "from": "13"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "07",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "related_applications"
+    },
+    "14": {
+      "slug": "engineering-recruiting",
+      "stream_page": "08",
+      "canonical_case_page": "19",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "19",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "UC07; zwei Aufgaben; zwei Rollen",
+          "EN": "UC07; two needs; two roles"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Rollen öffnen; Besetzung prüfen; Passung lesen",
+        "EN": "Open roles; review appointments; inspect fit"
+      },
+      "section7_intro": {
+        "DE": "Die liegen gebliebenen Freigaben und die laufende Registerpflege verlangen unterschiedliche Rollen. Anforderungen, Nachweise und Besetzungsentscheidungen bleiben deshalb getrennt nachvollziehbar.",
+        "EN": "Delayed approvals and ongoing register maintenance require different roles. Requirements, evidence and hiring decisions therefore remain separately traceable."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Zwei Rollen öffnen",
+            "EN": "Open the two roles"
+          },
+          "narrative_position": 1,
+          "target_page": "19",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Besetzung prüfen",
+            "EN": "Review the appointments"
+          },
+          "narrative_position": 2,
+          "target_page": "19",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Anforderungen abgleichen",
+            "EN": "Check requirements"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "19",
+        "label": {
+          "DE": "Zwei Rollen im Bahnszenario ansehen",
+          "EN": "Explore the two-role rail scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "19",
+        "label": {
+          "DE": "Zwei Rollen im Bahnszenario ansehen",
+          "EN": "Explore the two-role rail scenario"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-management",
+          "case": "19",
+          "from": "14"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "08",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "15": {
+      "slug": "digital-teams",
+      "stream_page": "08",
+      "canonical_case_page": "20",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "20",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Projektteam; Mandat; verlässlicher Betrieb",
+          "EN": "Project team; mandate; dependable operation"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Prüfen; koordinieren; technisch übergeben",
+        "EN": "Review; coordinate; hand over to operations"
+      },
+      "section7_intro": {
+        "DE": "Kapazität allein betreibt noch keinen Prozess. Rollen, Vertretung und Übergabe verbinden das Team mit den wiederkehrenden Aufgaben; die Nachmessung zeigt, was tatsächlich abgedeckt ist.",
+        "EN": "Capacity alone does not run a process. Roles, cover and handover connect the team to recurring tasks; follow-up measurement shows what is actually covered."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Planprüfung organisieren",
+            "EN": "Organise drawing review"
+          },
+          "narrative_position": 1,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Arbeit koordinieren",
+            "EN": "Coordinate the work"
+          },
+          "narrative_position": 2,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Technisch übergeben",
+            "EN": "Hand over to operations"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-management",
+          "case": "20",
+          "from": "15"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "08",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "16": {
+      "slug": "talent-matching",
+      "stream_page": "09",
+      "canonical_case_page": "21",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "21",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "UC06; Schutztechnik für die Inbetriebnahme",
+          "EN": "UC06; commissioning protection engineering"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Nachweis; Vergleich; Freigabe",
+        "EN": "Evidence; comparison; approval"
+      },
+      "section7_intro": {
+        "DE": "Vom Arbeitspaket aus werden Nachweise und Verfügbarkeit geprüft. Die begründete Auswahl führt zur Besetzung; deren tatsächlicher Beitrag wird später gegen das vereinbarte Ziel geprüft.",
+        "EN": "Starting from the work package, evidence and availability are reviewed. The reasoned selection leads to hiring; its actual contribution is later checked against the agreed goal."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Nachweise prüfen",
+            "EN": "Review evidence"
+          },
+          "narrative_position": 1,
+          "target_page": "21",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Passung vergleichen",
+            "EN": "Compare role fit"
+          },
+          "narrative_position": 2,
+          "target_page": "21",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Menschliche Freigabe",
+            "EN": "Human approval"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "21",
+        "label": {
+          "DE": "Schutztechnik-Matching ansehen",
+          "EN": "Explore protection-engineering matching"
+        }
+      },
+      "final_primary": {
+        "target_page": "21",
+        "label": {
+          "DE": "Schutztechnik-Matching ansehen",
+          "EN": "Explore protection-engineering matching"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-intelligence",
+          "case": "21",
+          "from": "16"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "09",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence"
+    },
+    "17": {
+      "slug": "our-work",
+      "role": "case-hub",
+      "primary_targets": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "intro": {
+        "DE": "Jeder Anwendungsfall folgt derselben Frage: Welche Arbeit stockt, welche Entscheidung verändert sie und woran wird die Wirkung geprüft?",
+        "EN": "Each use case follows the same question: which work is blocked, which decision changes it and how will the impact be assessed?"
+      },
+      "impact_link": {
+        "target_page": "22",
+        "label": {
+          "DE": "Wirkung und ROI nachvollziehen",
+          "EN": "Trace impact and ROI"
+        }
+      }
+    },
+    "18": {
+      "slug": "signature-plan-process",
+      "stream_page": "06",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Hbf B-Ebene; Revisionsentscheidung",
+          "EN": "Hbf Level B; revision decision"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Dieselbe Unterlage bis zur Freigabe",
+        "EN": "The same drawing through release"
+      },
+      "section7_intro": {
+        "DE": "Dieselben Unterlagen bleiben vom Register über die Prüfung bis zur Freigabe verbunden. Erst danach wird die Wirkung auf Wartezeit, Aufwand und Rückgaben bewertet.",
+        "EN": "The same documents remain connected from the register through review to release. Only then is their effect on waiting time, effort and returns evaluated."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Revision im Register",
+            "EN": "Revision in the register"
+          },
+          "narrative_position": 1,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Bedingung beantworten",
+            "EN": "Resolve the condition"
+          },
+          "narrative_position": 2,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Freigegebene Ausgabe",
+            "EN": "Released drawing issue"
+          },
+          "narrative_position": 3,
+          "target_page": "23",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "23",
+        "label": {
+          "DE": "Wirkung und ROI prüfen",
+          "EN": "Review impact and ROI"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-management",
+          "case": "18",
+          "from": "18"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "06",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_click_policy": "Each thumbnail is a story step. Use a single explicitly labelled original demo action for actual interaction; keep the case-to-impact action common. Do not send thumbnails to Figma or private source storage.",
+      "gallery_mode": "sequence"
+    },
+    "19": {
+      "slug": "ai-complex-projects",
+      "stream_page": "08",
+      "canonical_case_page": "19",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "19",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Railway electrification project; UC07",
+          "EN": "Railway electrification project; UC07"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "AI erklärt; Rollen werden geprüft; Mensch entscheidet",
+        "EN": "AI explains; roles are reviewed; a person decides"
+      },
+      "section7_intro": {
+        "DE": "Higherd AI macht den Rollenbedarf aus der beschriebenen Arbeit sichtbar. Die Projektleitung prüft die Anforderungen und die zwei Besetzungen; die spätere Messung prüft die Abdeckung der Arbeit.",
+        "EN": "Higherd AI makes role needs visible from the described work. The project lead reviews the requirements and both appointments; later measurement checks whether the work is covered."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Arbeitsbedarf erklären",
+            "EN": "Explain the work need"
+          },
+          "narrative_position": 1,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Rollen konkretisieren",
+            "EN": "Define the roles"
+          },
+          "narrative_position": 2,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Nachweise abgleichen",
+            "EN": "Check the evidence"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "19",
+        "label": {
+          "DE": "Zwei Rollen im Bahnszenario ansehen",
+          "EN": "Explore the two-role rail scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "24",
+        "label": {
+          "DE": "Wirkung nach der Besetzung prüfen",
+          "EN": "Review impact after the appointment"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-management",
+          "case": "19",
+          "from": "19"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "08",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_click_policy": "Each thumbnail is a story step. Use a single explicitly labelled original demo action for actual interaction; keep the case-to-impact action common. Do not send thumbnails to Figma or private source storage.",
+      "gallery_mode": "sequence"
+    },
+    "20": {
+      "slug": "strategic-personal-planning",
+      "stream_page": "09",
+      "canonical_case_page": "20",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "20",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Gateway Gardens; Teamkapazität",
+          "EN": "Gateway Gardens; team capacity"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Zwei Optionen; gemeinsame Entscheidungskriterien",
+        "EN": "Two options; shared decision criteria"
+      },
+      "section7_intro": {
+        "DE": "39 Stunden für eine neue Leitung werden mit 16 intern zugeordneten Stunden verglichen; 23 Stunden bleiben im Herkunftsprojekt. Beide Optionen bleiben an dieselben Ziele und Annahmen gebunden.",
+        "EN": "A new lead with 39 hours is compared with 16 internally allocated hours; 23 hours remain in the originating project. Both options stay tied to the same goals and assumptions."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Option A; intern verstärken",
+            "EN": "Option A; internal support"
+          },
+          "narrative_position": 1,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Option B; extern besetzen",
+            "EN": "Option B; external hire"
+          },
+          "narrative_position": 2,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Verfügbarkeit prüfen",
+            "EN": "Review availability"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "24",
+        "label": {
+          "DE": "Wirkung nach der Besetzung prüfen",
+          "EN": "Review impact after the appointment"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-intelligence",
+          "case": "20",
+          "from": "20"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "09",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_click_policy": "Each thumbnail is a story step. Use a single explicitly labelled original demo action for actual interaction; keep the case-to-impact action common. Do not send thumbnails to Figma or private source storage.",
+      "gallery_mode": "sequence",
+      "gallery_structure": "branch comparison; never imply that the two staffing options happen sequentially"
+    },
+    "21": {
+      "slug": "matching-key-components",
+      "stream_page": "09",
+      "canonical_case_page": "21",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "21",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "UC06; WP-EL-042; Inbetriebnahme",
+          "EN": "UC06; WP-EL-042; commissioning"
+        },
+        "linked_case_relationship": "same_named_case_or_explicit_scenario"
+      },
+      "section7_heading": {
+        "DE": "Nachweis; Teamwirkung; Freigabe",
+        "EN": "Evidence; team contribution; approval"
+      },
+      "section7_intro": {
+        "DE": "Zwei Vollzeitäquivalente werden innerhalb von acht Wochen benötigt. Anforderung, fachlicher Nachweis und Verfügbarkeit führen zur Auswahl; die Teamprojektion bleibt eine getrennte Annahme.",
+        "EN": "Two full-time equivalents are needed within eight weeks. Requirements, technical evidence and availability lead to selection; the team projection remains a separate assumption."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Eignung nachweisen",
+            "EN": "Verify role evidence"
+          },
+          "narrative_position": 1,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Teamwirkung modellieren",
+            "EN": "Model the team contribution"
+          },
+          "narrative_position": 2,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Besetzung freigeben",
+            "EN": "Approve the appointment"
+          },
+          "narrative_position": 3,
+          "target_page": "24",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "21",
+        "label": {
+          "DE": "Schutztechnik-Matching ansehen",
+          "EN": "Explore protection-engineering matching"
+        }
+      },
+      "final_primary": {
+        "target_page": "24",
+        "label": {
+          "DE": "Wirkung nach der Besetzung prüfen",
+          "EN": "Review impact after the appointment"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-intelligence",
+          "case": "21",
+          "from": "21"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "09",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_click_policy": "Each thumbnail is a story step. Use a single explicitly labelled original demo action for actual interaction; keep the case-to-impact action common. Do not send thumbnails to Figma or private source storage.",
+      "gallery_mode": "sequence"
+    },
+    "22": {
+      "slug": "business-impact",
+      "role": "impact-hub",
+      "primary_targets": [
+        "23",
+        "24"
+      ],
+      "intro": {
+        "DE": "Die Wirkung gehört zum Anwendungsfall. Verbinden Sie Ausgangswert, Entscheidung, Aufwand und Nachmessung; prüfen Sie anschließend, was sich auf Ihr Projekt übertragen lässt.",
+        "EN": "Impact belongs to the use case. Connect the baseline, decision, effort and follow-up measurement; then assess what applies to your project."
+      },
+      "back_to_cases": {
+        "target_page": "17",
+        "label": {
+          "DE": "Zugehörige Anwendungsfälle ansehen",
+          "EN": "Explore the associated use cases"
+        }
+      }
+    },
+    "23": {
+      "slug": "project-workflow-performance",
+      "stream_page": "07",
+      "canonical_case_page": "18",
+      "impact_page": "23",
+      "story_scope": {
+        "case_page": "18",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Prozesswirkung; Ausgangswert und Rückmeldung",
+          "EN": "Process impact; baseline and feedback"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Messlogik auf weitere Arbeitspakete übertragen",
+        "EN": "Apply the measurement logic to other packages"
+      },
+      "section7_intro": {
+        "DE": "Eingang und Freigabe liefern Zeitpunkte; erfasste Arbeit liefert Aufwand. Vergleichbare Vorgänge zeigen die Veränderung und begründen, ob der nächste Abschnitt mit demselben Ablauf starten soll.",
+        "EN": "Receipt and release supply timestamps; recorded work supplies effort. Comparable cases reveal the change and support the decision to use the same process on the next section."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Prüfqualität messen",
+            "EN": "Measure review quality"
+          },
+          "narrative_position": 1,
+          "target_page": "18",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Konverter; gleicher Maßstab",
+            "EN": "Converter; same measure"
+          },
+          "narrative_position": 2,
+          "target_page": "07",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Logistik; gleicher Maßstab",
+            "EN": "Logistics; same measure"
+          },
+          "narrative_position": 3,
+          "target_page": "25",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "18",
+        "label": {
+          "DE": "Planlauf im Bahnhofsbeispiel ansehen",
+          "EN": "Explore the station drawing workflow"
+        }
+      },
+      "final_primary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Ausgangswert besprechen",
+          "EN": "Discuss your own baseline"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "project-intelligence",
+          "case": "18",
+          "from": "23"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "07",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "related_applications"
+    },
+    "24": {
+      "slug": "workforce-matching-performance",
+      "stream_page": "09",
+      "canonical_case_page": "20",
+      "impact_page": "24",
+      "story_scope": {
+        "case_page": "20",
+        "must_remain_one_source_story": true,
+        "related_projects_rule": "A different project may appear only as an explicitly labelled related application, never as the next proof step of this case.",
+        "visual_case_tag": {
+          "DE": "Workforce; Entscheidung und Nachmessung",
+          "EN": "Workforce; decision and measurement"
+        },
+        "linked_case_relationship": "related_application"
+      },
+      "section7_heading": {
+        "DE": "Vergleichen; beobachten; neu entscheiden",
+        "EN": "Compare; observe; decide again"
+      },
+      "section7_intro": {
+        "DE": "Rollenabdeckung und verfügbare Stunden werden nach dem vereinbarten Zeitraum geprüft. Der Vergleich mit Ausgangswert und Szenario entscheidet, ob die Maßnahme beibehalten, angepasst oder erweitert wird.",
+        "EN": "Role coverage and available hours are checked after the agreed period. Comparison with the baseline and scenario informs whether the measure is retained, adjusted or extended."
+      },
+      "gallery": [
+        {
+          "role": "gallery-1",
+          "caption": {
+            "DE": "Szenarien vergleichen",
+            "EN": "Compare scenarios"
+          },
+          "narrative_position": 1,
+          "target_page": "20",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-2",
+          "caption": {
+            "DE": "Entwicklung nachmessen",
+            "EN": "Measure subsequent change"
+          },
+          "narrative_position": 2,
+          "target_page": "09",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        },
+        {
+          "role": "gallery-3",
+          "caption": {
+            "DE": "Entscheidung aktualisieren",
+            "EN": "Update the decision"
+          },
+          "narrative_position": 3,
+          "target_page": "25",
+          "target_policy": "Match the exact depicted state before adopting this caption; these are narrative roles, not permission to relabel an unrelated screen."
+        }
+      ],
+      "case_cta": {
+        "target_page": "20",
+        "label": {
+          "DE": "Gateway-Gardens-Szenario ansehen",
+          "EN": "Explore the Gateway Gardens scenario"
+        }
+      },
+      "final_primary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Ausgangswert besprechen",
+          "EN": "Discuss your own baseline"
+        }
+      },
+      "final_secondary": {
+        "target_page": "25",
+        "label": {
+          "DE": "Eigenen Anwendungsfall besprechen",
+          "EN": "Discuss your own use case"
+        },
+        "query": {
+          "interest": "workforce-intelligence",
+          "case": "20",
+          "from": "24"
+        }
+      },
+      "return_to_offer": {
+        "target_page": "09",
+        "label": {
+          "DE": "Passendes Angebot ansehen",
+          "EN": "Explore the relevant offer"
+        }
+      },
+      "gallery_mode": "sequence",
+      "roi_panel_copy": {
+        "source_file": "roi-evidence.json",
+        "source_key": "commercial_800",
+        "source_verified": true,
+        "scope": "Illustrative multinational buyer, annual software-related business case; not the outcome of a named use case or an entire transformation programme.",
+        "eyebrow": {
+          "DE": "WIRKUNG VOR DER ENTSCHEIDUNG PRÜFEN",
+          "EN": "TEST THE IMPACT BEFORE THE DECISION"
+        },
+        "heading": {
+          "DE": "Was braucht es für mehr als 800% ROI?",
+          "EN": "What would it take to exceed 800% ROI?"
+        },
+        "body": {
+          "DE": "Verknüpfen Sie Ihre Personalentscheidung mit dem erwarteten Nutzen und den vollständigen Kosten. Ändern Sie die Annahmen, vergleichen Sie Szenarien und prüfen Sie nach der Umsetzung, was tatsächlich eingetreten ist.",
+          "EN": "Connect the workforce decision to expected benefits and full costs. Change the assumptions, compare scenarios and check what actually happens after implementation."
+        },
+        "metric": {
+          "DE": "800% Netto-ROI · Modellziel",
+          "EN": "800% net ROI · modelled target"
+        },
+        "metric_detail": {
+          "DE": "Bei 1,2 Mio. € jährlichen Gesamtkosten liegt die Schwelle bei 10,8 Mio. € zurechenbarem Jahresnutzen.",
+          "EN": "With €1.2M in total annual costs, the threshold is €10.8M in attributable annual benefits."
+        },
+        "evidence_note": {
+          "DE": "Illustrative Modellrechnung; kein gemessenes Kundenergebnis.",
+          "EN": "Illustrative scenario; not a measured customer result."
+        },
+        "return_step": {
+          "DE": "Ergebnis messen · Annahmen aktualisieren",
+          "EN": "Measure the outcome · Update assumptions"
+        },
+        "render_rule": "Render numerical copy only with the source classification, period, total cost and attributable benefit visible. At €10.8M benefit the model equals 800%; exceeding 800% requires more than €10.8M under the same assumptions.",
+        "id": "roi-model",
+        "cta": {
+          "target_page": "25",
+          "label": {
+            "DE": "Eigenen Business Case prüfen",
+            "EN": "Test your business case"
+          },
+          "query": {
+            "interest": "workforce-intelligence",
+            "from": "24",
+            "scenario": "commercial_800"
+          }
+        }
+      }
+    },
+    "25": {
+      "slug": "contact",
+      "role": "contextual-discovery",
+      "primary_targets": [
+        "05",
+        "17"
+      ],
+      "intro": {
+        "DE": "Bringen Sie den Anwendungsfall mit, bei dem Sie sich wiedererkannt haben. Gemeinsam klären wir Ausgangslage, Verantwortliche, Ziel und den ersten prüfbaren Schritt.",
+        "EN": "Bring the use case that resembles your own work. Together we will agree the baseline, accountable people, goal and the first verifiable step."
+      },
+      "read_query": [
+        "interest",
+        "case",
+        "from",
+        "scenario"
+      ],
+      "existing_fields": {
+        "stream_select": "requestType",
+        "subject": "subject"
+      },
+      "prefill_rule": "Only accept the four known stream slugs and known page IDs; fill requestType and a localized visible subject from trusted lookup strings. Use textContent/value, not HTML injection. Never overwrite user-entered values. Add a contextual return-to-case link using the same whitelist. If the whitelisted scenario commercial_800 is present, name the illustrative commercial model in the subject. Do not assign the 800% target to the selected operational case or a pictured project.",
+      "delivery_truth": "The current form is a mailto preparation form. Do not claim CRM submission, booked appointment or automatic follow-up without the actual integration.",
+      "scenario_lookup": {
+        "commercial_800": {
+          "DE": "Illustrativer Workforce Business Case · Nutzen und Kosten prüfen",
+          "EN": "Illustrative workforce business case · Review benefits and costs"
+        }
+      }
+    },
+    "26": {
+      "slug": "privacy",
+      "role": "legal",
+      "primary_targets": [
+        "25",
+        "01"
+      ],
+      "rule": "Keep legal content/status accurate. Do not add a marketing picture or ROI claim."
+    },
+    "27": {
+      "slug": "terms",
+      "role": "legal",
+      "primary_targets": [
+        "25",
+        "01"
+      ],
+      "rule": "Keep legal content/status accurate. Do not add a marketing picture or ROI claim."
+    }
+  }
+}

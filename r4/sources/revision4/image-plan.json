@@ -1,0 +1,2913 @@
+{
+  "revision": 4,
+  "status": "implemented_and_verified",
+  "placements": {
+    "03": {
+      "environment": "photo_unterweser",
+      "challenge": "converter_foundations",
+      "evidence": "converter_site_context",
+      "gallery-1": {
+        "asset": "transformer_detail",
+        "caption": {
+          "DE": "Bauteil abgrenzen",
+          "EN": "Define the component"
+        }
+      },
+      "gallery-2": {
+        "asset": "switchgear_gallery",
+        "caption": {
+          "DE": "Schnittstelle prüfen",
+          "EN": "Check the interface"
+        }
+      },
+      "gallery-3": {
+        "asset": "governance",
+        "caption": {
+          "DE": "Verantwortung festlegen",
+          "EN": "Assign responsibility"
+        }
+      }
+    },
+    "04": {
+      "environment": "people_infrastructure_decision_team",
+      "challenge": "governance",
+      "evidence": "uc04_client_approval",
+      "gallery-1": {
+        "asset": "measure_release",
+        "caption": {
+          "DE": "Freigabezeit erfassen",
+          "EN": "Record release time"
+        }
+      },
+      "gallery-2": {
+        "asset": "measure_comparison",
+        "caption": {
+          "DE": "Aufwand vergleichen",
+          "EN": "Compare effort"
+        }
+      },
+      "gallery-3": {
+        "asset": "measure_quality",
+        "caption": {
+          "DE": "Prüfqualität rückmelden",
+          "EN": "Review quality"
+        }
+      }
+    },
+    "06": {
+      "environment": "gateway_airport_aerial",
+      "challenge": "gateway_canopy_photo_wide",
+      "evidence": "capacity",
+      "gallery-1": {
+        "asset": "gateway_canopy_photo_close",
+        "caption": {
+          "DE": "Montagedetail verstehen",
+          "EN": "Read the assembly detail"
+        }
+      },
+      "gallery-2": {
+        "asset": "gateway_canopy_photo_mid",
+        "caption": {
+          "DE": "Bauabschnitt koordinieren",
+          "EN": "Coordinate the work area"
+        }
+      },
+      "gallery-3": {
+        "asset": "gateway_station_photo",
+        "caption": {
+          "DE": "Nutzungskontext sehen",
+          "EN": "See the operating context"
+        }
+      }
+    },
+    "07": {
+      "environment": "portal_wide",
+      "challenge": "portal_cut",
+      "evidence": "overview",
+      "gallery-1": {
+        "asset": "model",
+        "caption": {
+          "DE": "Im Modell lokalisieren",
+          "EN": "Locate in the model"
+        }
+      },
+      "gallery-2": {
+        "asset": "drawing",
+        "caption": {
+          "DE": "Am Plan prüfen",
+          "EN": "Review on the drawing"
+        }
+      },
+      "gallery-3": {
+        "asset": "task",
+        "caption": {
+          "DE": "Nächste Aufgabe zuweisen",
+          "EN": "Assign the next task"
+        }
+      }
+    },
+    "08": {
+      "environment": "people_site_plan_review",
+      "challenge": "people_substation_phone_tablet",
+      "evidence": "handover",
+      "gallery-1": {
+        "asset": "people_site_leadership",
+        "caption": {
+          "DE": "Mandat abstimmen",
+          "EN": "Agree the mandate"
+        }
+      },
+      "gallery-2": {
+        "asset": "people_substation_day_review",
+        "caption": {
+          "DE": "Arbeit vor Ort prüfen",
+          "EN": "Review the work on site"
+        }
+      },
+      "gallery-3": {
+        "asset": "people_substation_sunset_review",
+        "caption": {
+          "DE": "Rückmeldung einholen",
+          "EN": "Get field feedback"
+        }
+      }
+    },
+    "09": {
+      "environment": "wi_enterprise_overview",
+      "challenge": "wi_project_alignment",
+      "evidence": "wi_workforce_measures",
+      "gallery-1": {
+        "asset": "wi_scenario_baseline",
+        "caption": {
+          "DE": "Ausgangswert setzen",
+          "EN": "Set the baseline"
+        }
+      },
+      "gallery-2": {
+        "asset": "wi_scenario_comparison",
+        "caption": {
+          "DE": "Alternativen vergleichen",
+          "EN": "Compare alternatives"
+        }
+      },
+      "gallery-3": {
+        "asset": "wi_scenario_handoff",
+        "caption": {
+          "DE": "Entscheidung übergeben",
+          "EN": "Hand over the decision"
+        }
+      }
+    },
+    "10": {
+      "environment": "s21",
+      "challenge": "s21_perspective",
+      "evidence": "pdf",
+      "gallery-1": {
+        "asset": "s21_section",
+        "caption": {
+          "DE": "Dasselbe Wandmotiv im konzeptionellen Schnitt",
+          "EN": "The same wall motif in conceptual section"
+        }
+      },
+      "gallery-2": {
+        "asset": "workflow",
+        "caption": {
+          "DE": "Prüfweg festlegen",
+          "EN": "Define the review route"
+        }
+      },
+      "gallery-3": {
+        "asset": "wtasks",
+        "caption": {
+          "DE": "Aufgabe übernehmen",
+          "EN": "Take ownership of the task"
+        }
+      }
+    },
+    "11": {
+      "environment": "hbf_whole",
+      "challenge": "hbf",
+      "evidence": "uc04_register",
+      "gallery-1": {
+        "asset": "uc04_m04",
+        "caption": {
+          "DE": "Bedingung in Revision A",
+          "EN": "Condition in revision A"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc04_review_b",
+        "caption": {
+          "DE": "Antwort in Revision B",
+          "EN": "Response in revision B"
+        }
+      },
+      "gallery-3": {
+        "asset": "uc04_release",
+        "caption": {
+          "DE": "Ausgabe freigeben",
+          "EN": "Release the drawing"
+        }
+      }
+    },
+    "12": {
+      "environment": "people_site_plan_review",
+      "challenge": "people_site_plan_detail",
+      "evidence": "workflow",
+      "gallery-1": {
+        "asset": "pdf",
+        "caption": {
+          "DE": "Unterlage strukturieren",
+          "EN": "Structure the document"
+        }
+      },
+      "gallery-2": {
+        "asset": "wtasks",
+        "caption": {
+          "DE": "Prüfaufgabe verfolgen",
+          "EN": "Track the review task"
+        }
+      },
+      "gallery-3": {
+        "asset": "source",
+        "caption": {
+          "DE": "Quelle zuordnen",
+          "EN": "Map the source"
+        }
+      }
+    },
+    "13": {
+      "environment": "photo_plant",
+      "challenge": "plant",
+      "evidence": "source",
+      "gallery-1": {
+        "asset": "cable",
+        "caption": {
+          "DE": "SuedLink; Trassenidentität",
+          "EN": "SuedLink; route identity"
+        }
+      },
+      "gallery-2": {
+        "asset": "rail_hamburg_hannover",
+        "caption": {
+          "DE": "Bahn; Abschnitt zuordnen",
+          "EN": "Rail; identify the section"
+        }
+      },
+      "gallery-3": {
+        "asset": "funkturm",
+        "caption": {
+          "DE": "Funkturm; Modellbezug",
+          "EN": "Funkturm; model reference"
+        }
+      }
+    },
+    "14": {
+      "environment": "service_rail_team",
+      "challenge": "people_digital_site_engineer",
+      "evidence": "uc07_job_requirements",
+      "gallery-1": {
+        "asset": "uc07_job_board",
+        "caption": {
+          "DE": "Zwei Rollen öffnen",
+          "EN": "Open the two roles"
+        }
+      },
+      "gallery-2": {
+        "asset": "hiring",
+        "caption": {
+          "DE": "Besetzung prüfen",
+          "EN": "Review the appointments"
+        }
+      },
+      "gallery-3": {
+        "asset": "match",
+        "caption": {
+          "DE": "Anforderungen abgleichen",
+          "EN": "Check requirements"
+        }
+      }
+    },
+    "15": {
+      "environment": "people_site_four_person_review",
+      "challenge": "people_site_leadership",
+      "evidence": "handover",
+      "gallery-1": {
+        "asset": "service_bim_review",
+        "caption": {
+          "DE": "Planprüfung organisieren",
+          "EN": "Organise drawing review"
+        }
+      },
+      "gallery-2": {
+        "asset": "service_team_planning",
+        "caption": {
+          "DE": "Arbeit koordinieren",
+          "EN": "Coordinate the work"
+        }
+      },
+      "gallery-3": {
+        "asset": "people_turbine_maintenance",
+        "caption": {
+          "DE": "Technisch übergeben",
+          "EN": "Hand over to operations"
+        }
+      }
+    },
+    "16": {
+      "environment": "uc06_requirement",
+      "challenge": "uc06_candidate_discovery",
+      "evidence": "uc06_shortlist",
+      "gallery-1": {
+        "asset": "uc06_evidence_assessment",
+        "caption": {
+          "DE": "Nachweise prüfen",
+          "EN": "Review evidence"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc6report",
+        "caption": {
+          "DE": "Passung vergleichen",
+          "EN": "Compare role fit"
+        }
+      },
+      "gallery-3": {
+        "asset": "uc06_hiring_review",
+        "caption": {
+          "DE": "Menschliche Freigabe",
+          "EN": "Human approval"
+        }
+      }
+    },
+    "18": {
+      "environment": "photo_hbf",
+      "challenge": "uc04_m04",
+      "evidence": "uc04_client_approval",
+      "gallery-1": {
+        "asset": "uc04_register",
+        "caption": {
+          "DE": "Revision im Register",
+          "EN": "Revision in the register"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc04_review_b",
+        "caption": {
+          "DE": "Bedingung beantworten",
+          "EN": "Resolve the condition"
+        }
+      },
+      "gallery-3": {
+        "asset": "uc04_release",
+        "caption": {
+          "DE": "Freigegebene Ausgabe",
+          "EN": "Released drawing issue"
+        }
+      }
+    },
+    "19": {
+      "environment": "rail",
+      "challenge": "uc07_job_requirements",
+      "evidence": "hiring",
+      "gallery-1": {
+        "asset": "uc07_higherd_ai_answer",
+        "caption": {
+          "DE": "Arbeitsbedarf erklären",
+          "EN": "Explain the work need"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc07_job_board",
+        "caption": {
+          "DE": "Rollen konkretisieren",
+          "EN": "Define the roles"
+        }
+      },
+      "gallery-3": {
+        "asset": "match",
+        "caption": {
+          "DE": "Nachweise abgleichen",
+          "EN": "Check the evidence"
+        }
+      }
+    },
+    "20": {
+      "environment": "gateway_district_aerial",
+      "challenge": "gateway_cutaway",
+      "evidence": "uc09_current_team",
+      "gallery-1": {
+        "asset": "capacity",
+        "caption": {
+          "DE": "Option A; intern verstärken",
+          "EN": "Option A; internal support"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc09_hiring_39h",
+        "caption": {
+          "DE": "Option B; extern besetzen",
+          "EN": "Option B; external hire"
+        }
+      },
+      "gallery-3": {
+        "asset": "team",
+        "caption": {
+          "DE": "Verfügbarkeit prüfen",
+          "EN": "Review availability"
+        }
+      }
+    },
+    "21": {
+      "environment": "converter",
+      "challenge": "uc6gap",
+      "evidence": "uc06_shortlist",
+      "gallery-1": {
+        "asset": "uc06_evidence_assessment",
+        "caption": {
+          "DE": "Eignung nachweisen",
+          "EN": "Verify role evidence"
+        }
+      },
+      "gallery-2": {
+        "asset": "uc6projection",
+        "caption": {
+          "DE": "Teamwirkung modellieren",
+          "EN": "Model the team contribution"
+        }
+      },
+      "gallery-3": {
+        "asset": "uc06_hiring_review",
+        "caption": {
+          "DE": "Besetzung freigeben",
+          "EN": "Approve the appointment"
+        }
+      }
+    },
+    "23": {
+      "environment": "riederwald",
+      "challenge": "measure_comparison",
+      "evidence": "measure_release",
+      "gallery-1": {
+        "asset": "measure_quality",
+        "caption": {
+          "DE": "Prüfqualität messen",
+          "EN": "Measure review quality"
+        }
+      },
+      "gallery-2": {
+        "asset": "converter_construction",
+        "caption": {
+          "DE": "Konverter; gleicher Maßstab",
+          "EN": "Converter; same measure"
+        }
+      },
+      "gallery-3": {
+        "asset": "logistics_gera",
+        "caption": {
+          "DE": "Logistik; gleicher Maßstab",
+          "EN": "Logistics; same measure"
+        }
+      }
+    },
+    "24": {
+      "environment": "people_infrastructure_decision_team",
+      "challenge": "measure_work",
+      "evidence": "measure_scenarios",
+      "gallery-1": {
+        "asset": "wi_scenario_comparison",
+        "caption": {
+          "DE": "Szenarien vergleichen",
+          "EN": "Compare scenarios"
+        }
+      },
+      "gallery-2": {
+        "asset": "measure_followup",
+        "caption": {
+          "DE": "Entwicklung nachmessen",
+          "EN": "Measure subsequent change"
+        }
+      },
+      "gallery-3": {
+        "asset": "wi_scenario_handoff",
+        "caption": {
+          "DE": "Entscheidung aktualisieren",
+          "EN": "Update the decision"
+        }
+      }
+    },
+    "01": {
+      "hero": "rail_viaduct_context",
+      "product-preview": "portal",
+      "higherd-ai": "uc07_higherd_ai_answer"
+    },
+    "01-streams": {
+      "active-tab": "wi_enterprise_overview"
+    },
+    "02": {
+      "hub-card-03": "converter_construction",
+      "hub-card-04": "darmstadt_bridge",
+      "hub-card-12": "cassella_crossing",
+      "hub-card-13": "photo_funkturm",
+      "hub-card-14": "service_rail_team",
+      "hub-card-16": "uc06_candidate_discovery",
+      "hub-card-10": "logistics_achim",
+      "hub-card-15": "gateway_tunnel_section"
+    },
+    "05": {
+      "offer-card-06": "canopy",
+      "offer-card-07": "portal_wide",
+      "offer-card-08": "people_site_four_person_review",
+      "offer-card-09": "wi_workforce_measures"
+    },
+    "17": {
+      "hub-card-18": "photo_hbf",
+      "hub-card-19": "rail",
+      "hub-card-20": "photo_gateway",
+      "hub-card-21": "uc6gap"
+    },
+    "22": {
+      "hub-card-23": "logistics_gera",
+      "hub-card-24": "measure_work"
+    }
+  },
+  "home_product_tabs": [
+    {
+      "asset": "portal",
+      "label": {
+        "DE": "01 PROJEKT",
+        "EN": "01 PROJECT"
+      }
+    },
+    {
+      "asset": "model",
+      "label": {
+        "DE": "02 MODELL",
+        "EN": "02 MODEL"
+      }
+    },
+    {
+      "asset": "drawing",
+      "label": {
+        "DE": "03 PRÜFUNG",
+        "EN": "03 REVIEW"
+      }
+    },
+    {
+      "asset": "task",
+      "label": {
+        "DE": "04 NÄCHSTER SCHRITT",
+        "EN": "04 NEXT ACTION"
+      }
+    }
+  ],
+  "home_stream_tabs": {
+    "06": "gateway_canopy_photo_mid",
+    "07": "overview",
+    "08": "people_substation_day_review",
+    "09": "wi_enterprise_overview"
+  },
+  "family_overrides": {
+    "plant": "charlottenburg_plant",
+    "photo_plant": "charlottenburg_plant",
+    "uc6report": "uc6report",
+    "uc6projection": "uc6report"
+  },
+  "statistics": {
+    "placements_per_language": 142,
+    "unique_assets": 96,
+    "visual_families": 88,
+    "max_family_uses": 2,
+    "project_assets_used": 39
+  },
+  "uses": [
+    {
+      "page": "03",
+      "role": "environment",
+      "asset": "photo_unterweser"
+    },
+    {
+      "page": "03",
+      "role": "challenge",
+      "asset": "converter_foundations"
+    },
+    {
+      "page": "03",
+      "role": "evidence",
+      "asset": "converter_site_context"
+    },
+    {
+      "page": "03",
+      "role": "gallery-1",
+      "asset": "transformer_detail"
+    },
+    {
+      "page": "03",
+      "role": "gallery-2",
+      "asset": "switchgear_gallery"
+    },
+    {
+      "page": "03",
+      "role": "gallery-3",
+      "asset": "governance"
+    },
+    {
+      "page": "04",
+      "role": "environment",
+      "asset": "people_infrastructure_decision_team"
+    },
+    {
+      "page": "04",
+      "role": "challenge",
+      "asset": "governance"
+    },
+    {
+      "page": "04",
+      "role": "evidence",
+      "asset": "uc04_client_approval"
+    },
+    {
+      "page": "04",
+      "role": "gallery-1",
+      "asset": "measure_release"
+    },
+    {
+      "page": "04",
+      "role": "gallery-2",
+      "asset": "measure_comparison"
+    },
+    {
+      "page": "04",
+      "role": "gallery-3",
+      "asset": "measure_quality"
+    },
+    {
+      "page": "06",
+      "role": "environment",
+      "asset": "gateway_airport_aerial"
+    },
+    {
+      "page": "06",
+      "role": "challenge",
+      "asset": "gateway_canopy_photo_wide"
+    },
+    {
+      "page": "06",
+      "role": "evidence",
+      "asset": "capacity"
+    },
+    {
+      "page": "06",
+      "role": "gallery-1",
+      "asset": "gateway_canopy_photo_close"
+    },
+    {
+      "page": "06",
+      "role": "gallery-2",
+      "asset": "gateway_canopy_photo_mid"
+    },
+    {
+      "page": "06",
+      "role": "gallery-3",
+      "asset": "gateway_station_photo"
+    },
+    {
+      "page": "07",
+      "role": "environment",
+      "asset": "portal_wide"
+    },
+    {
+      "page": "07",
+      "role": "challenge",
+      "asset": "portal_cut"
+    },
+    {
+      "page": "07",
+      "role": "evidence",
+      "asset": "overview"
+    },
+    {
+      "page": "07",
+      "role": "gallery-1",
+      "asset": "model"
+    },
+    {
+      "page": "07",
+      "role": "gallery-2",
+      "asset": "drawing"
+    },
+    {
+      "page": "07",
+      "role": "gallery-3",
+      "asset": "task"
+    },
+    {
+      "page": "08",
+      "role": "environment",
+      "asset": "people_site_plan_review"
+    },
+    {
+      "page": "08",
+      "role": "challenge",
+      "asset": "people_substation_phone_tablet"
+    },
+    {
+      "page": "08",
+      "role": "evidence",
+      "asset": "handover"
+    },
+    {
+      "page": "08",
+      "role": "gallery-1",
+      "asset": "people_site_leadership"
+    },
+    {
+      "page": "08",
+      "role": "gallery-2",
+      "asset": "people_substation_day_review"
+    },
+    {
+      "page": "08",
+      "role": "gallery-3",
+      "asset": "people_substation_sunset_review"
+    },
+    {
+      "page": "09",
+      "role": "environment",
+      "asset": "wi_enterprise_overview"
+    },
+    {
+      "page": "09",
+      "role": "challenge",
+      "asset": "wi_project_alignment"
+    },
+    {
+      "page": "09",
+      "role": "evidence",
+      "asset": "wi_workforce_measures"
+    },
+    {
+      "page": "09",
+      "role": "gallery-1",
+      "asset": "wi_scenario_baseline"
+    },
+    {
+      "page": "09",
+      "role": "gallery-2",
+      "asset": "wi_scenario_comparison"
+    },
+    {
+      "page": "09",
+      "role": "gallery-3",
+      "asset": "wi_scenario_handoff"
+    },
+    {
+      "page": "10",
+      "role": "environment",
+      "asset": "s21"
+    },
+    {
+      "page": "10",
+      "role": "challenge",
+      "asset": "s21_perspective"
+    },
+    {
+      "page": "10",
+      "role": "evidence",
+      "asset": "pdf"
+    },
+    {
+      "page": "10",
+      "role": "gallery-1",
+      "asset": "s21_section"
+    },
+    {
+      "page": "10",
+      "role": "gallery-2",
+      "asset": "workflow"
+    },
+    {
+      "page": "10",
+      "role": "gallery-3",
+      "asset": "wtasks"
+    },
+    {
+      "page": "11",
+      "role": "environment",
+      "asset": "hbf_whole"
+    },
+    {
+      "page": "11",
+      "role": "challenge",
+      "asset": "hbf"
+    },
+    {
+      "page": "11",
+      "role": "evidence",
+      "asset": "uc04_register"
+    },
+    {
+      "page": "11",
+      "role": "gallery-1",
+      "asset": "uc04_m04"
+    },
+    {
+      "page": "11",
+      "role": "gallery-2",
+      "asset": "uc04_review_b"
+    },
+    {
+      "page": "11",
+      "role": "gallery-3",
+      "asset": "uc04_release"
+    },
+    {
+      "page": "12",
+      "role": "environment",
+      "asset": "people_site_plan_review"
+    },
+    {
+      "page": "12",
+      "role": "challenge",
+      "asset": "people_site_plan_detail"
+    },
+    {
+      "page": "12",
+      "role": "evidence",
+      "asset": "workflow"
+    },
+    {
+      "page": "12",
+      "role": "gallery-1",
+      "asset": "pdf"
+    },
+    {
+      "page": "12",
+      "role": "gallery-2",
+      "asset": "wtasks"
+    },
+    {
+      "page": "12",
+      "role": "gallery-3",
+      "asset": "source"
+    },
+    {
+      "page": "13",
+      "role": "environment",
+      "asset": "photo_plant"
+    },
+    {
+      "page": "13",
+      "role": "challenge",
+      "asset": "plant"
+    },
+    {
+      "page": "13",
+      "role": "evidence",
+      "asset": "source"
+    },
+    {
+      "page": "13",
+      "role": "gallery-1",
+      "asset": "cable"
+    },
+    {
+      "page": "13",
+      "role": "gallery-2",
+      "asset": "rail_hamburg_hannover"
+    },
+    {
+      "page": "13",
+      "role": "gallery-3",
+      "asset": "funkturm"
+    },
+    {
+      "page": "14",
+      "role": "environment",
+      "asset": "service_rail_team"
+    },
+    {
+      "page": "14",
+      "role": "challenge",
+      "asset": "people_digital_site_engineer"
+    },
+    {
+      "page": "14",
+      "role": "evidence",
+      "asset": "uc07_job_requirements"
+    },
+    {
+      "page": "14",
+      "role": "gallery-1",
+      "asset": "uc07_job_board"
+    },
+    {
+      "page": "14",
+      "role": "gallery-2",
+      "asset": "hiring"
+    },
+    {
+      "page": "14",
+      "role": "gallery-3",
+      "asset": "match"
+    },
+    {
+      "page": "15",
+      "role": "environment",
+      "asset": "people_site_four_person_review"
+    },
+    {
+      "page": "15",
+      "role": "challenge",
+      "asset": "people_site_leadership"
+    },
+    {
+      "page": "15",
+      "role": "evidence",
+      "asset": "handover"
+    },
+    {
+      "page": "15",
+      "role": "gallery-1",
+      "asset": "service_bim_review"
+    },
+    {
+      "page": "15",
+      "role": "gallery-2",
+      "asset": "service_team_planning"
+    },
+    {
+      "page": "15",
+      "role": "gallery-3",
+      "asset": "people_turbine_maintenance"
+    },
+    {
+      "page": "16",
+      "role": "environment",
+      "asset": "uc06_requirement"
+    },
+    {
+      "page": "16",
+      "role": "challenge",
+      "asset": "uc06_candidate_discovery"
+    },
+    {
+      "page": "16",
+      "role": "evidence",
+      "asset": "uc06_shortlist"
+    },
+    {
+      "page": "16",
+      "role": "gallery-1",
+      "asset": "uc06_evidence_assessment"
+    },
+    {
+      "page": "16",
+      "role": "gallery-2",
+      "asset": "uc6report"
+    },
+    {
+      "page": "16",
+      "role": "gallery-3",
+      "asset": "uc06_hiring_review"
+    },
+    {
+      "page": "18",
+      "role": "environment",
+      "asset": "photo_hbf"
+    },
+    {
+      "page": "18",
+      "role": "challenge",
+      "asset": "uc04_m04"
+    },
+    {
+      "page": "18",
+      "role": "evidence",
+      "asset": "uc04_client_approval"
+    },
+    {
+      "page": "18",
+      "role": "gallery-1",
+      "asset": "uc04_register"
+    },
+    {
+      "page": "18",
+      "role": "gallery-2",
+      "asset": "uc04_review_b"
+    },
+    {
+      "page": "18",
+      "role": "gallery-3",
+      "asset": "uc04_release"
+    },
+    {
+      "page": "19",
+      "role": "environment",
+      "asset": "rail"
+    },
+    {
+      "page": "19",
+      "role": "challenge",
+      "asset": "uc07_job_requirements"
+    },
+    {
+      "page": "19",
+      "role": "evidence",
+      "asset": "hiring"
+    },
+    {
+      "page": "19",
+      "role": "gallery-1",
+      "asset": "uc07_higherd_ai_answer"
+    },
+    {
+      "page": "19",
+      "role": "gallery-2",
+      "asset": "uc07_job_board"
+    },
+    {
+      "page": "19",
+      "role": "gallery-3",
+      "asset": "match"
+    },
+    {
+      "page": "20",
+      "role": "environment",
+      "asset": "gateway_district_aerial"
+    },
+    {
+      "page": "20",
+      "role": "challenge",
+      "asset": "gateway_cutaway"
+    },
+    {
+      "page": "20",
+      "role": "evidence",
+      "asset": "uc09_current_team"
+    },
+    {
+      "page": "20",
+      "role": "gallery-1",
+      "asset": "capacity"
+    },
+    {
+      "page": "20",
+      "role": "gallery-2",
+      "asset": "uc09_hiring_39h"
+    },
+    {
+      "page": "20",
+      "role": "gallery-3",
+      "asset": "team"
+    },
+    {
+      "page": "21",
+      "role": "environment",
+      "asset": "converter"
+    },
+    {
+      "page": "21",
+      "role": "challenge",
+      "asset": "uc6gap"
+    },
+    {
+      "page": "21",
+      "role": "evidence",
+      "asset": "uc06_shortlist"
+    },
+    {
+      "page": "21",
+      "role": "gallery-1",
+      "asset": "uc06_evidence_assessment"
+    },
+    {
+      "page": "21",
+      "role": "gallery-2",
+      "asset": "uc6projection"
+    },
+    {
+      "page": "21",
+      "role": "gallery-3",
+      "asset": "uc06_hiring_review"
+    },
+    {
+      "page": "23",
+      "role": "environment",
+      "asset": "riederwald"
+    },
+    {
+      "page": "23",
+      "role": "challenge",
+      "asset": "measure_comparison"
+    },
+    {
+      "page": "23",
+      "role": "evidence",
+      "asset": "measure_release"
+    },
+    {
+      "page": "23",
+      "role": "gallery-1",
+      "asset": "measure_quality"
+    },
+    {
+      "page": "23",
+      "role": "gallery-2",
+      "asset": "converter_construction"
+    },
+    {
+      "page": "23",
+      "role": "gallery-3",
+      "asset": "logistics_gera"
+    },
+    {
+      "page": "24",
+      "role": "environment",
+      "asset": "people_infrastructure_decision_team"
+    },
+    {
+      "page": "24",
+      "role": "challenge",
+      "asset": "measure_work"
+    },
+    {
+      "page": "24",
+      "role": "evidence",
+      "asset": "measure_scenarios"
+    },
+    {
+      "page": "24",
+      "role": "gallery-1",
+      "asset": "wi_scenario_comparison"
+    },
+    {
+      "page": "24",
+      "role": "gallery-2",
+      "asset": "measure_followup"
+    },
+    {
+      "page": "24",
+      "role": "gallery-3",
+      "asset": "wi_scenario_handoff"
+    },
+    {
+      "page": "01",
+      "role": "hero",
+      "asset": "rail_viaduct_context"
+    },
+    {
+      "page": "01",
+      "role": "higherd-ai",
+      "asset": "uc07_higherd_ai_answer"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-03",
+      "asset": "converter_construction"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-04",
+      "asset": "darmstadt_bridge"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-12",
+      "asset": "cassella_crossing"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-13",
+      "asset": "photo_funkturm"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-14",
+      "asset": "service_rail_team"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-16",
+      "asset": "uc06_candidate_discovery"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-10",
+      "asset": "logistics_achim"
+    },
+    {
+      "page": "02",
+      "role": "hub-card-15",
+      "asset": "gateway_tunnel_section"
+    },
+    {
+      "page": "05",
+      "role": "offer-card-06",
+      "asset": "canopy"
+    },
+    {
+      "page": "05",
+      "role": "offer-card-07",
+      "asset": "portal_wide"
+    },
+    {
+      "page": "05",
+      "role": "offer-card-08",
+      "asset": "people_site_four_person_review"
+    },
+    {
+      "page": "05",
+      "role": "offer-card-09",
+      "asset": "wi_workforce_measures"
+    },
+    {
+      "page": "17",
+      "role": "hub-card-18",
+      "asset": "photo_hbf"
+    },
+    {
+      "page": "17",
+      "role": "hub-card-19",
+      "asset": "rail"
+    },
+    {
+      "page": "17",
+      "role": "hub-card-20",
+      "asset": "photo_gateway"
+    },
+    {
+      "page": "17",
+      "role": "hub-card-21",
+      "asset": "uc6gap"
+    },
+    {
+      "page": "22",
+      "role": "hub-card-23",
+      "asset": "logistics_gera"
+    },
+    {
+      "page": "22",
+      "role": "hub-card-24",
+      "asset": "measure_work"
+    },
+    {
+      "page": "01",
+      "role": "product-tab-1",
+      "asset": "portal"
+    },
+    {
+      "page": "01",
+      "role": "product-tab-2",
+      "asset": "model"
+    },
+    {
+      "page": "01",
+      "role": "product-tab-3",
+      "asset": "drawing"
+    },
+    {
+      "page": "01",
+      "role": "product-tab-4",
+      "asset": "task"
+    },
+    {
+      "page": "01",
+      "role": "stream-tab-06",
+      "asset": "gateway_canopy_photo_mid"
+    },
+    {
+      "page": "01",
+      "role": "stream-tab-07",
+      "asset": "overview"
+    },
+    {
+      "page": "01",
+      "role": "stream-tab-08",
+      "asset": "people_substation_day_review"
+    },
+    {
+      "page": "01",
+      "role": "stream-tab-09",
+      "asset": "wi_enterprise_overview"
+    }
+  ],
+  "family_uses": {
+    "unterweser_site_aerial": [
+      {
+        "page": "03",
+        "role": "environment",
+        "asset": "photo_unterweser"
+      }
+    ],
+    "converter_foundations": [
+      {
+        "page": "03",
+        "role": "challenge",
+        "asset": "converter_foundations"
+      }
+    ],
+    "converter_site_context": [
+      {
+        "page": "03",
+        "role": "evidence",
+        "asset": "converter_site_context"
+      }
+    ],
+    "transformer_detail": [
+      {
+        "page": "03",
+        "role": "gallery-1",
+        "asset": "transformer_detail"
+      }
+    ],
+    "switchgear_gallery": [
+      {
+        "page": "03",
+        "role": "gallery-2",
+        "asset": "switchgear_gallery"
+      }
+    ],
+    "governance": [
+      {
+        "page": "03",
+        "role": "gallery-3",
+        "asset": "governance"
+      },
+      {
+        "page": "04",
+        "role": "challenge",
+        "asset": "governance"
+      }
+    ],
+    "infrastructure_decision_group": [
+      {
+        "page": "04",
+        "role": "environment",
+        "asset": "people_infrastructure_decision_team"
+      },
+      {
+        "page": "24",
+        "role": "environment",
+        "asset": "people_infrastructure_decision_team"
+      }
+    ],
+    "UC04 client approval": [
+      {
+        "page": "04",
+        "role": "evidence",
+        "asset": "uc04_client_approval"
+      },
+      {
+        "page": "18",
+        "role": "evidence",
+        "asset": "uc04_client_approval"
+      }
+    ],
+    "measure_release": [
+      {
+        "page": "04",
+        "role": "gallery-1",
+        "asset": "measure_release"
+      },
+      {
+        "page": "23",
+        "role": "evidence",
+        "asset": "measure_release"
+      }
+    ],
+    "measure_comparison": [
+      {
+        "page": "04",
+        "role": "gallery-2",
+        "asset": "measure_comparison"
+      },
+      {
+        "page": "23",
+        "role": "challenge",
+        "asset": "measure_comparison"
+      }
+    ],
+    "measure_quality": [
+      {
+        "page": "04",
+        "role": "gallery-3",
+        "asset": "measure_quality"
+      },
+      {
+        "page": "23",
+        "role": "gallery-1",
+        "asset": "measure_quality"
+      }
+    ],
+    "gateway_airport_aerial": [
+      {
+        "page": "06",
+        "role": "environment",
+        "asset": "gateway_airport_aerial"
+      }
+    ],
+    "gateway_canopy_photo_wide": [
+      {
+        "page": "06",
+        "role": "challenge",
+        "asset": "gateway_canopy_photo_wide"
+      }
+    ],
+    "capacity": [
+      {
+        "page": "06",
+        "role": "evidence",
+        "asset": "capacity"
+      },
+      {
+        "page": "20",
+        "role": "gallery-1",
+        "asset": "capacity"
+      }
+    ],
+    "gateway_canopy_photo_close": [
+      {
+        "page": "06",
+        "role": "gallery-1",
+        "asset": "gateway_canopy_photo_close"
+      }
+    ],
+    "gateway_canopy_photo_mid": [
+      {
+        "page": "06",
+        "role": "gallery-2",
+        "asset": "gateway_canopy_photo_mid"
+      },
+      {
+        "page": "01",
+        "role": "stream-tab-06",
+        "asset": "gateway_canopy_photo_mid"
+      }
+    ],
+    "gateway_station_photo": [
+      {
+        "page": "06",
+        "role": "gallery-3",
+        "asset": "gateway_station_photo"
+      },
+      {
+        "page": "02",
+        "role": "hub-card-15",
+        "asset": "gateway_tunnel_section"
+      }
+    ],
+    "portal_wide": [
+      {
+        "page": "07",
+        "role": "environment",
+        "asset": "portal_wide"
+      },
+      {
+        "page": "05",
+        "role": "offer-card-07",
+        "asset": "portal_wide"
+      }
+    ],
+    "portal": [
+      {
+        "page": "07",
+        "role": "challenge",
+        "asset": "portal_cut"
+      },
+      {
+        "page": "01",
+        "role": "product-tab-1",
+        "asset": "portal"
+      }
+    ],
+    "overview": [
+      {
+        "page": "07",
+        "role": "evidence",
+        "asset": "overview"
+      },
+      {
+        "page": "01",
+        "role": "stream-tab-07",
+        "asset": "overview"
+      }
+    ],
+    "model": [
+      {
+        "page": "07",
+        "role": "gallery-1",
+        "asset": "model"
+      },
+      {
+        "page": "01",
+        "role": "product-tab-2",
+        "asset": "model"
+      }
+    ],
+    "drawing": [
+      {
+        "page": "07",
+        "role": "gallery-2",
+        "asset": "drawing"
+      },
+      {
+        "page": "01",
+        "role": "product-tab-3",
+        "asset": "drawing"
+      }
+    ],
+    "task": [
+      {
+        "page": "07",
+        "role": "gallery-3",
+        "asset": "task"
+      },
+      {
+        "page": "01",
+        "role": "product-tab-4",
+        "asset": "task"
+      }
+    ],
+    "unfinished_site_office_trio": [
+      {
+        "page": "08",
+        "role": "environment",
+        "asset": "people_site_plan_review"
+      },
+      {
+        "page": "12",
+        "role": "environment",
+        "asset": "people_site_plan_review"
+      }
+    ],
+    "substation_phone_tablet_worker": [
+      {
+        "page": "08",
+        "role": "challenge",
+        "asset": "people_substation_phone_tablet"
+      }
+    ],
+    "handover": [
+      {
+        "page": "08",
+        "role": "evidence",
+        "asset": "handover"
+      },
+      {
+        "page": "15",
+        "role": "evidence",
+        "asset": "handover"
+      }
+    ],
+    "female_site_office_lead": [
+      {
+        "page": "08",
+        "role": "gallery-1",
+        "asset": "people_site_leadership"
+      },
+      {
+        "page": "15",
+        "role": "challenge",
+        "asset": "people_site_leadership"
+      }
+    ],
+    "substation_daylight_trio": [
+      {
+        "page": "08",
+        "role": "gallery-2",
+        "asset": "people_substation_day_review"
+      },
+      {
+        "page": "01",
+        "role": "stream-tab-08",
+        "asset": "people_substation_day_review"
+      }
+    ],
+    "substation_sunset_pair": [
+      {
+        "page": "08",
+        "role": "gallery-3",
+        "asset": "people_substation_sunset_review"
+      }
+    ],
+    "WI enterprise overview": [
+      {
+        "page": "09",
+        "role": "environment",
+        "asset": "wi_enterprise_overview"
+      },
+      {
+        "page": "01",
+        "role": "stream-tab-09",
+        "asset": "wi_enterprise_overview"
+      }
+    ],
+    "WI project alignment": [
+      {
+        "page": "09",
+        "role": "challenge",
+        "asset": "wi_project_alignment"
+      }
+    ],
+    "WI workforce measures": [
+      {
+        "page": "09",
+        "role": "evidence",
+        "asset": "wi_workforce_measures"
+      },
+      {
+        "page": "05",
+        "role": "offer-card-09",
+        "asset": "wi_workforce_measures"
+      }
+    ],
+    "WI scenario baseline": [
+      {
+        "page": "09",
+        "role": "gallery-1",
+        "asset": "wi_scenario_baseline"
+      }
+    ],
+    "WI scenario comparison": [
+      {
+        "page": "09",
+        "role": "gallery-2",
+        "asset": "wi_scenario_comparison"
+      },
+      {
+        "page": "24",
+        "role": "gallery-1",
+        "asset": "wi_scenario_comparison"
+      }
+    ],
+    "WI scenario handoff": [
+      {
+        "page": "09",
+        "role": "gallery-3",
+        "asset": "wi_scenario_handoff"
+      },
+      {
+        "page": "24",
+        "role": "gallery-3",
+        "asset": "wi_scenario_handoff"
+      }
+    ],
+    "s21": [
+      {
+        "page": "10",
+        "role": "environment",
+        "asset": "s21"
+      }
+    ],
+    "s21_perspective": [
+      {
+        "page": "10",
+        "role": "challenge",
+        "asset": "s21_perspective"
+      },
+      {
+        "page": "10",
+        "role": "gallery-1",
+        "asset": "s21_section"
+      }
+    ],
+    "pdf": [
+      {
+        "page": "10",
+        "role": "evidence",
+        "asset": "pdf"
+      },
+      {
+        "page": "12",
+        "role": "gallery-1",
+        "asset": "pdf"
+      }
+    ],
+    "workflow": [
+      {
+        "page": "10",
+        "role": "gallery-2",
+        "asset": "workflow"
+      },
+      {
+        "page": "12",
+        "role": "evidence",
+        "asset": "workflow"
+      }
+    ],
+    "wtasks": [
+      {
+        "page": "10",
+        "role": "gallery-3",
+        "asset": "wtasks"
+      },
+      {
+        "page": "12",
+        "role": "gallery-2",
+        "asset": "wtasks"
+      }
+    ],
+    "hbf": [
+      {
+        "page": "11",
+        "role": "environment",
+        "asset": "hbf_whole"
+      },
+      {
+        "page": "11",
+        "role": "challenge",
+        "asset": "hbf"
+      }
+    ],
+    "register": [
+      {
+        "page": "11",
+        "role": "evidence",
+        "asset": "uc04_register"
+      },
+      {
+        "page": "18",
+        "role": "gallery-1",
+        "asset": "uc04_register"
+      }
+    ],
+    "uc04_m04": [
+      {
+        "page": "11",
+        "role": "gallery-1",
+        "asset": "uc04_m04"
+      },
+      {
+        "page": "18",
+        "role": "challenge",
+        "asset": "uc04_m04"
+      }
+    ],
+    "bim": [
+      {
+        "page": "11",
+        "role": "gallery-2",
+        "asset": "uc04_review_b"
+      },
+      {
+        "page": "18",
+        "role": "gallery-2",
+        "asset": "uc04_review_b"
+      }
+    ],
+    "release": [
+      {
+        "page": "11",
+        "role": "gallery-3",
+        "asset": "uc04_release"
+      },
+      {
+        "page": "18",
+        "role": "gallery-3",
+        "asset": "uc04_release"
+      }
+    ],
+    "site_office_plan_pair": [
+      {
+        "page": "12",
+        "role": "challenge",
+        "asset": "people_site_plan_detail"
+      }
+    ],
+    "source": [
+      {
+        "page": "12",
+        "role": "gallery-3",
+        "asset": "source"
+      },
+      {
+        "page": "13",
+        "role": "evidence",
+        "asset": "source"
+      }
+    ],
+    "charlottenburg_plant": [
+      {
+        "page": "13",
+        "role": "environment",
+        "asset": "photo_plant"
+      },
+      {
+        "page": "13",
+        "role": "challenge",
+        "asset": "plant"
+      }
+    ],
+    "cable": [
+      {
+        "page": "13",
+        "role": "gallery-1",
+        "asset": "cable"
+      }
+    ],
+    "rail_hamburg_hannover": [
+      {
+        "page": "13",
+        "role": "gallery-2",
+        "asset": "rail_hamburg_hannover"
+      }
+    ],
+    "funkturm": [
+      {
+        "page": "13",
+        "role": "gallery-3",
+        "asset": "funkturm"
+      },
+      {
+        "page": "02",
+        "role": "hub-card-13",
+        "asset": "photo_funkturm"
+      }
+    ],
+    "service_rail_team": [
+      {
+        "page": "14",
+        "role": "environment",
+        "asset": "service_rail_team"
+      },
+      {
+        "page": "02",
+        "role": "hub-card-14",
+        "asset": "service_rail_team"
+      }
+    ],
+    "solo_digital_site_engineer": [
+      {
+        "page": "14",
+        "role": "challenge",
+        "asset": "people_digital_site_engineer"
+      }
+    ],
+    "railtile": [
+      {
+        "page": "14",
+        "role": "evidence",
+        "asset": "uc07_job_requirements"
+      },
+      {
+        "page": "19",
+        "role": "challenge",
+        "asset": "uc07_job_requirements"
+      }
+    ],
+    "UC07 job board": [
+      {
+        "page": "14",
+        "role": "gallery-1",
+        "asset": "uc07_job_board"
+      },
+      {
+        "page": "19",
+        "role": "gallery-2",
+        "asset": "uc07_job_board"
+      }
+    ],
+    "hiring": [
+      {
+        "page": "14",
+        "role": "gallery-2",
+        "asset": "hiring"
+      },
+      {
+        "page": "19",
+        "role": "evidence",
+        "asset": "hiring"
+      }
+    ],
+    "match": [
+      {
+        "page": "14",
+        "role": "gallery-3",
+        "asset": "match"
+      },
+      {
+        "page": "19",
+        "role": "gallery-3",
+        "asset": "match"
+      }
+    ],
+    "site_office_four_person_review": [
+      {
+        "page": "15",
+        "role": "environment",
+        "asset": "people_site_four_person_review"
+      },
+      {
+        "page": "05",
+        "role": "offer-card-08",
+        "asset": "people_site_four_person_review"
+      }
+    ],
+    "service_bim_review": [
+      {
+        "page": "15",
+        "role": "gallery-1",
+        "asset": "service_bim_review"
+      }
+    ],
+    "service_team_planning": [
+      {
+        "page": "15",
+        "role": "gallery-2",
+        "asset": "service_team_planning"
+      }
+    ],
+    "turbine_maintenance_pair": [
+      {
+        "page": "15",
+        "role": "gallery-3",
+        "asset": "people_turbine_maintenance"
+      }
+    ],
+    "UC06 requirement definition": [
+      {
+        "page": "16",
+        "role": "environment",
+        "asset": "uc06_requirement"
+      }
+    ],
+    "UC06 candidate discovery": [
+      {
+        "page": "16",
+        "role": "challenge",
+        "asset": "uc06_candidate_discovery"
+      },
+      {
+        "page": "02",
+        "role": "hub-card-16",
+        "asset": "uc06_candidate_discovery"
+      }
+    ],
+    "UC06 shortlist": [
+      {
+        "page": "16",
+        "role": "evidence",
+        "asset": "uc06_shortlist"
+      },
+      {
+        "page": "21",
+        "role": "evidence",
+        "asset": "uc06_shortlist"
+      }
+    ],
+    "UC06 evidence assessment": [
+      {
+        "page": "16",
+        "role": "gallery-1",
+        "asset": "uc06_evidence_assessment"
+      },
+      {
+        "page": "21",
+        "role": "gallery-1",
+        "asset": "uc06_evidence_assessment"
+      }
+    ],
+    "uc6report": [
+      {
+        "page": "16",
+        "role": "gallery-2",
+        "asset": "uc6report"
+      },
+      {
+        "page": "21",
+        "role": "gallery-2",
+        "asset": "uc6projection"
+      }
+    ],
+    "UC06 hiring review": [
+      {
+        "page": "16",
+        "role": "gallery-3",
+        "asset": "uc06_hiring_review"
+      },
+      {
+        "page": "21",
+        "role": "gallery-3",
+        "asset": "uc06_hiring_review"
+      }
+    ],
+    "photo_hbf": [
+      {
+        "page": "18",
+        "role": "environment",
+        "asset": "photo_hbf"
+      },
+      {
+        "page": "17",
+        "role": "hub-card-18",
+        "asset": "photo_hbf"
+      }
+    ],
+    "rail": [
+      {
+        "page": "19",
+        "role": "environment",
+        "asset": "rail"
+      },
+      {
+        "page": "17",
+        "role": "hub-card-19",
+        "asset": "rail"
+      }
+    ],
+    "UC07 Higherd AI answer": [
+      {
+        "page": "19",
+        "role": "gallery-1",
+        "asset": "uc07_higherd_ai_answer"
+      },
+      {
+        "page": "01",
+        "role": "higherd-ai",
+        "asset": "uc07_higherd_ai_answer"
+      }
+    ],
+    "gateway_district_aerial": [
+      {
+        "page": "20",
+        "role": "environment",
+        "asset": "gateway_district_aerial"
+      }
+    ],
+    "canopy": [
+      {
+        "page": "20",
+        "role": "challenge",
+        "asset": "gateway_cutaway"
+      },
+      {
+        "page": "05",
+        "role": "offer-card-06",
+        "asset": "canopy"
+      }
+    ],
+    "uc09_current_team": [
+      {
+        "page": "20",
+        "role": "evidence",
+        "asset": "uc09_current_team"
+      }
+    ],
+    "uc09_hiring_39h": [
+      {
+        "page": "20",
+        "role": "gallery-2",
+        "asset": "uc09_hiring_39h"
+      }
+    ],
+    "team": [
+      {
+        "page": "20",
+        "role": "gallery-3",
+        "asset": "team"
+      }
+    ],
+    "converter": [
+      {
+        "page": "21",
+        "role": "environment",
+        "asset": "converter"
+      }
+    ],
+    "uc6gap": [
+      {
+        "page": "21",
+        "role": "challenge",
+        "asset": "uc6gap"
+      },
+      {
+        "page": "17",
+        "role": "hub-card-21",
+        "asset": "uc6gap"
+      }
+    ],
+    "riederwald": [
+      {
+        "page": "23",
+        "role": "environment",
+        "asset": "riederwald"
+      }
+    ],
+    "converter_construction": [
+      {
+        "page": "23",
+        "role": "gallery-2",
+        "asset": "converter_construction"
+      },
+      {
+        "page": "02",
+        "role": "hub-card-03",
+        "asset": "converter_construction"
+      }
+    ],
+    "logistics_gera": [
+      {
+        "page": "23",
+        "role": "gallery-3",
+        "asset": "logistics_gera"
+      },
+      {
+        "page": "22",
+        "role": "hub-card-23",
+        "asset": "logistics_gera"
+      }
+    ],
+    "measure_work": [
+      {
+        "page": "24",
+        "role": "challenge",
+        "asset": "measure_work"
+      },
+      {
+        "page": "22",
+        "role": "hub-card-24",
+        "asset": "measure_work"
+      }
+    ],
+    "measure_scenarios": [
+      {
+        "page": "24",
+        "role": "evidence",
+        "asset": "measure_scenarios"
+      }
+    ],
+    "measure_followup": [
+      {
+        "page": "24",
+        "role": "gallery-2",
+        "asset": "measure_followup"
+      }
+    ],
+    "rail_viaduct_context": [
+      {
+        "page": "01",
+        "role": "hero",
+        "asset": "rail_viaduct_context"
+      }
+    ],
+    "darmstadt_bridge": [
+      {
+        "page": "02",
+        "role": "hub-card-04",
+        "asset": "darmstadt_bridge"
+      }
+    ],
+    "cassella_crossing": [
+      {
+        "page": "02",
+        "role": "hub-card-12",
+        "asset": "cassella_crossing"
+      }
+    ],
+    "logistics_achim": [
+      {
+        "page": "02",
+        "role": "hub-card-10",
+        "asset": "logistics_achim"
+      }
+    ],
+    "photo_gateway": [
+      {
+        "page": "17",
+        "role": "hub-card-20",
+        "asset": "photo_gateway"
+      }
+    ]
+  },
+  "page_narratives": {
+    "03": {
+      "case_tag": {
+        "DE": "Unterweser; Anlagenprüfung",
+        "EN": "Unterweser; inspection scope"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Vom Bauteil zur verantworteten Prüfung",
+        "EN": "From component to accountable inspection"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das Foto zeigt das Baufeld Unterweser im April 2025; der folgende Konzeptüberblick grenzt den Prüfgegenstand ein.",
+          "Der konzeptionelle Fundamentüberblick macht Bauteile und Prüfflächen lesbar; anschließend wird ihre Abstimmung im Anlagenumfeld erläutert.",
+          "Die allgemeine Konverter-Illustration zeigt den Arbeitskontext, keine weitere Unterweser-Aufnahme. Darunter folgen Bauteil, Schnittstelle und Prüfverantwortung."
+        ],
+        "EN": [
+          "The photograph shows the Unterweser construction field in April 2025; the following concept narrows the inspection scope.",
+          "The foundation concept makes components and inspection areas legible; the next view explains coordination within a plant setting.",
+          "This general converter illustration establishes the work context, rather than documenting Unterweser. Component, interface and inspection ownership follow below."
+        ]
+      },
+      "next_page_ids": [
+        "23",
+        "10",
+        "06"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "roi_insertion": "Use verified process ROI evidence from the separate source audit in the existing result/feature block; do not attribute an unverified ROI to Unterweser."
+    },
+    "04": {
+      "case_tag": {
+        "DE": "Freigabe als geschlossener Prozess",
+        "EN": "A complete approval loop"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Freigabe, Qualität und Aufwand prüfen",
+        "EN": "Check release, quality and effort"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Besprechung zeigt, wo offene Punkte gemeinsam geklärt werden; das folgende Modell macht die Entscheidungsverantwortung ausdrücklich.",
+          "Das Governance-Modell benennt Rollen und Entscheidungsrahmen; die nächste Produktansicht zeigt einen konkreten Freigabeschritt.",
+          "Die Hbf-Produktdemo zeigt Index B bei der Bauherrenfreigabe; der Use Case verbindet diese Entscheidung mit Revision und Prüfnachweis."
+        ],
+        "EN": [
+          "The illustrative meeting shows people resolving open issues together; the following model makes decision ownership explicit.",
+          "The governance model identifies roles and decision responsibilities; the next product view shows a specific approval step.",
+          "The Hbf product demo shows revision B at client approval; the use case links that decision to its revision and review evidence."
+        ]
+      },
+      "next_page_ids": [
+        "18",
+        "23",
+        "11"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "06": {
+      "case_tag": {
+        "DE": "Gateway Gardens; Bau und Kapazität",
+        "EN": "Gateway Gardens; construction and capacity"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Vom Baustellendetail zum nutzbaren Kontext",
+        "EN": "From construction detail to the built context"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das Luftbild verortet Gateway Gardens am Flughafen Frankfurt; die Baustellenansicht führt anschließend in den Arbeitsbereich.",
+          "Die historische Baustellenübersicht zeigt den Gateway-Arbeitsbereich; daraus wird die Frage nach verfügbarer Teamkapazität abgeleitet.",
+          "Die Produktdemo prüft 16 Stunden interne Verstärkung pro Woche; der Use Case vergleicht diese Option mit externer Besetzung."
+        ],
+        "EN": [
+          "The aerial view locates Gateway Gardens beside Frankfurt Airport; the construction view then moves into the work area.",
+          "The historical construction overview shows the Gateway work area; it introduces the question of available team capacity.",
+          "The product demo tests 16 hours of internal support per week; the use case compares this option with an external hire."
+        ]
+      },
+      "next_page_ids": [
+        "20",
+        "15",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "caveat": "Construction and station photographs are project context; do not label them as measured before/after Higherd outcomes."
+    },
+    "07": {
+      "case_tag": {
+        "DE": "Frankenschnellweg; Projekt und Prozess",
+        "EN": "Frankenschnellweg; project and process"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Ein Bauteil; drei verbundene Ansichten",
+        "EN": "One component; three connected views"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das illustrative Tunnelkonzept verortet den Frankenschnellweg; der anschließende Schnitt führt zum Bauteil und seiner technischen Frage.",
+          "Der konzeptionelle Stützwandschnitt erklärt den Bauteilzusammenhang; die Projektübersicht verbindet ihn anschließend mit dem Bearbeitungsstand.",
+          "Die Projektübersicht bündelt offene Aufgaben und Zuständigkeiten; darunter verbinden Modell, Planprüfung und Aufgabe den nächsten Arbeitsschritt."
+        ],
+        "EN": [
+          "The illustrative tunnel concept establishes the Frankenschnellweg setting; the following section focuses on the component and its technical question.",
+          "The conceptual retaining-wall section explains the component context; the project overview then connects it with work status.",
+          "The project overview brings together open tasks and ownership; the model, drawing review and task below connect the next action."
+        ]
+      },
+      "next_page_ids": [
+        "13",
+        "12",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "08": {
+      "case_tag": {
+        "DE": "Arbeit; Mandat; Ausführung",
+        "EN": "Work; mandate; delivery"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Verantwortung im Arbeitsalltag",
+        "EN": "Responsibility in daily work"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Planprüfung macht die anstehende Teamarbeit sichtbar; danach geht es um die Abstimmung vor Ort.",
+          "Die illustrative Telefon- und Tablet-Abstimmung zeigt Koordination im Feld; die Übergabevorlage hält daraus Rollen und offene Punkte fest.",
+          "Die Übergabevorlage ordnet Umfang, Kapazität, Rollen und offene Aufgaben; die folgenden Arbeitsszenen erläutern die Verantwortung im Alltag."
+        ],
+        "EN": [
+          "The illustrative drawing review makes the team’s work visible; field coordination is the next question.",
+          "The illustrative phone-and-tablet scene shows coordination in the field; the handover template records roles and open actions.",
+          "The handover template groups scope, capacity, owners and open actions; the following work scenes explain everyday responsibility."
+        ]
+      },
+      "next_page_ids": [
+        "14",
+        "15",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "09": {
+      "case_tag": {
+        "DE": "Unternehmensziel; Maßnahme; Entscheidung",
+        "EN": "Company goal; measure; decision"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Annahmen vergleichen; Entscheidung zurückführen",
+        "EN": "Compare assumptions; feed back the decision"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die Unternehmensübersicht verbindet Workforce und Transformationsziele; die Projektansicht macht daraus einen konkreten Handlungsbedarf.",
+          "Die Projektansicht zeigt die Ausrichtung und Fähigkeitslücke im Szenario; im nächsten Register werden passende Maßnahmen festgehalten.",
+          "Das Maßnahmen- und Entscheidungsregister hält den nächsten Schritt fest; darunter werden Annahmen, Alternativen und Übergabe geprüft."
+        ],
+        "EN": [
+          "The enterprise overview connects workforce and transformation goals; the project view turns them into a specific need.",
+          "The project view shows alignment and the scenario’s capability gap; the next register records relevant measures.",
+          "The measures and decision register records the next action; assumptions, alternatives and handoff are examined below."
+        ]
+      },
+      "next_page_ids": [
+        "21",
+        "24",
+        "16"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "10": {
+      "case_tag": {
+        "DE": "Blendschutzwand; S21-Prüfdemo",
+        "EN": "Glare-protection wall; S21 review demo"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Detail; Prüfschritt; Aufgabe",
+        "EN": "Detail; review step; task"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Bahn- und Straßenquerung erklärt den Kontext der Blendschutzwand; die nächste Ansicht zeigt das Bauteil genauer.",
+          "Die konzeptionelle Wandperspektive zeigt das zu prüfende Bauteil. Der spätere Schnitt ist eine zweite Darstellung desselben Motivs.",
+          "Die Produktdemo strukturiert die Planunterlage für die Blendschutzwand; Workflow und Aufgabenliste führen anschließend durch die Prüfung."
+        ],
+        "EN": [
+          "The illustrative rail-and-road crossing explains the glare-protection wall context; the next view focuses on the component.",
+          "The conceptual wall perspective shows the component to review. The later section is a second representation of the same motif.",
+          "The product demo structures the glare-protection drawing document; the workflow and task list then carry the review forward."
+        ]
+      },
+      "next_page_ids": [
+        "12",
+        "23",
+        "07"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "11": {
+      "case_tag": {
+        "DE": "Frankfurt Hbf B-Ebene; Planrevision",
+        "EN": "Frankfurt Hbf Level B; drawing revision"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Revision A; Revision B; Freigabe",
+        "EN": "Revision A; revision B; release"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Gesamtansicht verortet Frankfurt Hbf; der folgende Schnitt zeigt denselben Projektkontext in einer zweiten Konzeptdarstellung.",
+          "Der konzeptionelle Schnitt ergänzt die Gesamtansicht um den inneren Zusammenhang; danach verankert das Register die Prüfung in einer Planrevision.",
+          "Das Planregister zeigt Dokument und Revisionsstand; darunter verfolgen die Ansichten Bedingung, Überarbeitung und Freigabe derselben Unterlage."
+        ],
+        "EN": [
+          "The illustrative whole view establishes Frankfurt Hbf; the following section shows the same project context in a second conceptual representation.",
+          "The conceptual section complements the whole view with internal context; the register then anchors the review to a drawing revision.",
+          "The drawing register identifies the document and revision status; the views below follow its condition, revision and release."
+        ]
+      },
+      "next_page_ids": [
+        "18",
+        "04",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "12": {
+      "case_tag": {
+        "DE": "Wiederkehrende Unterlagenprüfung",
+        "EN": "Recurring document review"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Quelle; Prüfpaket; Bearbeitung",
+        "EN": "Source; review package; action"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Teamansicht zeigt eine gemeinsame Planprüfung; die nächste Arbeitsszene rückt das Prüfen der Eingaben in den Vordergrund.",
+          "Die illustrative Detailprüfung zeigt die wiederkehrende Arbeit am Plan; der Workflow macht daraus zugewiesene Prüfschritte.",
+          "Die Workflow-Ansicht ordnet Prüfschritte, Verantwortliche und Übergaben; darunter werden Planunterlage, Aufgabe und Datenquelle verbunden."
+        ],
+        "EN": [
+          "The illustrative team scene shows a shared drawing review; the next work scene focuses on checking its inputs.",
+          "The illustrative detail review shows recurring work on the drawing; the workflow turns it into assigned review steps.",
+          "The workflow view assigns review steps, owners and handoffs; the document, task and data source are connected below."
+        ]
+      },
+      "next_page_ids": [
+        "10",
+        "07",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "13": {
+      "case_tag": {
+        "DE": "Bestand; Modell; gemeinsame Identität",
+        "EN": "Reality; model; shared identity"
+      },
+      "gallery_mode": "related_applications",
+      "gallery_heading": {
+        "DE": "Derselbe Informationsfluss in anderen Anlagen",
+        "EN": "The same information flow in other assets"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das historische Charlottenburg-Foto zeigt die äußere Anlage; die folgende Konzeptdarstellung greift dasselbe Motiv auf.",
+          "Der konzeptionelle Schnitt ergänzt das Foto um eine gedachte Innenansicht; die beiden Darstellungen zeigen keinen Vorher-nachher-Erfolg.",
+          "Die Produktdemo zeigt die Konfiguration von Projektquellen; sie erläutert das Zuordnungsprinzip, keine nachgewiesene Charlottenburg-Integration."
+        ],
+        "EN": [
+          "The historical Charlottenburg photograph shows the plant exterior; the following concept develops the same motif.",
+          "The conceptual section adds an imagined interior view to the photograph; the pair does not represent a before-and-after result.",
+          "The product demo shows project-source configuration; it explains the mapping principle, not a verified Charlottenburg integration."
+        ]
+      },
+      "next_page_ids": [
+        "07",
+        "12",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "caveat": "Charlottenburg photo/concept and the generic configuration screen are conceptual relationships, not proof of a documented Higherd integration deployment."
+    },
+    "14": {
+      "case_tag": {
+        "DE": "UC07; zwei Aufgaben; zwei Rollen",
+        "EN": "UC07; two needs; two roles"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Rollen öffnen; Besetzung prüfen; Passung lesen",
+        "EN": "Open roles; review appointments; inspect fit"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Baustellenszene zeigt technischen Arbeitsbedarf; das anschließende UC07-Beispiel konkretisiert digitale Rollen.",
+          "Die illustrative Arbeit mit digitalen Plänen führt zur Frage nach Aufgaben und Fähigkeiten; der Rollenbrief macht die Anforderungen konkret.",
+          "Der UC07-Rollenbrief legt Anforderungen an Power-Platform-Entwicklung fest; anschließend werden offene Rollen und Kandidatenpassung geprüft."
+        ],
+        "EN": [
+          "The illustrative site scene shows technical work needs; the following UC07 example defines digital roles.",
+          "The illustrative work with digital drawings raises the question of tasks and skills; the role brief makes the requirements specific.",
+          "The UC07 role brief defines Power Platform Developer requirements; open roles and candidate fit are reviewed next."
+        ]
+      },
+      "next_page_ids": [
+        "19",
+        "16",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "15": {
+      "case_tag": {
+        "DE": "Projektteam; Mandat; verlässlicher Betrieb",
+        "EN": "Project team; mandate; dependable operation"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Prüfen; koordinieren; technisch übergeben",
+        "EN": "Review; coordinate; hand over to operations"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Planbesprechung zeigt die gemeinsame Auftragsklärung; die nächste Szene rückt die technische Verantwortung in den Vordergrund.",
+          "Die illustrative Führungsbesprechung erklärt die Abstimmung von Verantwortung; die Übergabevorlage hält Rollen und Vertretung fest.",
+          "Die Übergabevorlage verbindet Arbeitsumfang, Rollen und offene Aufgaben; die folgenden Szenen zeigen unterschiedliche technische Beiträge."
+        ],
+        "EN": [
+          "The illustrative drawing discussion shows the team defining its mandate; the next scene focuses on technical responsibility.",
+          "The illustrative leadership discussion explains coordination of responsibility; the handover template records roles and deputy cover.",
+          "The handover template connects scope, owners and open actions; the following scenes show different technical contributions."
+        ]
+      },
+      "next_page_ids": [
+        "20",
+        "08",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "16": {
+      "case_tag": {
+        "DE": "UC06; Schutztechnik für die Inbetriebnahme",
+        "EN": "UC06; commissioning protection engineering"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Nachweis; Vergleich; Freigabe",
+        "EN": "Evidence; comparison; approval"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das UC06-Anforderungsprofil beschreibt das Schutztechnik-Arbeitspaket; diese Kriterien bilden die Grundlage für die Kandidatensuche.",
+          "Die Suchansicht zeigt verfügbare Engineering-Profile für UC06; der nächste Schritt verdichtet sie zu einer prüfbaren Shortlist.",
+          "Die UC06-Shortlist stellt Kandidaten vergleichbar zusammen; darunter folgen Nachweisprüfung, Passungsvergleich und menschliche Freigabe."
+        ],
+        "EN": [
+          "The UC06 requirements define the protection-engineering work package; these criteria guide candidate discovery.",
+          "The discovery view shows engineering profiles for UC06; the next step brings them into a reviewable shortlist.",
+          "The UC06 shortlist puts candidates into a comparable view; evidence assessment, role-fit comparison and human approval follow below."
+        ]
+      },
+      "next_page_ids": [
+        "21",
+        "24",
+        "09"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "18": {
+      "case_tag": {
+        "DE": "Hbf B-Ebene; Revisionsentscheidung",
+        "EN": "Hbf Level B; revision decision"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Dieselbe Unterlage bis zur Freigabe",
+        "EN": "The same drawing through release"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das historische Foto verortet Frankfurt Hbf; die folgenden Produktansichten erläutern die illustrative Planrevision für die B-Ebene.",
+          "Die abgeschlossene Prüfung hält Bedingung M-04 an Index A fest; der Freigabeschritt prüft anschließend den überarbeiteten Index B.",
+          "Die Produktdemo zeigt Index B bei der Bauherrenfreigabe; Register, Prüfung und freigegebene Ausgabe machen die Entscheidung nachvollziehbar."
+        ],
+        "EN": [
+          "The historical photograph establishes Frankfurt Hbf; the following product views explain the illustrative drawing revision for Level B.",
+          "The completed review records condition M-04 against revision A; the approval step then considers the revised issue B.",
+          "The product demo shows revision B at client approval; the register, review and released issue make the decision traceable."
+        ]
+      },
+      "next_page_ids": [
+        "11",
+        "04",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "19": {
+      "case_tag": {
+        "DE": "UC07; digitale Rollen im Bahnprojekt",
+        "EN": "UC07; digital roles in a railway project"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "AI erklärt; Rollen werden geprüft; Mensch entscheidet",
+        "EN": "AI explains; roles are reviewed; a person decides"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das eigenständige Coburg-Konzept veranschaulicht ein Bahntechnik-Umfeld; die folgenden UC07-Ansichten erläutern ein separates Besetzungsszenario.",
+          "Der UC07-Rollenbrief beschreibt Aufgaben und Anforderungen für Power-Platform-Entwicklung; das Dashboard führt sie zur Besetzungsentscheidung.",
+          "Das UC07-Dashboard zeigt die zwei Rollen und ihre modellierte Teamwirkung; darunter werden AI-Erklärung, offene Stellen und Passung geprüft."
+        ],
+        "EN": [
+          "The separate Coburg concept illustrates a railway-engineering setting; the following UC07 views explain a distinct staffing scenario.",
+          "The UC07 role brief describes Power Platform Developer tasks and requirements; the dashboard brings them into the staffing decision.",
+          "The UC07 dashboard shows the two roles and their modelled team impact; AI explanation, open roles and fit are examined below."
+        ]
+      },
+      "next_page_ids": [
+        "14",
+        "09",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "20": {
+      "case_tag": {
+        "DE": "Gateway Gardens; Teamkapazität",
+        "EN": "Gateway Gardens; team capacity"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Zwei Optionen; gemeinsame Entscheidungskriterien",
+        "EN": "Two options; shared decision criteria"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Das Luftbild verortet Gateway Gardens; der anschließende Konzeptschnitt erläutert den baulichen Anwendungskontext der Kapazitätsfrage.",
+          "Der konzeptionelle Gateway-Schnitt erklärt den Arbeitsbereich; die folgende Teamansicht zeigt die Ausgangslage des Planungsszenarios.",
+          "Die Teamansicht zeigt die modellierte Ausgangslage; darunter werden interne Verstärkung und externe Besetzung als Alternativen verglichen."
+        ],
+        "EN": [
+          "The aerial view establishes Gateway Gardens; the following conceptual section explains the construction context of the capacity question.",
+          "The conceptual Gateway section explains the work area; the following team view shows the planning scenario’s baseline.",
+          "The team view shows the modelled baseline; internal support and external hiring are compared as alternatives below."
+        ]
+      },
+      "next_page_ids": [
+        "06",
+        "15",
+        "09",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "gallery_structure": "branch comparison; never imply that the two staffing options happen sequentially"
+    },
+    "21": {
+      "case_tag": {
+        "DE": "UC06; WP-EL-042; Inbetriebnahme",
+        "EN": "UC06; WP-EL-042; commissioning"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Nachweis; Teamwirkung; Freigabe",
+        "EN": "Evidence; team contribution; approval"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Der konzeptionelle Unterweser-Schnitt erläutert ein Konverterumfeld; die UC06-Demo konkretisiert danach den Bedarf an Schutztechnik für die Inbetriebnahme.",
+          "Die UC06-Ansicht stellt benötigte Fähigkeiten und verfügbare Kapazität gegenüber; der nächste Vergleich prüft die Passung eines Kandidaten.",
+          "Die UC06-Shortlist stellt Kandidaten für das Arbeitspaket gegenüber; danach werden Nachweise, Teamwirkung und Freigabe geprüft."
+        ],
+        "EN": [
+          "The conceptual Unterweser section explains a converter setting; the UC06 demo then defines protection-engineering needs for commissioning.",
+          "The UC06 view compares required capabilities with available capacity; the next comparison examines a candidate’s fit.",
+          "The UC06 shortlist compares candidates for the work package; evidence, team contribution and approval are examined next."
+        ]
+      },
+      "next_page_ids": [
+        "16",
+        "09",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      }
+    },
+    "23": {
+      "case_tag": {
+        "DE": "Prozesswirkung; Ausgangswert und Rückmeldung",
+        "EN": "Process impact; baseline and feedback"
+      },
+      "gallery_mode": "related_applications",
+      "gallery_heading": {
+        "DE": "Messlogik auf weitere Arbeitspakete übertragen",
+        "EN": "Apply the measurement logic to other packages"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Der Riederwald-Konzeptschnitt veranschaulicht einen technischen Arbeitsumfang; die folgende Vorlage definiert, wie dessen Prozesswirkung verglichen werden kann.",
+          "Die leere Vergleichsvorlage legt Zeitraum, Stichprobe und Ausgangswert fest; die nächste Vorlage konkretisiert die Freigabezeit.",
+          "Die leere Freigabevorlage verbindet vollständigen Eingang mit autorisierter Freigabe; Qualitätsprüfung und wirtschaftliche Bewertung ergänzen diesen Messwert."
+        ],
+        "EN": [
+          "The Riederwald concept section illustrates a technical work scope; the following template defines how its process impact can be compared.",
+          "The blank comparison template defines period, sample and baseline; the next template specifies release-cycle time.",
+          "The blank release template connects complete receipt with authorised release; quality review and economic assessment complement this measure."
+        ]
+      },
+      "next_page_ids": [
+        "03",
+        "07",
+        "24"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "roi_insertion": "Replace the empty/abstract outcome with the verified >800% source and its scope, denominator and period. If it is a scenario, label it a scenario. Do not equate benefit/cost multiple with net ROI."
+    },
+    "24": {
+      "case_tag": {
+        "DE": "Workforce; Entscheidung und Nachmessung",
+        "EN": "Workforce; decision and measurement"
+      },
+      "gallery_mode": "sequence",
+      "gallery_heading": {
+        "DE": "Vergleichen; beobachten; neu entscheiden",
+        "EN": "Compare; observe; decide again"
+      },
+      "purpose_bridges": {
+        "DE": [
+          "Die illustrative Projektbesprechung zeigt die verantwortlichen Personen im Arbeitskontext; die nächste Vorlage hält den Bedarf vor der Entscheidung fest.",
+          "Die leere Vorlage erfasst Arbeitspaket, Fähigkeiten, Kapazität und Zeitpunkt; darauf baut der Vergleich der Besetzungsoptionen auf.",
+          "Die leere Szenarienvorlage stellt Kapazität, Bindungen und Annahmen gegenüber; anschließend werden Vergleich, Nachmessung und erneute Entscheidung verbunden."
+        ],
+        "EN": [
+          "The illustrative project meeting puts accountable people in the work context; the next template records the need before a decision.",
+          "The blank template records work package, skills, capacity and timing; this provides the basis for comparing staffing options.",
+          "The blank scenario template compares capacity, commitments and assumptions; comparison, follow-up and a renewed decision are then connected."
+        ]
+      },
+      "next_page_ids": [
+        "09",
+        "20",
+        "21",
+        "23"
+      ],
+      "close_loop": {
+        "DE": "Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen.",
+        "EN": "Review the outcome; update assumptions; agree the next action."
+      },
+      "roi_insertion": "Distinguish modelled workforce business case and observed follow-up. Existing native WI scenario views may already contain an illustrative business case; preserve their scenario status."
+    }
+  },
+  "core_failure_diagnosis": [
+    "R3 prioritised coverage and a reuse tally over a continuous scene and decision.",
+    "Unlabelled changes of project identity made adjacent frames look unrelated.",
+    "Gallery captions were detached by image padding and large dark caption plates.",
+    "The current pages show measurement templates but do not integrate the actual economic argument into the decision loop."
+  ],
+  "layout_guidance": {
+    "keep": "Keep canonical 27-page sitemap and existing eight-section case-page architecture.",
+    "media_frames": [
+      "Use a landscape frame for landscape project imagery; keep full source view and credits.",
+      "Use white contained full-frame panels for native product views.",
+      "Place title/caption directly next to or directly below the image; remove the artificial128px blank caption reserve and detached black tail.",
+      "Do not put a wide project view into the tall arched portrait slot; adapt the media frame within the existing grid.",
+      "Keep source photo/concept pairs at equal width with a shared scenario label. Label photo vs conceptual representation; never invent a before/after outcome."
+    ],
+    "narrative_links": [
+      "Show the case tag before the first image and repeat it briefly at the native UI connection.",
+      "Use the purpose bridge above the media row, so the relationship is readable before someone studies a screenshot.",
+      "Gallery sequence captions should name actions, not merely filenames or project names.",
+      "For related_applications, explicitly say they are different projects sharing one workflow.",
+      "The outcome block links to the relevant Business Impact page; that page returns to the service/product for the next calibrated decision."
+    ],
+    "navigation": [
+      "A service explains the work and responsibility.",
+      "The product shows the control view.",
+      "The use case walks through one named decision.",
+      "Business Impact states the economic and operational evidence.",
+      "The next action starts the next loop."
+    ]
+  },
+  "user_scope_warning": "The exact39-asset requirement is satisfied, but visual meaning remains primary. If a truly unrelated image cannot be connected honestly, remove it from this page and use it in a clearly labelled project-application strip; do not fabricate one project identity.",
+  "intentional_paired_representations": [
+    {
+      "page": "10",
+      "assets": [
+        "s21_perspective",
+        "s21_section"
+      ],
+      "reason": "Same wall composition, whole detail and conceptual section; explicit representation labels."
+    },
+    {
+      "page": "11",
+      "assets": [
+        "hbf_whole",
+        "hbf"
+      ],
+      "reason": "Same Frankfurt Hbf composition, whole view and conceptual section; not a before/after claim."
+    },
+    {
+      "page": "13",
+      "assets": [
+        "photo_plant",
+        "plant"
+      ],
+      "reason": "Same Charlottenburg composition, photograph and conceptual section; not a before/after claim."
+    }
+  ],
+  "bridge_alignment_review": {
+    "status": "all 57 first-three-media bridges reviewed against final asset IDs and source descriptions",
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "role_order": [
+      "environment",
+      "challenge",
+      "evidence"
+    ],
+    "specific_corrections": [
+      "Page11 challenge now describes the Hbf conceptual section; evidence now describes the drawing register.",
+      "Page20 challenge now describes the Gateway cutaway; evidence now describes the team baseline.",
+      "Evidence bridges describe the currently visible asset before connecting to the gallery or next step.",
+      "Page19 labels Coburg as a separate illustrative railway context from the UC07 staffing demo.",
+      "Page03 labels the generic converter scene as an illustration rather than another Unterweser photograph.",
+      "Hbf whole/section, Charlottenburg photograph/concept and S21 perspective/section are explicitly paired representations, not before-and-after outcomes.",
+      "Eljon handover: page21 evidence uses the UC06 shortlist. The report and its existing projection crop count as one source family, with two total uses per language."
+    ]
+  },
+  "counting_rule": "At most two uses of an underlying content image or motif per language; crops and related renderings count together. Home active panels are the same placement as their selected tabs.",
+  "limits": {
+    "maximum_per_family_per_locale": 2
+  },
+  "image_architecture": "Context → work and responsibility → controlled decision → measured outcome → next decision.",
+  "retired_assets": [
+    "higherd_ai_panel"
+  ],
+  "reuse_justifications": [
+    {
+      "page": "10",
+      "assets": [
+        "s21_perspective",
+        "s21_section"
+      ],
+      "reason": "Same wall composition, whole detail and conceptual section; explicit representation labels."
+    },
+    {
+      "page": "11",
+      "assets": [
+        "hbf_whole",
+        "hbf"
+      ],
+      "reason": "Same Frankfurt Hbf composition, whole view and conceptual section; not a before/after claim."
+    },
+    {
+      "page": "13",
+      "assets": [
+        "photo_plant",
+        "plant"
+      ],
+      "reason": "Same Charlottenburg composition, photograph and conceptual section; not a before/after claim."
+    }
+  ]
+}
