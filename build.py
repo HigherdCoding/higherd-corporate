@@ -133,6 +133,16 @@ def build():
             s = lang_link.sub(lambda m: url(m.group(2), m.group(1)), s)
             s = rel_link.sub(lambda m: url(m.group(1), lang), s)
 
+            if p['slug'] == 'contact' and site.get('leadFlow'):
+                # enquiries go to the Power Automate lead flow instead of a prepared email
+                s = s.replace('action="mailto:info@higherd.de" method="post" enctype="text/plain"',
+                              'action="%s" method="post"' % html.escape(site['leadFlow']), 1)
+                s = s.replace('>Prepare enquiry</button>', '>Send enquiry</button>', 1)
+                s = s.replace('>Anfrage vorbereiten</button>', '>Anfrage senden</button>', 1)
+                s = s.replace('</body>', '<script>%s</script></body>' % read(os.path.join(R4, 'lead-form.js')), 1)
+                if 'action="mailto:' in s:
+                    print('warning: contact form not switched in', lang)
+
             robots = 'index, follow' if site.get('index') else 'noindex'
             s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="%s">' % robots, s, count=1)
             seo = ('<link rel="canonical" href="{o}{me}"><link rel="alternate" hreflang="de" href="{o}{de}">'
