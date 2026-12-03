@@ -233,10 +233,37 @@ a:focus-visible,button:focus-visible,[role=tab]:focus-visible,summary:focus-visi
   outline:2px solid var(--hd-indigo);outline-offset:3px;border-radius:10px}
 footer a:focus-visible{outline-color:#fff}
 
+
+/* ---------- product views of different shapes: no empty white bands.
+   The view sits on a light drawing-sheet surface at its own proportions,
+   on its own white background, complete and uncropped. */
+main div.relative:has(>img[style*="object-fit:contain;background:#fff"]){
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:540px;grid-auto-rows:auto;
+  aspect-ratio:auto!important;
+  background-color:#f3f5f9;background-image:radial-gradient(#d5dbe5 1px,transparent 1.2px);background-size:20px 20px}
+main div.relative>img[style*="object-fit:contain;background:#fff"]{
+  justify-self:center;align-self:center;
+  width:auto!important;height:auto!important;max-width:calc(100% - 64px);max-height:calc(100% - 64px);
+  border-radius:12px;outline:1px solid #e2e8f0;
+  box-shadow:0 1px 2px #0f172a14,0 16px 36px -14px #0f172a47}
+main div.relative:has(>img[style*="object-fit:contain;background:#fff"])>.r4-inline-caption{background:#fff}
+
+/* Higherd AI phone view: the card takes the phone's shape */
+main div.aspect-4\/3:has(>img[src*="7639042845c2f137"]){
+  aspect-ratio:auto!important;width:fit-content;max-width:100%;margin-inline:auto;background:#fff}
+main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:560px!important;width:auto!important;max-height:none!important;max-width:100%}
+
+/* ---------- tabs: every option reads as a button on the track */
+[role=tab]{border:1px solid transparent;letter-spacing:.02em}
+[role=tab][aria-selected=false]{color:#4338ca}
+
 /* ---------- small screens */
 @media (max-width:640px){
   [role=tablist],div:has(>[role=tab][data-tab-image]){width:auto;border-radius:20px}
   .r4-media-purpose{font-size:14px}
+  main div.relative:has(>img[style*="object-fit:contain;background:#fff"]){grid-template-rows:300px}
+  main div.relative>img[style*="object-fit:contain;background:#fff"]{max-width:calc(100% - 32px);max-height:calc(100% - 32px)}
+  main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:440px!important}
 }
 
 @media (prefers-reduced-motion:reduce){
