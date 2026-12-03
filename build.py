@@ -118,6 +118,8 @@ def build():
     asset_ref = re.compile(r'\.\./assets/([A-Za-z0-9_.-]+)')
     legal_links = re.compile(r'<a\b[^>]*href="(privacy|terms)\.html"[^>]*>.*?</a>', re.S)
 
+    refine = read(os.path.join(R4, 'refine.css'))  # visual polish on top of the R4 styles
+
     for lang in ('DE', 'EN'):
         for p in pages:
             s = read(os.path.join(R4, 'pages', lang, p['slug'] + '.html'))
@@ -147,7 +149,8 @@ def build():
             s = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="%s">' % robots, s, count=1)
             seo = ('<link rel="canonical" href="{o}{me}"><link rel="alternate" hreflang="de" href="{o}{de}">'
                    '<link rel="alternate" hreflang="en" href="{o}{en}"><link rel="alternate" hreflang="x-default" href="{o}{de}">'
-                   '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">').format(
+                   '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">'
+                   '<style id="higherd-refine">' + refine.replace('{', '{{').replace('}', '}}') + '</style>').format(
                 o=origin, me=url(p['slug'], lang), de=url(p['slug'], 'DE'), en=url(p['slug'], 'EN'))
             s = s.replace('</head>', seo + '</head>', 1)
 
