@@ -119,6 +119,19 @@ def build():
     legal_links = re.compile(r'<a\b[^>]*href="(privacy|terms)\.html"[^>]*>.*?</a>', re.S)
 
     refine = read(os.path.join(R4, 'refine.css'))  # visual polish on top of the R4 styles
+    refine += '\n' + read(os.path.join(R4, 'interact.css'))
+    interact = read(os.path.join(R4, 'interact.js'))  # workflow rail, hotspots, ROI sliders
+
+    def roi_model(lang):
+        """The full ROI calculator block from the Workforce & Matching Performance page."""
+        s = read(os.path.join(R4, 'pages', lang, 'workforce-matching-performance.html'))
+        start = s.rindex('<div', 0, s.index('id="roi-model"'))
+        depth, i = 0, start
+        for m in re.finditer(r'<(/?)div\b', s[start:]):
+            depth += -1 if m.group(1) else 1
+            if depth == 0:
+                return s[start:start + m.start()] + '</div>'
+        raise ValueError('ROI calculator not closed in ' + lang)
 
     for lang in ('DE', 'EN'):
         for p in pages:
@@ -130,6 +143,14 @@ def build():
             if p['slug'] in legal_ok:
                 body = read(os.path.join(R4, 'legal', '%s.%s.html' % (p['slug'], lang.lower())))
                 s = re.sub(r'<main\b.*?</main>', lambda m: body, s, count=1, flags=re.S)
+
+            if p['slug'] == 'business-impact':
+                # show the working calculator here instead of the teaser that links to it
+                s, n = re.subn(r'<aside class="higherd-roi higherd-roi--compact".*?</aside>',
+                               lambda m: '<div class="hd-roi-host">' + roi_model(lang) + '</div>', s, count=1, flags=re.S)
+                if not n:
+                    print('warning: ROI teaser not found on business-impact', lang)
+            s = s.replace('</body>', '<script>%s</script></body>' % interact.replace('</', '<\\/'), 1)
 
             s = asset_ref.sub(lambda m: '/assets/' + assets[m.group(1)], s)
             s = lang_link.sub(lambda m: url(m.group(2), m.group(1)), s)

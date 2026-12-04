@@ -234,19 +234,16 @@ a:focus-visible,button:focus-visible,[role=tab]:focus-visible,summary:focus-visi
 footer a:focus-visible{outline-color:#fff}
 
 
-/* ---------- product views of different shapes: no empty white bands.
-   The view sits on a light drawing-sheet surface at its own proportions,
-   on its own white background, complete and uncropped. */
-main div.relative:has(>img[style*="object-fit:contain;background:#fff"]){
-  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:540px;grid-auto-rows:auto;
-  aspect-ratio:auto!important;
-  background-color:#f3f5f9;background-image:radial-gradient(#d5dbe5 1px,transparent 1.2px);background-size:20px 20px}
-main div.relative>img[style*="object-fit:contain;background:#fff"]{
-  justify-self:center;align-self:center;
-  width:auto!important;height:auto!important;max-width:calc(100% - 64px);max-height:calc(100% - 64px);
-  border-radius:12px;outline:1px solid #e2e8f0;
-  box-shadow:0 1px 2px #0f172a14,0 16px 36px -14px #0f172a47}
-main div.relative:has(>img[style*="object-fit:contain;background:#fff"])>.r4-inline-caption{background:#fff}
+/* ---------- product views of different shapes: no empty bands.
+   The view takes the full width of its card at its own proportions, so it is
+   complete, uncropped and edge to edge. The selectors accept both spellings of
+   the inline style: the tab script rewrites it (#fff -> rgb(255, 255, 255))
+   when a tab is clicked. */
+main div.relative:has(>img:is([style*="object-fit:contain"],[style*="object-fit: contain"]):is([style*="background:#fff"],[style*="background: rgb(255, 255, 255)"])){
+  display:block!important;height:auto!important;aspect-ratio:auto!important;background:#fff}
+main div.relative>img:is([style*="object-fit:contain"],[style*="object-fit: contain"]):is([style*="background:#fff"],[style*="background: rgb(255, 255, 255)"]){
+  display:block!important;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;
+  object-fit:fill!important;border-bottom:1px solid #e2e8f0}
 
 /* Higherd AI phone view: the card takes the phone's shape */
 main div.aspect-4\/3:has(>img[src*="7639042845c2f137"]){
@@ -261,8 +258,6 @@ main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:560px!important;width:a
 @media (max-width:640px){
   [role=tablist],div:has(>[role=tab][data-tab-image]){width:auto;border-radius:20px}
   .r4-media-purpose{font-size:14px}
-  main div.relative:has(>img[style*="object-fit:contain;background:#fff"]){grid-template-rows:300px}
-  main div.relative>img[style*="object-fit:contain;background:#fff"]{max-width:calc(100% - 32px);max-height:calc(100% - 32px)}
   main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:440px!important}
 }
 
@@ -270,6 +265,220 @@ main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:560px!important;width:a
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
   .r4-story-card:hover,.r4-hub-link:hover,.r4-loop-nav a:hover,main a.bg-primary:hover,.r4-action:hover,form [type=submit]:hover{transform:none}
 }
+
+/* Styles for r4/interact.js (added to every page by build.py). */
+
+/* ---------- 1a. step-through workflow (solution pages, "three connected views") */
+.hd-flow{margin-top:32px;text-align:left}
+/* the site-wide [role=tablist] pill track and [role=tab] states must not apply to this rail */
+.hd-flow .hd-flow__rail{position:relative;display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:12px;width:100%;max-width:none;margin:0 0 20px;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+.hd-flow .hd-flow__tab,.hd-flow .hd-flow__tab:hover{background:none;box-shadow:none;border-color:transparent;letter-spacing:0}
+.hd-flow .hd-flow__tab[aria-selected=false]{color:#475569}
+.hd-flow .hd-flow__tab[aria-selected=false]:hover{color:#312e81}
+.hd-flow__bar{position:absolute;left:calc(100%/6);right:calc(100%/6);top:27px;height:2px;background:#e2e8f0;border-radius:2px;pointer-events:none}
+.hd-flow__fill{position:absolute;inset:0;background:var(--hd-indigo,#4f46e5);transform-origin:left;transform:scaleX(0);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.hd-flow__tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 8px 10px;border:0;border-radius:14px;background:none;color:#475569;font:inherit;font-size:14px;font-weight:600;line-height:1.3;text-align:center;cursor:pointer;transition:color .2s}
+.hd-flow__tab:hover{color:#312e81}
+.hd-flow__num{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border:2px solid #e2e8f0;border-radius:50%;background:#fff;color:#64748b;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;transition:background .25s,border-color .25s,color .25s,box-shadow .25s}
+.hd-flow__tab.is-done .hd-flow__num{border-color:var(--hd-indigo,#4f46e5);color:var(--hd-indigo,#4f46e5)}
+.hd-flow__tab[aria-selected=true]{color:#1e1b4b}
+.hd-flow__tab[aria-selected=true] .hd-flow__num{border-color:var(--hd-indigo,#4f46e5);background:var(--hd-indigo,#4f46e5);color:#fff;box-shadow:0 0 0 6px #4f46e51f}
+.hd-flow__stage{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);overflow:hidden;border:1px solid #e5e7eb;border-radius:24px;background:#fff;box-shadow:var(--hd-shadow-2,0 10px 30px -12px #0f172a33)}
+.hd-flow__media{display:grid;align-items:center;background:#fff;border-right:1px solid #e2e8f0}
+.hd-flow__img{grid-area:1/1;display:block;width:100%;height:auto;opacity:0;transform:scale(.985);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.hd-flow__img.is-on{opacity:1;transform:none;pointer-events:auto}
+.hd-flow__copy{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:clamp(22px,3vw,40px)}
+.hd-flow__count{margin:0;color:var(--hd-indigo,#4f46e5);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hd-flow__title{margin:0;color:#0f172a;font-size:clamp(22px,2.2vw,28px);font-weight:700;line-height:1.2}
+.hd-flow__desc{margin:0;color:#475569;font-size:16px;line-height:1.6}
+.hd-flow__link{margin-top:4px}
+.hd-flow__nav{display:flex;gap:10px;margin-top:auto;padding-top:18px}
+.hd-flow__btn{padding:10px 16px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;color:#334155;font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.hd-flow__btn:hover:not(:disabled){border-color:var(--hd-indigo,#4f46e5);color:#312e81}
+.hd-flow__btn:disabled{opacity:.4;cursor:default}
+.hd-flow__btn--primary{border-color:var(--hd-indigo,#4f46e5);background:var(--hd-indigo,#4f46e5);color:#fff}
+.hd-flow__btn--primary:hover:not(:disabled){background:#4338ca;color:#fff}
+@media (max-width:860px){
+  .hd-flow__stage{grid-template-columns:1fr}
+  .hd-flow__media{border-right:0;border-bottom:1px solid #e2e8f0}
+  .hd-flow__tab{font-size:12px}
+  .hd-flow__num{width:36px;height:36px;font-size:12px}
+  .hd-flow__bar{top:23px}
+}
+
+/* ---------- 1b. floating progress strip */
+.hd-progress{position:fixed;left:50%;bottom:20px;z-index:40;max-width:calc(100vw - 24px);transform:translate(-50%,calc(100% + 32px));opacity:0;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .25s;pointer-events:none}
+.hd-progress.is-visible{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.hd-progress__list{display:flex;gap:2px;margin:0;padding:6px;list-style:none;border:1px solid #e2e8f0;border-radius:999px;background:#ffffffeb;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 32px -10px #0f172a40}
+.hd-progress__link{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;color:#64748b;font-size:13px;font-weight:600;white-space:nowrap;text-decoration:none;transition:background .2s,color .2s}
+.hd-progress__link:hover{background:#eef2ff;color:#312e81}
+.hd-progress__dot{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#f1f5f9;color:#64748b;font-size:12px;font-variant-numeric:tabular-nums;transition:background .2s,color .2s}
+.hd-progress__link.is-done .hd-progress__dot{background:#e0e7ff;color:#4338ca}
+.hd-progress__link[aria-current]{background:#eef2ff;color:#1e1b4b}
+.hd-progress__link[aria-current] .hd-progress__dot{background:var(--hd-indigo,#4f46e5);color:#fff}
+@media (max-width:760px){
+  .hd-progress{bottom:12px}
+  .hd-progress__link{padding:4px}
+  .hd-progress__text{display:none}
+  .hd-progress__link[aria-current]{padding-right:12px}
+  .hd-progress__link[aria-current] .hd-progress__text{display:inline}
+}
+@media print{.hd-progress{display:none}}
+
+/* ---------- 2. hotspots on the home product views */
+.hd-hs{position:relative}
+/* the dots are placed in % of the picture, so the picture must fill the wrapper exactly */
+.hd-hs>img{display:block!important;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;object-fit:fill!important;border-bottom:1px solid #e2e8f0}
+.hd-hs__layer{position:absolute;inset:0;pointer-events:none}
+.hd-hs__spot{position:absolute;width:0;height:0;pointer-events:auto}
+.hd-hs__dot{position:absolute;left:-15px;top:-15px;display:grid;place-items:center;width:30px;height:30px;padding:0;border:2px solid #fff;border-radius:50%;background:var(--hd-indigo,#4f46e5);color:#fff;font:700 13px/1 inherit;font-family:inherit;cursor:pointer;box-shadow:0 2px 8px #1e1b4b59;transition:transform .2s}
+.hd-hs__dot::before{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid #4f46e5;opacity:0;animation:hd-pulse 2.4s cubic-bezier(.2,.7,.2,1) infinite}
+.hd-hs__spot:nth-child(2) .hd-hs__dot::before{animation-delay:.6s}
+.hd-hs__spot:nth-child(3) .hd-hs__dot::before{animation-delay:1.2s}
+.hd-hs__spot:nth-child(4) .hd-hs__dot::before{animation-delay:1.8s}
+.hd-hs.was-used .hd-hs__dot::before{animation:none}
+.hd-hs__dot:hover,.hd-hs__spot.is-open .hd-hs__dot{transform:scale(1.12)}
+.hd-hs__spot.is-open{z-index:2}
+@keyframes hd-pulse{0%{transform:scale(.6);opacity:.8}70%,100%{transform:scale(1.35);opacity:0}}
+.hd-hs__tip{position:absolute;left:24px;top:-18px;display:flex;flex-direction:column;gap:4px;width:min(280px,60vw);padding:12px 14px;border:1px solid #e2e8f0;border-radius:14px;background:#fff;color:#475569;font-size:14px;line-height:1.45;text-align:left;box-shadow:0 18px 40px -14px #0f172a59;animation:hd-tip .18s ease-out}
+.hd-hs__tip strong{color:#0f172a;font-size:14px}
+.hd-hs__spot.is-left .hd-hs__tip{left:auto;right:24px}
+.hd-hs__spot.is-up .hd-hs__tip{top:auto;bottom:-18px}
+@keyframes hd-tip{from{opacity:0;transform:translateY(4px)}}
+.hd-hs__hint{position:absolute;left:50%;top:12px;transform:translateX(-50%);white-space:nowrap;margin:0;padding:6px 12px;border-radius:999px;background:#1e1b4bd9;color:#fff;font-size:12px;font-weight:600;pointer-events:none;transition:opacity .3s}
+.hd-hs:not(.has-spots) .hd-hs__hint,.hd-hs.was-used .hd-hs__hint{opacity:0}
+@media (max-width:640px){
+  .hd-hs__dot{left:-11px;top:-11px;width:22px;height:22px;font-size:11px}
+  .hd-hs__tip{width:min(220px,64vw);font-size:13px}
+  .hd-hs__hint{display:none}
+}
+
+/* ---------- 3. ROI calculator: sliders and bars */
+.hd-roi-range{-webkit-appearance:none;appearance:none;display:block;width:100%;height:6px;margin:12px 0 2px;padding:0!important;border:0!important;border-radius:999px;background:linear-gradient(90deg,var(--roi-primary,#4f46e5) var(--p,0%),#e2e8f0 var(--p,0%))!important;cursor:pointer}
+.hd-roi-range::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border:3px solid #fff;border-radius:50%;background:var(--roi-primary,#4f46e5);box-shadow:0 1px 4px #0f172a59}
+.hd-roi-range::-moz-range-thumb{width:16px;height:16px;border:3px solid #fff;border-radius:50%;background:var(--roi-primary,#4f46e5);box-shadow:0 1px 4px #0f172a59}
+.hd-roi-bars{display:grid;gap:10px;margin:0 0 1rem;padding:1rem 1.1rem;border:1px solid var(--roi-line,#e2e8f0);border-radius:.75rem;background:#fff}
+.hd-roi-bars__row{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) minmax(80px,auto);align-items:center;gap:12px;font-size:.85rem;color:var(--roi-muted,#475569)}
+.hd-roi-bars__track{position:relative;height:14px;border-radius:999px;background:#f1f5f9;overflow:hidden}
+.hd-roi-bars__fill{position:absolute;inset:0 auto 0 0;width:0;border-radius:999px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.hd-roi-bars__row--cost .hd-roi-bars__fill{background:#94a3b8}
+.hd-roi-bars__row--benefit .hd-roi-bars__fill{background:#b45309}
+.hd-roi-bars.is-above .hd-roi-bars__row--benefit .hd-roi-bars__fill{background:var(--roi-primary,#4f46e5)}
+.hd-roi-bars__row--target .hd-roi-bars__fill{background:repeating-linear-gradient(135deg,#c7d2fe 0 6px,#e0e7ff 6px 12px)}
+.hd-roi-bars__val{color:var(--roi-ink,#0f172a);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.hd-roi-bars__verdict{margin:2px 0 0;font-size:.85rem;font-weight:700;color:#92400e}
+.hd-roi-bars.is-above .hd-roi-bars__verdict{color:var(--roi-primary,#4f46e5)}
+@media (max-width:640px){
+  .hd-roi-bars__row{grid-template-columns:1fr auto;gap:4px 10px}
+  .hd-roi-bars__track{grid-column:1/-1;grid-row:2}
+}
+/* the Business Impact page shows the full calculator */
+.hd-roi-host{max-width:1152px;margin:40px auto 0;padding:0 16px}
+.hd-roi-host .higherd-roi{margin:0}
+
+@media (prefers-reduced-motion:reduce){
+  .hd-hs__dot::before{animation:none}
+  .hd-flow__img,.hd-flow__fill,.hd-progress,.hd-roi-bars__fill{transition:none}
+}
+
+/* ---------- use cases: pictures open the UC's own page */
+.hd-uc-link,.hd-uc-pic{position:relative;display:block;color:inherit;text-decoration:none;cursor:pointer}
+.hd-flow__stage>.hd-uc-link{display:grid;border-right:1px solid #e2e8f0}
+.hd-flow__stage>.hd-uc-link>.hd-flow__media{border-right:0}
+.hd-uc-badge{position:absolute;right:12px;bottom:12px;z-index:2;padding:6px 12px;border-radius:999px;background:var(--hd-indigo,#4f46e5);color:#fff;font-size:12px;font-weight:700;line-height:1.3;letter-spacing:.01em;box-shadow:0 6px 16px -6px #1e1b4b80;transition:transform .2s,background .2s;pointer-events:none}
+.hd-uc-link:hover .hd-uc-badge,.hd-uc-link:focus-visible .hd-uc-badge,.hd-uc-pic:hover .hd-uc-badge{transform:translateY(-2px);background:#4338ca}
+.hd-uc-link img,.hd-uc-pic img{transition:filter .2s}
+.hd-uc-link:hover img,.hd-uc-pic:hover img{filter:brightness(.97)}
+@media (max-width:860px){.hd-flow__stage>.hd-uc-link{border-right:0;border-bottom:1px solid #e2e8f0}}
+.hd-uc-badge--link{pointer-events:auto;text-decoration:none}
+.hd-uc-badge--link:hover,.hd-uc-badge--link:focus-visible{transform:translateY(-2px);background:#4338ca;color:#fff}
+/* home: bottom right holds the photo credit on the project view */
+.hd-hs>.hd-uc-badge--link{right:auto;left:12px}
+
+/* ---------- home: working Higherd AI phone (replaces the static product view) */
+.hd-ai{--ai:#4a0aa8;--ai-wash:#f1eefa;position:relative;width:100%;max-width:390px;margin-inline:auto;display:flex;flex-direction:column;
+  background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--hd-shadow-3);border:1px solid #e5e7eb;font-family:Inter,system-ui,sans-serif;color:#0f172a}
+.hd-ai__head{background:var(--ai);color:#fff;padding:14px 20px 12px}
+.hd-ai__crumb{display:block;font-size:9px;font-weight:700;letter-spacing:.06em;opacity:.9}
+.hd-ai__head strong{display:block;font-size:22px;font-weight:700;letter-spacing:-.01em;margin-top:2px}
+.hd-ai__who{display:flex;align-items:center;gap:12px;padding:16px 20px 4px}
+.hd-ai__who img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:1px solid #e2e8f0}
+.hd-ai__who b{display:block;font-size:14px}
+.hd-ai__who small{display:block;font-size:12px;color:#64748b}
+.hd-ai__title{padding:10px 20px 8px}
+.hd-ai__title h3{font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0}
+.hd-ai__title h3::before{display:none!important}
+.hd-ai__title p{font-size:13px;color:#64748b;margin:6px 0 0}
+.hd-ai__status{display:flex;align-items:center;gap:10px;margin:4px 20px 10px;padding:5px 10px;border-radius:999px;background:#1e1438;color:#fff;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden}
+.hd-ai__wave{flex:1;display:flex;align-items:center;gap:3px;height:14px;justify-content:flex-end}
+.hd-ai__wave i{width:2px;height:var(--h);border-radius:2px;background:#a78bfa;opacity:.7;transform-origin:center}
+.hd-ai.is-writing .hd-ai__wave i{animation:hd-ai-wave .7s ease-in-out infinite alternate;opacity:1}
+@keyframes hd-ai-wave{to{transform:scaleY(.3)}}
+.hd-ai__log{height:236px;overflow-y:auto;padding:4px 20px 8px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth;overscroll-behavior:contain}
+.hd-ai__log:focus-visible{outline:2px solid var(--hd-indigo);outline-offset:-2px;border-radius:0}
+.hd-ai__msg{border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.45;animation:hd-ai-in .25s ease-out}
+.hd-ai__msg p{margin:0;min-height:1.45em}
+.hd-ai__msg--ai{background:var(--ai-wash);color:#1e293b;margin-right:18px}
+.hd-ai__msg--q{background:var(--ai);color:#fff;margin-left:36px;align-self:flex-end}
+.hd-ai__who-l{display:block;font-size:10.5px;font-weight:600;color:var(--ai);margin-bottom:3px}
+.hd-ai__msg--q .hd-ai__who-l{color:#ddd6fe}
+.hd-ai__msg--dots{width:fit-content}
+.hd-ai__msg--dots p{display:flex;gap:4px;align-items:center}
+.hd-ai__msg--dots i{width:6px;height:6px;border-radius:50%;background:var(--ai);opacity:.35;animation:hd-ai-dot 1s infinite}
+.hd-ai__msg--dots i:nth-child(2){animation-delay:.15s}.hd-ai__msg--dots i:nth-child(3){animation-delay:.3s}
+@keyframes hd-ai-dot{50%{opacity:1;transform:translateY(-2px)}}
+@keyframes hd-ai-in{from{opacity:0;transform:translateY(6px)}}
+.hd-ai__msg--lock{border:1px dashed #c4b5fd}
+.hd-ai__msg--lock .hd-ai__btn{margin-top:8px;text-decoration:none}
+.hd-ai__role{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px;margin-top:8px}
+.hd-ai__role-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.hd-ai__role-h b{font-size:12.5px}.hd-ai__role-h small{font-size:11px;color:#64748b;white-space:nowrap}
+.hd-ai__role ul{margin:4px 0 0;padding-left:16px;font-size:12px;color:#334155;list-style:disc}
+.hd-ai__chips{display:flex;flex-direction:column;gap:6px;padding:4px 20px 10px}
+.hd-ai__btn{display:block;width:100%;text-align:left;border:0;border-radius:10px;padding:10px 14px;font:600 13px/1.3 Inter,system-ui,sans-serif;
+  background:var(--ai-wash);color:var(--ai);cursor:pointer;transition:background-color .15s,transform .15s}
+.hd-ai__btn:hover:not(:disabled){background:#e4dcf8;transform:translateY(-1px)}
+.hd-ai__btn--p{background:var(--ai);color:#fff}
+.hd-ai__btn--p:hover:not(:disabled){background:#3b0687}
+.hd-ai__btn:disabled{opacity:.55;cursor:default}
+.hd-ai__foot{padding:6px 20px 12px;border-top:1px solid #f1f5f9}
+.hd-ai__cont{text-align:center;margin-top:6px}
+.hd-ai__form{display:flex;gap:6px;margin-top:6px}
+.hd-ai__form[hidden]{display:none}
+.hd-ai__form input{flex:1;min-width:0;border:1px solid #d6d3f0;border-radius:10px;padding:9px 12px;font:13px Inter,system-ui,sans-serif}
+.hd-ai__send{width:40px;border:0;border-radius:10px;background:var(--ai);color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+.hd-ai__demo{display:block;text-align:center;font-size:12px;font-weight:600;color:var(--ai);margin-top:8px;text-decoration:none}
+.hd-ai__demo:hover{text-decoration:underline}
+.hd-ai__note{border-top:1px solid var(--hd-line);padding:8px 20px 12px}
+.hd-ai__note .media-truth{margin-top:0}
+@media (max-width:640px){.hd-ai__log{height:220px}.hd-ai__title h3{font-size:21px}}
+@media (prefers-reduced-motion:reduce){.hd-ai *{animation:none!important}}
+
+/* ---------- iPhone-style device around the Higherd AI chat */
+.hd-phone-wrap{width:100%;max-width:404px;margin-inline:auto}
+.hd-phone{position:relative;padding:11px;border-radius:60px;
+  background:linear-gradient(150deg,#3a3a40 0%,#18181c 40%,#0b0b0d 100%);
+  box-shadow:inset 0 0 0 1.5px #55555c,inset 0 0 0 5px #111114,0 2px 4px #0f172a33,0 30px 60px -20px #1e1b4b66,0 60px 90px -40px #0f172a55}
+/* side buttons */
+.hd-phone::before{content:"";position:absolute;left:-3px;top:150px;width:3px;height:56px;border-radius:2px 0 0 2px;background:#2a2a2f;
+  box-shadow:0 -48px 0 -14px #2a2a2f,0 70px 0 0 #2a2a2f}
+.hd-phone::after{content:"";position:absolute;right:-3px;top:200px;width:3px;height:88px;border-radius:0 2px 2px 0;background:#2a2a2f}
+.hd-phone__screen{position:relative;border-radius:49px;overflow:hidden;background:#fff;isolation:isolate}
+.hd-phone__island{position:absolute;z-index:3;top:11px;left:50%;transform:translateX(-50%);width:108px;height:31px;border-radius:20px;background:#000;
+  box-shadow:inset 0 0 0 1px #1c1c1f}
+.hd-phone__island::after{content:"";position:absolute;right:13px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#3b3b6b,#0a0a14 60%)}
+.hd-phone .hd-ai{max-width:none;border:0;border-radius:0;box-shadow:none}
+.hd-phone__bar{display:flex;justify-content:space-between;align-items:center;height:50px;padding:6px 30px 0 34px;background:var(--ai);color:#fff;
+  font:600 15px/1 -apple-system,"SF Pro Text",Inter,system-ui,sans-serif;letter-spacing:-.01em}
+.hd-phone__icons{display:flex;gap:6px;align-items:center}
+.hd-phone__icons svg{fill:currentColor;display:block}
+.hd-phone .hd-ai__head{padding-top:6px}
+.hd-phone .hd-ai__foot{padding-bottom:4px}
+.hd-phone__home{height:26px;display:grid;place-items:center;background:#fff}
+.hd-phone__home::before{content:"";width:128px;height:5px;border-radius:3px;background:#0f172a}
+.hd-phone-wrap>.hd-ai__note{border:0;padding:14px 0 0;display:flex;justify-content:center}
+@media (max-width:640px){.hd-phone{padding:8px;border-radius:48px}.hd-phone__screen{border-radius:40px}.hd-phone__bar{padding:4px 24px 0 28px}}
 </style></head><body class="min-h-screen flex flex-col"><div hidden=""></div><header class="sticky top-0 z-30 border-b border-slate-200/70 bg-white/80 backdrop-blur-md"><div class="mx-auto flex h-16 max-w-8xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"><a aria-label="Higherd home" class="flex items-center" href="/"><img alt="Higherd" width="200" height="60" decoding="async" data-nimg="1" class="h-10 w-auto" style="color:transparent" src="/assets/4cf69edbced1d790.png" loading="eager"></a><div class="relative hidden lg:block"><nav class="flex items-center gap-1"><a class="flex items-center gap-1 rounded-lg px-3 py-2 text-m font-medium transition-colors text-slate-950 hover:bg-slate-100 hover:text-slate-900" href="/higherd-way/">The Higherd Way<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></a><a class="flex items-center gap-1 rounded-lg px-3 py-2 text-m font-medium transition-colors text-slate-950 hover:bg-slate-100 hover:text-slate-900" href="/solutions/">Lösungen<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></a><a class="flex items-center gap-1 rounded-lg px-3 py-2 text-m font-medium transition-colors bg-slate-100 text-slate-900" href="/our-work/" aria-current="true">Unsere Arbeit<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></a><a class="flex items-center gap-1 rounded-lg px-3 py-2 text-m font-medium transition-colors text-slate-950 hover:bg-slate-100 hover:text-slate-900" href="/contact/">Kontakt</a></nav><div class="absolute left-1/2 top-full z-40 w-[min(calc(100vw-2rem),86rem)] -translate-x-1/2 pt-2 transition-all duration-200 pointer-events-none -translate-y-2 opacity-0"><div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-900/5"></div></div></div><div class="hidden items-center gap-1 lg:flex"><a class="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900" href="/en/our-work/matching-key-components/" aria-label="English version">EN</a><a class="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-violet-700" href="/contact/">Gespräch anfragen</a></div><button type="button" aria-label="Menü öffnen" aria-expanded="false" class="inline-flex size-10 items-center justify-center rounded-lg text-slate-700 transition-colors hover:bg-slate-100 lg:hidden" data-mobile-menu="mobile-navigation" aria-controls="mobile-navigation"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu size-6" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></div><nav id="mobile-navigation" hidden="hidden" aria-label="Mobile Navigation"><a href="/higherd-way/">The Higherd Way</a><a href="/solutions/">Lösungen</a><a href="/our-work/">Unsere Arbeit</a><a href="/business-impact/">Business Impact</a><a href="/contact/">Kontakt</a><a href="/en/our-work/matching-key-components/">EN</a></nav></header><div aria-hidden="true" class="fixed inset-0 z-50 flex flex-col bg-white transition-transform duration-300 ease-out lg:hidden pointer-events-none translate-x-full"><div class="flex h-16 items-center justify-between border-b border-slate-200/70 px-4"><a aria-label="Higherd home" class="flex items-center" href="/"><img alt="Higherd" loading="eager" width="140" height="32" decoding="async" data-nimg="1" class="h-8 w-auto" style="color:transparent" src="/assets/4cf69edbced1d790.png"></a><button type="button" aria-label="Close menu" class="inline-flex size-10 items-center justify-center rounded-lg text-slate-700 transition-colors hover:bg-slate-100"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x size-6" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div><nav class="flex-1 overflow-y-auto px-4 py-4"><ul class="space-y-1"><li><div><button type="button" aria-expanded="false" class="flex w-full items-center justify-between rounded-lg px-3 py-3 text-base font-medium text-slate-900 transition-colors hover:bg-slate-100">The Higherd Way<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 text-slate-500 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><div class="grid transition-all duration-200 grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><div class="space-y-5 px-1 pb-3 pt-1"><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Decision Intelligence</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/higherd-way/project-controls/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Project Controls</span></a></li><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/higherd-way/decision-workflow/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Decision Workflows</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">System Intelligence</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/workflow-automation/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Workflow Automation</span></a></li><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/connected-project-systems/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">System Integration</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">People, Culture &amp; Skills</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/engineering-recruiting-and-headhunting/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Engineering Recruiting</span></a></li><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/talent-matching-platform/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Talent Matching</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Integrated Solutions</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/digital-construction-management/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Digital Construction Managemen</span></a></li><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/solution/digital-teams-as-a-service/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Digital Teams as a Service</span></a></li></ul></div></div></div></div></div></li><li><div><button type="button" aria-expanded="false" class="flex w-full items-center justify-between rounded-lg px-3 py-3 text-base font-medium text-slate-900 transition-colors hover:bg-slate-100">Solutions<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 text-slate-500 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><div class="grid transition-all duration-200 grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><div class="space-y-3 px-1 pb-3 pt-1"><div class="overflow-hidden rounded-md border border-slate-200 border-l-2 bg-white shadow-sm" style="border-left-color:#882225"><div class="p-4"><div class="flex size-10 items-center justify-center rounded-none ring-1 ring-slate-200/80" style="background-color:#882225"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star size-5 text-white" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></div><a class="mt-3 block text-base font-bold text-slate-900 transition-colors hover:text-primary" href="/solution-category/hpm/">Higherd Project Management</a><p class="mt-1 text-sm text-slate-600">Delivery, management and technical project capability</p><ul class="mt-3 space-y-1.5 border-b border-slate-200 pb-3"><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/digital-construction-management/">Digital Construction Management</a></li><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/bim-plan-management/">BIM &amp; Plan Management</a></li></ul><a class="mt-4 inline-flex rounded-none px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90" style="background-color:#882225" href="/solution-category/hpm/">Explore HPM</a></div></div><div class="overflow-hidden rounded-md border border-slate-200 border-l-2 bg-white shadow-sm" style="border-left-color:#7008e7"><div class="p-4"><div class="flex size-10 items-center justify-center rounded-none ring-1 ring-slate-200/80" style="background-color:#7008e7"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star size-5 text-white" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></div><a class="mt-3 block text-base font-bold text-slate-900 transition-colors hover:text-primary" href="/solution-category/hpi/">Higherd Project Intelligence</a><p class="mt-1 text-sm text-slate-600">Connected project workflows, automation and software</p><ul class="mt-3 space-y-1.5 border-b border-slate-200 pb-3"><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/workflow-automation/">Workflow Automation</a></li><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/connected-project-systems/">Connected Project Systems</a></li></ul><a class="mt-4 inline-flex rounded-none px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90" style="background-color:#7008e7" href="/solution-category/hpi/">Explore HPI</a></div></div><div class="overflow-hidden rounded-md border border-slate-200 border-l-2 bg-white shadow-sm" style="border-left-color:#006FEE"><div class="p-4"><div class="flex size-10 items-center justify-center rounded-none ring-1 ring-slate-200/80" style="background-color:#006FEE"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star size-5 text-white" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></div><a class="mt-3 block text-base font-bold text-slate-900 transition-colors hover:text-primary" href="/solution-category/hwm/">Higherd Workforce Management</a><p class="mt-1 text-sm text-slate-600">Recruiting, headhunting, workforce planning and project teams</p><ul class="mt-3 space-y-1.5 border-b border-slate-200 pb-3"><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/engineering-recruiting-and-headhunting/">Engineering Recruiting &amp; Headhunting</a></li><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/digital-teams-as-a-service/">Digital Teams as a Service</a></li></ul><a class="mt-4 inline-flex rounded-none px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90" style="background-color:#006FEE" href="/solution-category/hwm/">Explore HWM</a></div></div><div class="overflow-hidden rounded-md border border-slate-200 border-l-2 bg-white shadow-sm" style="border-left-color:#FF8330"><div class="p-4"><div class="flex size-10 items-center justify-center rounded-none ring-1 ring-slate-200/80" style="background-color:#FF8330"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star size-5 text-white" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg></div><a class="mt-3 block text-base font-bold text-slate-900 transition-colors hover:text-primary" href="/solution-category/hwi/">Higherd Workforce Intelligence</a><p class="mt-1 text-sm text-slate-600">Skills + culture matching and talent intelligence software</p><ul class="mt-3 space-y-1.5 border-b border-slate-200 pb-3"><li class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4 shrink-0 text-slate-700" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg><a class="text-sm text-slate-700 transition-colors hover:text-primary" href="/solution/talent-matching-platform/">Talent Matching Platform</a></li></ul><a class="mt-4 inline-flex rounded-none px-4 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90" style="background-color:#FF8330" href="/solution-category/hwi/">Explore HWI</a></div></div></div></div></div></div></li><li><div><button type="button" aria-expanded="false" class="flex w-full items-center justify-between rounded-lg px-3 py-3 text-base font-medium text-slate-900 transition-colors hover:bg-slate-100">Our Work<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 text-slate-500 transition-transform duration-200" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><div class="grid transition-all duration-200 grid-rows-[0fr] opacity-0"><div class="overflow-hidden"><div class="space-y-5 px-1 pb-3 pt-1"><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Project Management</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/our-work/signature-and-plan-process-management/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Signature and Plan Process Management</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Project Intelligence</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/our-work/ai-use-in-complex-projects/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">AI Use in Complex Projects</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Workforce Management</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/our-work/strategic-personal-planning/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Strategic Personal Planning</span></a></li></ul></div><div><p class="relative mb-3 inline-block w-full px-2 text-xs font-semibold uppercase tracking-wider text-black after:absolute after:-bottom-2 after:left-0 after:h-0.25 after:w-full after:bg-gray-200 after:content-['']">Workforce Intelligence</p><ul class="space-y-1"><li><a class="group flex items-center gap-1 rounded-xl p-1.5 transition-colors hover:bg-slate-50" href="/our-work/matching-key-components/"><span class="flex shrink-0 items-center justify-center rounded-lg text-black"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right size-4" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span><span class="text-sm font-medium text-slate-700">Matching Key Components</span></a></li></ul></div></div></div></div></div></li><li><a class="block rounded-lg px-3 py-3 text-base font-medium text-slate-900 transition-colors hover:bg-slate-100" href="/contact/">Contact</a></li></ul></nav><div class="space-y-3 border-t border-slate-100 p-4"><a class="block rounded-lg px-4 py-3 text-center text-sm font-medium text-slate-700 transition-colors hover:bg-slate-50" href="/our-work/signature-and-plan-process-management/">Log in</a><a class="block rounded-lg bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-violet-700" href="/contact/">Get Started</a></div></div><main class="flex-1"><article><section class="relative overflow-hidden bg-[#f5f5f7]" data-site-section="1" id="journey"><div aria-hidden="true" class="pointer-events-none absolute inset-0 page-top-gradient"></div><div class="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8"><header class="mx-auto max-w-2xl text-center"><h1 class="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">Matching Key Components</h1><p class="mt-6 text-sm font-semibold uppercase tracking-widest text-violet-700">Workforce Intelligence · Demoszenario</p></header><nav class="r4-loop-nav" aria-label="Ihr Weg durch den Anwendungsfall"><p>Vom Arbeitskontext zur nächsten Entscheidung</p><ol><li><a href="/solution-category/hwi/"><span class="r4-step-number">01</span>Leistung &amp; Aufgabe</a></li><li><a href="/our-work/matching-key-components/"><span class="r4-step-number">02</span>Anwendungsfall</a></li><li><a href="/business-impact/workforce-and-matching-performance/"><span class="r4-step-number">03</span>Wirkung &amp; ROI</a></li><li><a href="/contact/?interest=workforce-intelligence&amp;case=21&amp;from=21"><span class="r4-step-number">04</span>Auf Ihr Projekt übertragen</a></li></ol></nav><div class="r4-stage-path"><a href="#context">Kontext</a> → <a href="#decision">Arbeitsbedarf</a> → <a href="#workflow">Entscheidung</a> → <a href="#outcome">Ergebnis prüfen</a> → <a href="#next-step">Nächster Schritt</a></div></div></section><section class="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24" data-site-section="2" id="context"><div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8"><div class="max-w-xl"><h2 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight">Schutztechnik für die Inbetriebnahme</h2><p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">Der konzeptionelle Unterweser-Anlagenschnitt veranschaulicht den technischen Einsatzbereich. Im illustrativen UC06-Beispiel benötigt das Arbeitspaket WP-EL-042 innerhalb von acht Wochen zwei Vollzeitäquivalente in der Schutztechnik. Anforderungen, Nachweise und Verfügbarkeit führen zur begründeten Auswahl.</p></div><div class="r4-media-frame" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="environment"><img alt="Unterweser · konzeptioneller Anlagenschnitt" decoding="async" data-nimg="fill" class="r4-media-image" style="object-fit:contain;object-position:center" src="/assets/6a4f98a864de7144.webp" loading="eager" width="1672" height="941" data-source-asset="converter" data-media-role="environment"><div class="r4-media-caption"><span class="r4-media-kicker">01 · UC06; WP-EL-042; Inbetriebnahme</span><p class="r4-media-purpose">Der konzeptionelle Unterweser-Schnitt erläutert ein Konverterumfeld; die UC06-Demo konkretisiert danach den Bedarf an Schutztechnik für die Inbetriebnahme.</p><small class="media-truth">Illustratives Projektkonzept</small></div></div></div></section><section class="bg-white py-16 sm:py-20 lg:py-24" data-site-section="3" id="decision"><div class="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-8"><div class="relative w-full"><div class="r4-media-frame" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="challenge"><img alt="Benötigte Fähigkeiten und verfügbare Kapazität" loading="eager" decoding="async" data-nimg="fill" class="r4-media-image" style="object-fit:contain;object-position:center" src="/assets/b4f93410ca9901d6.webp" width="1400" height="1158" data-source-asset="uc6gap" data-media-role="challenge"><div class="r4-media-caption"><span class="r4-media-kicker">02 · UC06; WP-EL-042; Inbetriebnahme</span><p class="r4-media-purpose">Die UC06-Ansicht stellt benötigte Fähigkeiten und verfügbare Kapazität gegenüber; der nächste Vergleich prüft die Passung eines Kandidaten.</p><small class="media-truth">Beispielansicht; simulierte Daten</small></div></div></div><div class="max-w-xl"><h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight">Eine Auswahlliste muss zur Aufgabe passen</h2><p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">Das Team prüft zuerst die Fähigkeiten, dann die Verfügbarkeit und die Annahmen hinter der Teamprojektion. Der Matchwert beschreibt die Passung zur Rolle. Ein modellierter Teamindikator beantwortet eine andere Frage und braucht eine eigene Definition.</p><ul class="mt-8 space-y-4"><li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-white" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Fachliche Anforderungen des Arbeitspakets festlegen.</span></li><li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-white" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Starttermin und verfügbare Arbeitskapazität prüfen.</span></li><li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-white" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Nachweise mit jedem Auswahlkriterium abgleichen.</span></li><li class="flex items-start gap-3"><span class="mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-500"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-3.5 text-white" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Rollenpassung und modellierte Teamwirkung trennen.</span></li></ul></div></div></section><section class="relative overflow-hidden bg-[#f5f5f7] py-16 sm:py-20 lg:py-24" data-site-section="4" id="workflow"><div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8"><div class="max-w-xl"><h2 class="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.75rem] lg:leading-tight">Projektleitung und Recruitingteam entscheiden</h2><p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">Das Team prüft Rollenprofil, Kandidatennachweise und Verfügbarkeit anhand der Kompetenzlücke. Modellierte Teamwirkungen unterstützen das Gespräch. Die verantwortliche Person dokumentiert die Auswahl und die Annahmen, die noch geprüft werden müssen.</p><a class="mt-8 inline-flex rounded-xl bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800" href="/our-work/matching-key-components/">Schutztechnik-Matching ansehen</a></div><div class="r4-media-frame" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="evidence"><img alt="Kandidatenvergleich und Shortlist. Originale Higherd-Produktansicht mit illustrativen Demodaten." decoding="async" data-nimg="fill" class="r4-media-image" style="object-fit:contain;object-position:center" src="/assets/6c874d5736423126.webp" loading="eager" width="1920" height="1588" data-source-asset="uc06_shortlist" data-media-role="evidence"><div class="r4-media-caption"><span class="r4-media-kicker">03 · UC06; WP-EL-042; Inbetriebnahme</span><p class="r4-media-purpose">Die UC06-Shortlist stellt Kandidaten für das Arbeitspaket gegenüber; danach werden Nachweise, Teamwirkung und Freigabe geprüft.</p><small class="media-truth">Beispielansicht; simulierte Daten</small></div></div></div></section><section class="bg-white py-16 sm:py-20 lg:py-24" data-site-section="5" id="method"><div class="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8"><h2 class="mx-auto max-w-4xl text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight">Von der Kompetenzlücke zur Entscheidung</h2><p class="mx-auto mt-4 max-w-2xl text-base text-slate-600 sm:text-lg">Anforderungen, Nachweise und Teamprojektionen bleiben getrennt nachvollziehbar.</p><ul class="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"><li class="flex flex-col items-center"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check size-5 text-white" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></div><h3 class="mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg">Beim Arbeitspaket beginnen</h3><p class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-[0.9375rem]">Benötigte Fähigkeiten, Kapazität und Termin festhalten, bevor Kandidaten geprüft werden.</p></li><li class="flex flex-col items-center"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-cw size-5 text-white" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg></div><h3 class="mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg">Fachliche Nachweise prüfen</h3><p class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-[0.9375rem]">Relevante Erfahrung mit den Anforderungen vergleichen und offene Fragen benennen.</p></li><li class="flex flex-col items-center"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target size-5 text-white" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></div><h3 class="mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg">Verfügbarkeit abgleichen</h3><p class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-[0.9375rem]">Starttermin und verfügbare Kapazität zusätzlich zur fachlichen Passung prüfen.</p></li><li class="flex flex-col items-center"><div class="flex size-10 items-center justify-center rounded-lg bg-secondary"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap size-5 text-white" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg></div><h3 class="mt-4 text-base font-bold leading-snug text-slate-900 sm:text-lg">Das Teamszenario betrachten</h3><p class="mt-2 text-sm leading-relaxed text-slate-500 sm:text-[0.9375rem]">Den modellierten Beitrag zum vereinbarten Teamindikator getrennt vom Kandidaten-Matchwert lesen.</p></li></ul></div><div class="r4-impact-links"><a href="/business-impact/workforce-and-matching-performance/" class="r4-text-link">Personal- und Matchingleistung →</a></div></section><section class="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24" data-site-section="6" id="outcome"><div class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8"><h2 class="text-center text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-[2.5rem] lg:leading-tight">Von der Lücke zur geprüften Auswahlliste</h2><div class="mt-10 rounded-3xl bg-white p-6 shadow-2xl shadow-slate-200/80 ring-1 ring-slate-100 sm:mt-12 sm:p-8 lg:p-10"><div class="grid gap-8 md:grid-cols-2 md:gap-10 lg:gap-12"><div><h3 class="text-xl font-bold text-slate-900 sm:text-2xl">Ausgangslage in der Demo</h3><ul class="mt-6 space-y-4"><li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Das Arbeitspaket benötigt zwei Vollzeitäquivalente.</span></li><li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Die Fähigkeit wird innerhalb von acht Wochen gebraucht.</span></li><li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Fachliche Anforderungen brauchen belastbare Nachweise.</span></li><li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Die Verfügbarkeit der Kandidaten ist noch zu prüfen.</span></li><li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Das Team braucht vereinbarte Auswahlkriterien.</span></li></ul></div><div class="rounded-2xl border border-emerald-100 bg-emerald-50/80 p-6 sm:p-8"><h3 class="text-xl font-bold text-slate-900 sm:text-2xl">Geprüftes Entscheidungsszenario</h3><ul class="mt-6 space-y-4"><li class="flex items-start justify-between gap-4"><div class="flex min-w-0 items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Die Kompetenzlücke ist mit einem Rollenprofil verbunden.</span></div><span class="shrink-0 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-800">Rollenprofil</span></li><li class="flex items-start justify-between gap-4"><div class="flex min-w-0 items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Nachweise stehen den jeweiligen Anforderungen gegenüber.</span></div><span class="shrink-0 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-800">Nachweise</span></li><li class="flex items-start justify-between gap-4"><div class="flex min-w-0 items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Verfügbarkeit lässt sich mit dem nötigen Termin abgleichen.</span></div><span class="shrink-0 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-800">Termin</span></li><li class="flex items-start justify-between gap-4"><div class="flex min-w-0 items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Die modellierte Teamwirkung steht getrennt neben der Passung.</span></div></li><li class="flex items-start justify-between gap-4"><div class="flex min-w-0 items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 size-5 shrink-0 text-slate-900" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span class="text-base leading-relaxed text-slate-700 sm:text-lg">Der Auswahlvermerk erklärt die Empfehlung.</span></div><span class="shrink-0 rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-semibold text-emerald-800">Entscheidung</span></li></ul></div></div></div></div></section><section class="bg-white r4-gallery-section" data-site-section="7" id="connected-views"><div class="r4-gallery-wrap"><p class="r4-eyebrow">UC06; WP-EL-042; Inbetriebnahme</p><h2 class="r4-gallery-heading">Nachweis; Teamwirkung; Freigabe</h2><p class="r4-gallery-intro">Drei Ansichten; ein Arbeitszusammenhang. Öffnen Sie den zugehörigen Ablauf und prüfen Sie anschließend die Wirkung.</p><div class="r4-story-grid"><article class="r4-story-card" data-r4-gallery="sequence" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="gallery-1"><img src="/assets/a24bea0ee508eed0.webp" width="1920" height="1588" loading="eager" decoding="async" alt="Prüfung der Kandidatennachweise und Teamwirkung. Originale Higherd-Produktansicht mit illustrativen Demodaten." data-source-asset="uc06_evidence_assessment" data-media-role="gallery-1" class="r4-gallery-image" style="object-fit:contain;object-position:center"><div class="r4-story-body"><p class="r4-eyebrow">Ansicht 1</p><h3>Eignung nachweisen</h3><p class="r4-story-description">Higherd Produktdemo · Prüfung der Kandidatennachweise und Teamwirkung · illustrative Daten</p><small class="media-truth">Beispielansicht; simulierte Daten</small><a href="/solution/talent-matching-platform/" class="r4-text-link">Weiter: Talent Matching Platform →</a></div></article><article class="r4-story-card" data-r4-gallery="sequence" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="gallery-2"><img src="/assets/948067db89a2a0e4.svg" width="1145" height="280" loading="eager" decoding="async" alt="Erwarteter Beitrag im Beispielszenario" data-source-asset="uc6projection" data-media-role="gallery-2" class="r4-gallery-image" style="object-fit:contain;object-position:center"><div class="r4-story-body"><p class="r4-eyebrow">Ansicht 2</p><h3>Teamwirkung modellieren</h3><p class="r4-story-description">Erwarteter Beitrag im Beispielszenario</p><small class="media-truth">Beispielansicht; simulierte Daten</small><a href="/solution-category/hwi/" class="r4-text-link">Weiter: Workforce Intelligence →</a></div></article><article class="r4-story-card" data-r4-gallery="sequence" data-loop-case="UC06; WP-EL-042; Inbetriebnahme" data-loop-role="gallery-3"><img src="/assets/034971926abccf27.webp" width="1920" height="1588" loading="eager" decoding="async" alt="Dokumentierte Einstellungsprüfung. Originale Higherd-Produktansicht mit illustrativen Demodaten." data-source-asset="uc06_hiring_review" data-media-role="gallery-3" class="r4-gallery-image" style="object-fit:contain;object-position:center"><div class="r4-story-body"><p class="r4-eyebrow">Ansicht 3</p><h3>Besetzung freigeben</h3><p class="r4-story-description">Higherd Produktdemo · Dokumentierte Einstellungsprüfung · illustrative Daten</p><small class="media-truth">Beispielansicht; simulierte Daten</small><a href="/business-impact/workforce-and-matching-performance/" class="r4-text-link">Weiter: Personal- und Matchingleistung →</a></div></article></div><p class="r4-loop-close">Ergebnis prüfen; Annahmen aktualisieren; nächsten Schritt festlegen. <a href="/business-impact/workforce-and-matching-performance/#outcome">Wirkung prüfen →</a></p></div></section><section class="w-full border-t border-slate-200/80 bg-slate-50 py-16 px-6 sm:px-12 lg:px-24" data-site-section="8" id="next-step"><div class="mx-auto flex max-w-6xl flex-col-reverse items-center justify-between gap-12 md:flex-row"><div class="w-full space-y-4 text-center md:max-w-xl md:text-left"><h2 class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">Was muss die Fachkraft können?</h2><p class="text-base leading-relaxed text-slate-600 sm:text-lg">Bringen Sie ein Rollenprofil mit. Gemeinsam klären wir, welche Anforderungen belegt werden müssen.</p></div><div class="r4-cta-column"><div class="r4-final-actions"><a href="/business-impact/workforce-and-matching-performance/" class="r4-action">Wirkung nach der Besetzung prüfen →</a><a href="/contact/?interest=workforce-intelligence&amp;case=21&amp;from=21" class="r4-action r4-action--secondary">Eigenen Anwendungsfall besprechen →</a></div><div class="r4-return-links"><a href="/solution-category/hwi/">Zurück zu Workforce Intelligence</a></div></div></div></section></article></main><footer class="relative isolate overflow-hidden text-slate-200"><div aria-hidden="true" class="absolute inset-0 -z-10"><div class="absolute inset-0 bg-[#2b0140]"></div><div class="absolute -left-32 -top-32 size-128 rounded-full bg-[#4602aa] opacity-80 blur-3xl"></div><div class="absolute -bottom-40 -right-24 size-136 rounded-full bg-[#950808] opacity-70 blur-3xl"></div><div class="absolute left-1/2 top-1/3 size-96 -translate-x-1/2 rounded-full bg-[#4602aa] opacity-40 blur-3xl"></div><div class="absolute inset-0 bg-slate-950/20"></div></div><div class="border-b border-white/10 bg-slate-950/50"><div class="mx-auto flex max-w-7xl flex-col gap-8 px-6 py-10 sm:px-8 lg:flex-row lg:items-center lg:justify-between lg:px-12"><div class="max-w-md"><p class="text-sm font-semibold uppercase tracking-wider text-white/50">Nachvollziehbare Entscheidungen</p><h2 class="mt-2 text-xl font-semibold text-white">Verantwortung und Nachweise gehören zusammen.</h2><p class="mt-2 text-sm leading-6 text-slate-300">Higherd verbindet Rollen, Projektinformationen und Entscheidungen mit den Menschen, die den nächsten Schritt verantworten.</p></div><div class="flex flex-wrap items-center gap-3 lg:justify-end"><div class="flex h-16 min-w-24 items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 backdrop-blur-sm"><span class="text-center"><span class="block text-lg font-bold text-white">ROLLEN</span><span class="block text-[10px] uppercase tracking-wider text-white/50">KLAR</span></span></div><div class="flex h-16 min-w-24 items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 backdrop-blur-sm"><span class="text-center"><span class="block text-lg font-bold text-white">DATEN</span><span class="block text-[10px] uppercase tracking-wider text-white/50">KONTEXT</span></span></div><div class="flex h-16 min-w-24 items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 backdrop-blur-sm"><span class="text-center"><span class="block text-lg font-bold text-white">PRÜFUNG</span><span class="block text-[10px] uppercase tracking-wider text-white/50">NACHWEIS</span></span></div><div class="flex h-16 min-w-24 items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 backdrop-blur-sm"><span class="text-center"><span class="block text-lg font-bold text-white">FREIGABE</span><span class="block text-[10px] uppercase tracking-wider text-white/50">DOKUMENTIERT</span></span></div></div></div></div><div class="mx-auto max-w-7xl px-6 py-16 sm:px-8 lg:px-12"><div class="grid gap-12 lg:grid-cols-12"><div class="lg:col-span-4"><a aria-label="Higherd home" class="inline-flex items-center" href="/"><img alt="Higherd" loading="eager" width="187" height="57" decoding="async" data-nimg="1" class="h-9 w-auto brightness-0 invert" style="color:transparent" src="/assets/4cf69edbced1d790.png"></a><p class="mt-6 max-w-xs text-2xl font-semibold leading-snug text-white">Higherd stärkt<br>die Leistungsfähigkeit<br>von Teams.</p></div><div class="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:col-span-8"><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Decision Intelligence</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/higherd-way/project-controls/">Projektsteuerung</a></li><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/higherd-way/decision-workflow/">Entscheidungsprozesse</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">System Intelligence</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/workflow-automation/">Workflow Automation</a></li><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/connected-project-systems/">Systemintegration</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Menschen, Kultur &amp; Fähigkeiten</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/engineering-recruiting-and-headhunting/">Engineering Recruiting</a></li><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/talent-matching-platform/">Talent Matching</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Integrierte Lösungen</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/digital-construction-management/">Digitale Bauleitung</a></li><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/solution/digital-teams-as-a-service/">Digital Teams as a Service</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Project Management</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/our-work/signature-and-plan-process-management/">Planprüfung und Freigabe</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Project Intelligence</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/our-work/ai-use-in-complex-projects/">KI in komplexen Projekten</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Workforce Management</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/our-work/strategic-personal-planning/">Strategische Personalplanung</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Workforce Intelligence</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/our-work/matching-key-components/">Fachliche Passung und Teamwirkung</a></li></ul></div><div><h3 class="text-sm font-semibold text-white/60 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-2  after:w-full after:h-0.25 after:bg-white/60 w-full">Unternehmen</h3><ul class="mt-4 space-y-3"><li><a class="text-sm text-slate-200 transition-colors hover:text-white" href="/contact/">Kontakt</a></li></ul></div></div></div><div class="mt-14 border-t border-white/15 pt-6"><div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between"><p class="text-sm text-slate-300">© 2026Higherd. Alle Rechte vorbehalten.</p><ul class="flex items-center gap-3"><li><a target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="flex size-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-slate-200 transition-colors hover:border-white/30 hover:bg-white/10 hover:text-white" href="https://de.linkedin.com/in/vitenaxhori"><svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true" class="size-4"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg></a></li><li><li></ul><div class="flex gap-6 text-sm text-slate-300"></div></div></div></div></footer><script>document.addEventListener('click',e=>{
  const menu=e.target.closest('[data-mobile-menu]');if(menu){const n=document.getElementById(menu.dataset.mobileMenu);n.hidden=!n.hidden;menu.setAttribute('aria-expanded',String(!n.hidden));return;}
  const b=e.target.closest('[data-tab-image]');if(!b)return;const p=document.getElementById(b.dataset.tabPanel);if(!p)return;
@@ -384,4 +593,747 @@ document.addEventListener('keydown',e=>{const b=e.target.closest('[role="tab"][d
     } else { init(document); }
   }
 })(typeof window !== "undefined" ? window : globalThis);
+</script><script>/* Interactive layer on top of the R4 pages (added to every page by build.py).
+   1. Solution pages: the three connected views become a step-through workflow,
+      and a floating progress strip follows the reader through the page stages.
+   2. Home: hotspots on the "See Higherd in action" product views.
+   3. ROI calculator: sliders next to the inputs and a cost / benefit / 800% bar view.
+   Everything is progressive: without JavaScript the original R4 page stays as it is. */
+(function () {
+  'use strict';
+  var DE = (document.documentElement.lang || '').toLowerCase().indexOf('de') === 0;
+  var T = DE ? {
+    step: 'Schritt', of: 'von', prev: 'Zurück', next: 'Weiter', flow: 'Arbeitsablauf in drei Schritten',
+    progress: 'Ihr Weg durch diese Seite', hotspot: 'Hinweis anzeigen', close: 'Schließen',
+    hint: 'Punkte im Bild antippen für Details',
+    cost: 'Kosten', benefit: 'Zurechenbarer Nutzen', target: 'Nötig für 800 % ROI', bars: 'Kosten und Nutzen im Vergleich',
+    ucOpen: function (uc) { return uc + '-Demo öffnen'; },
+    over: 'Über dem 800-%-Ziel', at: 'Genau auf dem 800-%-Ziel', under: 'Noch unter dem 800-%-Ziel', slider: 'Schieberegler'
+  } : {
+    step: 'Step', of: 'of', prev: 'Back', next: 'Next', flow: 'Workflow in three steps',
+    progress: 'Your path through this page', hotspot: 'Show note', close: 'Close',
+    hint: 'Tap the dots in the view for details',
+    cost: 'Cost', benefit: 'Attributable benefit', target: 'Needed for 800% ROI', bars: 'Cost and benefit compared',
+    ucOpen: function (uc) { return 'Open the ' + uc + ' demo'; },
+    over: 'Above the 800% target', at: 'Exactly at the 800% target', under: 'Still below the 800% target', slider: 'slider'
+  };
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  /* ------------------------------------------------ 0. use cases: pictures open the UC's own page */
+  var UC_PAGES = {
+    UC06: 'https://hi-gherd.com/wi-demo-2026/',
+    UC07: 'https://hi-gherd.com/wi-demo-2026-UC07/' + (DE ? '?lang=de' : ''),
+    UC01: 'https://hi-gherd.com/pi-demo-2026-UC01/',
+    UC05: 'https://hi-gherd.com/pi-demo-2026-UC05/',
+    UC09: 'https://hi-gherd.com/wi-demo-2026-UC09/'
+  };
+  // cases the pages name by project rather than by number (Frankfurt Hbf has no demo of its own)
+  var UC_BY_NAME = [
+    [/Frankenschnellweg/, 'UC01'],
+    [/\bS21\b|Glare-protection wall|Blendschutzwand/, 'UC05'],
+    [/Gateway Gardens/, 'UC09']
+  ];
+  function ucOf(text) {
+    text = text || '';
+    var m = /\bUC0?(\d{1,2})\b/.exec(text);
+    if (m) {
+      var key = 'UC' + (m[1].length < 2 ? '0' : '') + m[1];
+      return UC_PAGES[key] ? key : null;
+    }
+    for (var i = 0; i < UC_BY_NAME.length; i++) if (UC_BY_NAME[i][0].test(text)) return UC_BY_NAME[i][1];
+    return null;
+  }
+  function ucBadge(uc) {
+    var b = el('span', 'hd-uc-badge', T.ucOpen(uc) + ' ↗');
+    b.setAttribute('aria-hidden', 'true');
+    return b;
+  }
+  // wrap a picture (or a group of pictures) in a link to the use case
+  function ucLink(uc, content) {
+    var a = el('a', 'hd-uc-link');
+    a.href = UC_PAGES[uc];
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.setAttribute('aria-label', T.ucOpen(uc) + (DE ? ' (neuer Tab)' : ' (opens in a new tab)'));
+    content.parentNode.insertBefore(a, content);
+    a.appendChild(content);
+    a.appendChild(ucBadge(uc));
+    return a;
+  }
+  function initUcLinks() {
+    // pictures in the page story: the frame says which use case it belongs to
+    Array.prototype.forEach.call(document.querySelectorAll('.r4-media-frame[data-loop-case]'), function (frame) {
+      var uc = ucOf(frame.dataset.loopCase), img = frame.querySelector(':scope > img');
+      if (uc && img) ucLink(uc, img);
+    });
+    // overview cards: the card itself opens the internal page, the picture opens the use case
+    Array.prototype.forEach.call(document.querySelectorAll('a.r4-hub-link'), function (card) {
+      var body = card.querySelector('.r4-hub-body'), img = card.querySelector('img');
+      var uc = body && ucOf(body.textContent);
+      if (!uc || !img) return;
+      var box = el('span', 'hd-uc-pic');
+      img.parentNode.insertBefore(box, img);
+      box.appendChild(img);
+      box.appendChild(ucBadge(uc));
+      box.title = T.ucOpen(uc);
+      box.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        window.open(UC_PAGES[uc], '_blank', 'noopener');
+      });
+    });
+  }
+
+  /* ------------------------------------------------ 1a. step-through workflow */
+  function initFlow(section, index) {
+    var grid = section.querySelector('.r4-story-grid');
+    var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.r4-story-card')) : [];
+    if (cards.length < 2) return;
+    var id = 'hd-flow-' + index;
+    var steps = cards.map(function (card) {
+      var img = card.querySelector('img');
+      var body = card.querySelector('.r4-story-body');
+      return {
+        img: img,
+        title: (body.querySelector('h3') || {}).textContent || '',
+        desc: (body.querySelector('.r4-story-description') || {}).textContent || '',
+        truth: (body.querySelector('.media-truth') || {}).textContent || '',
+        link: body.querySelector('a')
+      };
+    });
+
+    var flow = el('div', 'hd-flow');
+    flow.setAttribute('aria-label', T.flow);
+    flow.setAttribute('role', 'region');
+    var rail = el('div', 'hd-flow__rail');
+    rail.setAttribute('role', 'tablist');
+    rail.setAttribute('aria-label', T.flow);
+    var bar = el('span', 'hd-flow__bar');
+    bar.setAttribute('aria-hidden', 'true');
+    var fill = el('span', 'hd-flow__fill');
+    bar.appendChild(fill);
+    rail.appendChild(bar);
+
+    var stage = el('div', 'hd-flow__stage');
+    stage.setAttribute('role', 'tabpanel');
+    stage.id = id + '-panel';
+    var media = el('div', 'hd-flow__media');
+    var flowUc = ucOf(cards[0].dataset.loopCase);
+    var copy = el('div', 'hd-flow__copy');
+    var count = el('p', 'hd-flow__count');
+    var title = el('h3', 'hd-flow__title');
+    var desc = el('p', 'hd-flow__desc');
+    var truth = el('small', 'media-truth hd-flow__truth');
+    var link = el('a', 'r4-text-link hd-flow__link');
+    var nav = el('div', 'hd-flow__nav');
+    var prev = el('button', 'hd-flow__btn', '← ' + T.prev);
+    var next = el('button', 'hd-flow__btn hd-flow__btn--primary', T.next + ' →');
+    prev.type = next.type = 'button';
+    nav.appendChild(prev);
+    nav.appendChild(next);
+    [count, title, desc, truth, link, nav].forEach(function (n) { copy.appendChild(n); });
+    stage.appendChild(media);
+    stage.appendChild(copy);
+    if (flowUc) ucLink(flowUc, media);
+
+    var tabs = steps.map(function (s, i) {
+      var b = el('button', 'hd-flow__tab');
+      b.type = 'button';
+      b.id = id + '-tab-' + i;
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-controls', stage.id);
+      var n = el('span', 'hd-flow__num', String(i + 1).padStart(2, '0'));
+      n.setAttribute('aria-hidden', 'true');
+      b.appendChild(n);
+      b.appendChild(el('span', 'hd-flow__label', s.title));
+      b.addEventListener('click', function () { show(i, false); });
+      rail.appendChild(b);
+      var pic = s.img.cloneNode(false);
+      pic.className = 'hd-flow__img';
+      pic.removeAttribute('style');
+      pic.loading = 'lazy';
+      media.appendChild(pic);
+      s.pic = pic;
+      return b;
+    });
+
+    var current = -1;
+    function show(i, focus) {
+      if (i === current) return;
+      current = i;
+      var s = steps[i];
+      tabs.forEach(function (b, k) {
+        var on = k === i;
+        b.setAttribute('aria-selected', String(on));
+        b.tabIndex = on ? 0 : -1;
+        b.classList.toggle('is-done', k < i);
+      });
+      steps.forEach(function (x, k) { x.pic.classList.toggle('is-on', k === i); });
+      fill.style.transform = 'scaleX(' + (steps.length > 1 ? i / (steps.length - 1) : 1) + ')';
+      count.textContent = T.step + ' ' + (i + 1) + ' ' + T.of + ' ' + steps.length;
+      title.textContent = s.title;
+      desc.textContent = s.desc;
+      truth.textContent = s.truth;
+      truth.hidden = !s.truth;
+      if (s.link) { link.href = s.link.getAttribute('href'); link.textContent = s.link.textContent; link.hidden = false; }
+      else link.hidden = true;
+      stage.setAttribute('aria-labelledby', tabs[i].id);
+      prev.disabled = i === 0;
+      next.hidden = i === steps.length - 1;
+      if (focus) tabs[i].focus();
+    }
+    prev.addEventListener('click', function () { if (current > 0) show(current - 1, false); });
+    next.addEventListener('click', function () { if (current < steps.length - 1) show(current + 1, false); });
+    rail.addEventListener('keydown', function (e) {
+      var k = e.key, i = current;
+      if (k === 'ArrowRight' || k === 'ArrowDown') i = (current + 1) % steps.length;
+      else if (k === 'ArrowLeft' || k === 'ArrowUp') i = (current - 1 + steps.length) % steps.length;
+      else if (k === 'Home') i = 0;
+      else if (k === 'End') i = steps.length - 1;
+      else return;
+      e.preventDefault();
+      show(i, true);
+    });
+
+    flow.appendChild(rail);
+    flow.appendChild(stage);
+    grid.parentNode.insertBefore(flow, grid);
+    grid.hidden = true;
+    show(0, false);
+  }
+
+  /* ------------------------------------------------ 1b. floating progress strip */
+  function initProgress() {
+    var path = document.querySelector('.r4-stage-path');
+    if (!path) return;
+    var links = Array.prototype.slice.call(path.querySelectorAll('a[href^="#"]'));
+    var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    if (links.length < 3 || targets.some(function (t) { return !t; })) return;
+
+    var strip = el('nav', 'hd-progress');
+    strip.setAttribute('aria-label', T.progress);
+    var list = el('ol', 'hd-progress__list');
+    var items = links.map(function (a, i) {
+      var li = el('li', 'hd-progress__item');
+      var b = el('a', 'hd-progress__link');
+      b.href = a.getAttribute('href');
+      b.appendChild(el('span', 'hd-progress__dot', String(i + 1)));
+      b.appendChild(el('span', 'hd-progress__text', a.textContent.trim()));
+      li.appendChild(b);
+      list.appendChild(li);
+      return b;
+    });
+    strip.appendChild(list);
+    document.body.appendChild(strip);
+
+    var hero = path.closest('section');
+    var footer = document.querySelector('footer');
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight;
+      var heroGone = hero ? hero.getBoundingClientRect().bottom < 80 : true;
+      var footerIn = footer ? footer.getBoundingClientRect().top < vh - 40 : false;
+      strip.classList.toggle('is-visible', heroGone && !footerIn);
+      var line = vh * 0.4, active = 0;
+      targets.forEach(function (t, i) { if (t.getBoundingClientRect().top <= line) active = i; });
+      items.forEach(function (b, i) {
+        b.classList.toggle('is-done', i < active);
+        if (i === active) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+      });
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
+  /* ------------------------------------------------ 2. hotspots on the home product views */
+  // x / y in percent of the image; keyed by the image's asset name
+  var HOTSPOTS = {
+    '43d6c4d8da4a6b21': [
+      { x: 52, y: 61, en: ['Affected section', 'The covered stretch and its portal: the section the next three views follow.'],
+        de: ['Betroffener Abschnitt', 'Die Einhausung mit Portal: der Abschnitt, dem die nächsten drei Ansichten folgen.'] },
+      { x: 76, y: 66, en: ['Retaining walls', 'The component whose detail is under review: model, drawing and task all refer to it.'],
+        de: ['Stützwände', 'Das Bauteil, dessen Detail geprüft wird: Modell, Plan und Aufgabe beziehen sich darauf.'] },
+      { x: 50, y: 40, en: ['Project context first', 'One shared picture of the project before anyone goes into the detail.'],
+        de: ['Erst der Projektkontext', 'Ein gemeinsames Bild des Projekts, bevor es ins Detail geht.'] }
+    ],
+    'dc25a9201df62b60': [
+      { x: 18, y: 19, en: ['Saved position', 'The model opens directly at retaining wall RW-12, not at the start of the project.'],
+        de: ['Gespeicherte Position', 'Das Modell öffnet direkt an Stützwand RW-12, nicht am Projektanfang.'] },
+      { x: 78, y: 79, en: ['Shared model', 'Orbit, pan and zoom in the connected InfraWorks model without leaving Higherd.'],
+        de: ['Gemeinsames Modell', 'Im verbundenen InfraWorks-Modell drehen, verschieben und zoomen, ohne Higherd zu verlassen.'] },
+      { x: 72, y: 90.5, en: ['Connected apps', 'InfraWorks, PlanRadar, iTWO, Revit and more: the systems the project already uses.'],
+        de: ['Verbundene Anwendungen', 'InfraWorks, PlanRadar, iTWO, Revit und weitere: die Systeme, die das Projekt schon nutzt.'] },
+      { x: 82.5, y: 17.5, en: ['Back to the workflow', 'Once the location and responsibility are clear, return to the task in one click.'],
+        de: ['Zurück zum Workflow', 'Sind Ort und Zuständigkeit geklärt, geht es mit einem Klick zurück zur Aufgabe.'] }
+    ],
+    '492a8d4a0e24e6f1': [
+      { x: 40, y: 37, en: ['Comment on the drawing', 'Each comment is pinned to the exact place on the sheet and keeps its revision.'],
+        de: ['Kommentar am Plan', 'Jeder Kommentar sitzt genau an der Stelle im Plan und behält seinen Revisionsstand.'] },
+      { x: 86, y: 26, en: ['Comments report', 'Builds itself as comments are added: who said what, where, and when.'],
+        de: ['Kommentarbericht', 'Entsteht automatisch mit jedem Kommentar: wer, was, wo und wann.'] },
+      { x: 97.5, y: 63, en: ['Plan stamp', 'Revision, reviewer, task and review status in one block on the drawing.'],
+        de: ['Planstempel', 'Revision, Prüfer, Aufgabe und Prüfstatus in einem Block am Plan.'] },
+      { x: 92.5, y: 80, en: ['Review result', 'Sign, sign with comments or decline; the comments stay linked to the drawing.'],
+        de: ['Prüfergebnis', 'Freigeben, mit Kommentaren freigeben oder ablehnen; die Kommentare bleiben am Plan.'] }
+    ],
+    '1d0758b6bebe9456': [
+      { x: 34.5, y: 36, en: ['Workflow step', 'Every task shows the step it belongs to and where it stands.'],
+        de: ['Workflow-Schritt', 'Jede Aufgabe zeigt, zu welchem Schritt sie gehört und wo sie steht.'] },
+      { x: 73, y: 25.5, en: ['One owner, one date', 'A named person and a due date for each task, so nothing waits without an owner.'],
+        de: ['Eine Person, ein Termin', 'Eine benannte Person und ein Termin je Aufgabe; nichts wartet ohne Zuständigkeit.'] },
+      { x: 75.5, y: 41.5, en: ['Model link', 'The purple link opens the task\'s position in the shared model.'],
+        de: ['Modell-Link', 'Der violette Link öffnet die Position der Aufgabe im gemeinsamen Modell.'] },
+      { x: 97, y: 25.5, en: ['Next action', 'Open the PDF, comment, sign or hand over straight from the task row.'],
+        de: ['Nächster Schritt', 'PDF öffnen, kommentieren, freigeben oder übergeben, direkt aus der Aufgabenzeile.'] }
+    ]
+  };
+
+  function initHotspots() {
+    var panel = document.getElementById('home-product-preview');
+    var img = panel && panel.querySelector('img');
+    if (!img) return;
+    var wrap = el('div', 'hd-hs');
+    img.parentNode.insertBefore(wrap, img);
+    wrap.appendChild(img);
+    var layer = el('div', 'hd-hs__layer');
+    wrap.appendChild(layer);
+    // the section follows the Frankenschnellweg case (UC01): the picture opens its demo,
+    // the dots keep their notes (a link cannot hold the dot buttons, so the badge is the link)
+    var sectionUc = ucOf((panel.closest('section') || panel).textContent);
+    if (sectionUc) {
+      var go = el('a', 'hd-uc-badge hd-uc-badge--link', T.ucOpen(sectionUc) + ' ↗');
+      go.href = UC_PAGES[sectionUc];
+      go.target = '_blank';
+      go.rel = 'noopener';
+      wrap.appendChild(go);
+      wrap.classList.add('hd-uc-pic');
+      img.addEventListener('click', function () { window.open(UC_PAGES[sectionUc], '_blank', 'noopener'); });
+    }
+    var hint = el('p', 'hd-hs__hint', T.hint);
+    hint.setAttribute('aria-hidden', 'true');
+    wrap.appendChild(hint);
+    var open = null;
+
+    function close() {
+      if (!open) return;
+      open.btn.setAttribute('aria-expanded', 'false');
+      open.tip.hidden = true;
+      open.btn.parentNode.classList.remove('is-open');
+      open = null;
+    }
+    function render() {
+      close();
+      layer.textContent = '';
+      var key = (img.getAttribute('src') || '').split('/').pop().split('.')[0];
+      var spots = HOTSPOTS[key] || [];
+      wrap.classList.toggle('has-spots', spots.length > 0);
+      spots.forEach(function (s, i) {
+        var txt = DE ? s.de : s.en;
+        var spot = el('div', 'hd-hs__spot');
+        spot.style.left = s.x + '%';
+        spot.style.top = s.y + '%';
+        if (s.x > 62) spot.classList.add('is-left');
+        if (s.y > 70) spot.classList.add('is-up');
+        var btn = el('button', 'hd-hs__dot');
+        btn.type = 'button';
+        btn.setAttribute('aria-expanded', 'false');
+        btn.setAttribute('aria-label', T.hotspot + ': ' + txt[0]);
+        btn.appendChild(el('span', 'hd-hs__n', String(i + 1)));
+        var tip = el('div', 'hd-hs__tip');
+        tip.id = 'hd-hs-tip-' + key + '-' + i;
+        tip.setAttribute('role', 'note');
+        tip.hidden = true;
+        tip.appendChild(el('strong', null, txt[0]));
+        tip.appendChild(el('span', null, txt[1]));
+        btn.setAttribute('aria-describedby', tip.id);
+        spot.appendChild(btn);
+        spot.appendChild(tip);
+        layer.appendChild(spot);
+        var me = { btn: btn, tip: tip };
+        function openMe() {
+          if (open && open.btn === btn) return;
+          close();
+          open = me;
+          btn.setAttribute('aria-expanded', 'true');
+          tip.hidden = false;
+          spot.classList.add('is-open');
+          wrap.classList.add('was-used');
+        }
+        btn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          if (open && open.btn === btn) close(); else openMe();
+        });
+        spot.addEventListener('mouseenter', function () { if (matchMedia('(hover: hover)').matches) openMe(); });
+        spot.addEventListener('mouseleave', function () { if (matchMedia('(hover: hover)').matches) close(); });
+        btn.addEventListener('focus', openMe);
+      });
+    }
+    document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) { var b = open.btn; close(); b.focus(); } });
+    new MutationObserver(render).observe(img, { attributes: true, attributeFilter: ['src'] });
+    render();
+  }
+
+  /* ------------------------------------------------ 3. ROI calculator: sliders and bars */
+  function initRoi(panel) {
+    var cost = panel.querySelector('[data-roi-field="cost"]');
+    var benefit = panel.querySelector('[data-roi-field="benefit"]');
+    if (!cost || !benefit || panel.dataset.hdRoi) return;
+    panel.dataset.hdRoi = '1';
+    var lang = panel.dataset.roiLang === 'DE';
+    var nf = new Intl.NumberFormat(lang ? 'de-DE' : 'en-GB', { maximumFractionDigits: 1 });
+    var money = function (v) { return lang ? nf.format(v) + ' Mio. €' : '€' + nf.format(v) + 'M'; };
+
+    function slider(input) {
+      var r = document.createElement('input');
+      r.type = 'range';
+      r.className = 'hd-roi-range';
+      r.min = '0';
+      r.step = '0.1';
+      var label = panel.querySelector('label[for="' + input.id + '"] [data-roi-label]');
+      r.setAttribute('aria-label', (label ? label.textContent : '') + ' (' + T.slider + ')');
+      input.insertAdjacentElement('afterend', r);
+      r.addEventListener('input', function () {
+        input.value = r.value;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      return r;
+    }
+    var rc = slider(cost), rb = slider(benefit);
+
+    var viz = el('div', 'hd-roi-bars');
+    viz.setAttribute('aria-hidden', 'true');
+    var rows = [['cost', T.cost], ['benefit', T.benefit], ['target', T.target]].map(function (d) {
+      var row = el('div', 'hd-roi-bars__row hd-roi-bars__row--' + d[0]);
+      row.appendChild(el('span', 'hd-roi-bars__label', d[1]));
+      var track = el('span', 'hd-roi-bars__track');
+      var fill = el('span', 'hd-roi-bars__fill');
+      track.appendChild(fill);
+      row.appendChild(track);
+      var val = el('span', 'hd-roi-bars__val');
+      row.appendChild(val);
+      viz.appendChild(row);
+      return { fill: fill, val: val };
+    });
+    var verdict = el('p', 'hd-roi-bars__verdict');
+    viz.appendChild(verdict);
+    var outputs = panel.querySelector('.higherd-roi__outputs');
+    outputs.insertAdjacentElement('afterend', viz);
+
+    function sync() {
+      var c = parseFloat(cost.value), b = parseFloat(benefit.value);
+      var ok = isFinite(c) && c > 0 && isFinite(b) && b >= 0;
+      viz.hidden = !ok;
+      var annual = panel.dataset.roiPeriod !== '3-years';
+      var cMax = Math.max(annual ? 5 : 60, ok ? Math.ceil(c * 1.5) : 0);
+      var bMax = Math.max(annual ? 30 : 300, ok ? Math.ceil(b * 1.5) : 0, ok ? Math.ceil(c * 12) : 0);
+      rc.max = String(cMax);
+      rb.max = String(bMax);
+      if (isFinite(c)) rc.value = String(c);
+      if (isFinite(b)) rb.value = String(b);
+      [[rc, c, cMax], [rb, b, bMax]].forEach(function (x) {
+        var p = isFinite(x[1]) ? Math.min(100, Math.max(0, x[1] / x[2] * 100)) : 0;
+        x[0].style.setProperty('--p', p + '%');
+      });
+      if (!ok) return;
+      var t = 9 * c, top = Math.max(c, b, t);
+      [c, b, t].forEach(function (v, i) {
+        rows[i].fill.style.width = (v / top * 100) + '%';
+        rows[i].val.textContent = money(v);
+      });
+      var at = Math.abs(b - t) <= t * 1e-9, above = b > t && !at;
+      viz.classList.toggle('is-above', above || at);
+      verdict.textContent = at ? T.at : above ? T.over : T.under;
+    }
+    [cost, benefit].forEach(function (i) { i.addEventListener('input', sync); });
+    panel.addEventListener('click', function (e) {
+      if (e.target.closest('[data-roi-preset],[data-roi-reset]')) setTimeout(sync, 0);
+    });
+    sync();
+  }
+
+  /* ------------------------------------------------ 4. home: the Higherd AI phone is a working mini chat.
+     Same answers as the UC07 demo. No audio (Vitena, 23 Nov 2026) and the full AI
+     working is not on the page: that button leads to an appointment. */
+  var AI = DE ? {
+    crumb: 'HIGHERD / WORKFORCE', role: 'Projektleiterin', title: 'Wo das Team überlastet ist', sub: 'Higherd AI · Workshop-Ergebnisse',
+    you: 'Sie', writing: 'Higherd AI schreibt …', ready: 'Higherd AI · Antwort bereit', listen: 'Gespräch mit Higherd AI',
+    full: 'Vollständige KI-Auswertung', jobs: 'Stellenanforderungen öffnen', cont: 'Weiter mit Higherd AI sprechen',
+    ph: 'Frage an Higherd AI …', send: 'Senden', again: 'Von vorn beginnen', demo: 'Komplettes UC07-Demo öffnen',
+    note: 'Beispielansicht; simulierte Daten', book: 'Termin buchen', contact: '/contact/',
+    lock: 'Wie Higherd AI zu diesen Ergebnissen kommt – Workshop-Belege, Aufgaben- und Skill-Zuordnung, die Prüfungen hinter jedem Matchingbericht – zeigen wir Ihnen in einem Termin.',
+    jobsIntro: 'Zwei Rollen geben den liegengebliebenen Aufgaben eine verantwortliche Person:',
+    roles: [['Power Platform Developer', '40 h/Woche', ['Vertretungsregel in Power Automate und SharePoint testen', 'Überfällige Freigaben an die Vertretung leiten']],
+            ['Werkstudent Projektmanagement', '16 h/Woche', ['Maßnahmenregister in Excel oder Teams pflegen', 'Beschlüsse festhalten und offene Punkte übergeben']]],
+    qs: [['reg', 'Wo ist mein Team überlastet, und was sollte ich zuerst besetzen?'], ['both', 'Warum brauchen wir beide Rollen?'],
+         ['dec', 'Wie entscheide ich über die Einstellungen?'], ['imp', 'Wie messen wir die Wirkung?']],
+    a: {
+      reg: 'Im Register stehen 148 Personen. Der Workshop ergab eine Kapazitätslücke von 15 FTE. Ingenieure haken weiter Freigaben nach und übernehmen Übergaben. Geben Sie zuerst jeder dieser Aufgaben eine verantwortliche Person.',
+      both: 'Der Power Platform Developer baut und testet wiederkehrende Abläufe. Das Werkstudium verfolgt Beschlüsse und übergibt offene Punkte. Beide sind nötig, um diese Arbeit abzudecken.',
+      dec: 'Lesen Sie die einzelnen Matchingberichte und wählen Sie je veröffentlichter Stelle eine Person. Beide Namen erscheinen auf Gerdas Dashboard. Bestätigen Sie dort beide Einstellungen.',
+      imp: 'Vergleichen Sie Ingenieurzeit für Freigaben, offene Punkte nach Übergaben und frei gewordene Stunden mit dem Ausgangswert aus dem Workshop. Beide Einstellungen decken die zwei Aufgaben ab. Die Lücke von 15 FTE muss weiter gemessen werden.',
+      none: 'Dieses geführte Gespräch behandelt Auslastung, Rollen, Matchingberichte und die Entscheidung im Dashboard. Wählen Sie eines dieser Themen oder stellen Sie eine passende Frage.'
+    }
+  } : {
+    crumb: 'HIGHERD / WORKFORCE', role: 'Project Leader', title: 'Where the team is stretched', sub: 'Higherd AI · Workshop findings',
+    you: 'You', writing: 'Higherd AI is writing …', ready: 'Higherd AI · answer ready', listen: 'Conversation with Higherd AI',
+    full: 'View the full AI work', jobs: 'Open job requirements', cont: 'Continue speaking with Higherd AI',
+    ph: 'Ask Higherd AI …', send: 'Send', again: 'Start again', demo: 'Open the full UC07 demo',
+    note: 'Example view; simulated data', book: 'Book an appointment', contact: '/en/contact/',
+    lock: 'How Higherd AI reached these results – the workshop evidence, the task and skill map, the checks behind every matching report – we show you in an appointment.',
+    jobsIntro: 'Two roles give the work that stalls an owner:',
+    roles: [['Power Platform Developer', '40 h/week', ['Test deputy routing in Power Automate and SharePoint', 'Route overdue approvals to a deputy']],
+            ['Working Student, Project Management', '16 h/week', ['Maintain an action register in Excel or Teams', 'Record decisions and hand over open actions']]],
+    qs: [['reg', 'Where is my team stretched, and what should I hire for first?'], ['both', 'Why do we need both roles?'],
+         ['dec', 'How do I decide on the two hires?'], ['imp', 'How do we measure the impact?']],
+    a: {
+      reg: 'The register lists 148 people. The workshop found a 15 FTE capacity gap. Engineers still chase approvals and cover handovers. Start by giving each of those jobs an owner.',
+      both: 'The Power Platform Developer builds and tests recurring workflows. The working student follows up decisions and hands over open actions. Both are essential to cover this work.',
+      dec: 'Read each individual matching report and select one person for each posted job. Both names appear on Gerda’s dashboard. Confirm both hires there.',
+      imp: 'Compare engineering time spent chasing approvals, open actions after handover and hours released with the workshop baseline. Both hires cover the two responsibilities. The wider 15 FTE gap still needs measurement.',
+      none: 'This guided conversation covers workload, role responsibilities, matching reports and the dashboard decision. Choose one of those topics or ask a related question.'
+    }
+  };
+  function aiTopic(q) {
+    if (/approve.*hire|confirm|decide|decision|select|report|candidate|bestätig|freigeben|entscheid|matchingbericht|kandidat/i.test(q)) return 'dec';
+    if (/measur|impact|track|hours returned|wirkung|messen/i.test(q)) return 'imp';
+    if (/(both|student|specialist|roles?\b|own|coordination|automation|beide|rolle|aufgaben|werkstud|übernimmt)/i.test(q) && !/first|stretched|gap|zuerst|überlast|lücke/i.test(q)) return 'both';
+    if (/stretched|workload|team|gap|capacity|hire|workshop|148|15|handover|approval|meeting|leave|absen|delay|überlast|auslast|lücke|kapazit|übergabe|freigabe|abwesen|urlaub|besprech/i.test(q)) return 'reg';
+    return 'none';
+  }
+
+  function initAiPhone() {
+    var img = document.querySelector('main img[data-media-role="higherd-ai"]');
+    if (!img) return;
+    var frame = img.parentElement;
+    var phone = el('div', 'hd-ai');
+    phone.setAttribute('role', 'region');
+    phone.setAttribute('aria-label', 'Higherd AI');
+    var head = el('div', 'hd-ai__head');
+    head.appendChild(el('span', 'hd-ai__crumb', AI.crumb));
+    head.appendChild(el('strong', null, 'Higherd AI'));
+    var who = el('div', 'hd-ai__who');
+    var pic = el('img');
+    pic.src = '/assets/hd-gerda.webp'; pic.alt = ''; pic.width = 44; pic.height = 44;
+    var name = el('span');
+    name.appendChild(el('b', null, 'Gerda Maybach'));
+    name.appendChild(el('small', null, AI.role));
+    who.appendChild(pic); who.appendChild(name);
+    var title = el('div', 'hd-ai__title');
+    title.appendChild(el('h3', null, AI.title));
+    title.appendChild(el('p', null, AI.sub));
+    var status = el('div', 'hd-ai__status');
+    var statusText = el('span', 'hd-ai__statustext', AI.listen);
+    var wave = el('span', 'hd-ai__wave');
+    wave.setAttribute('aria-hidden', 'true');
+    for (var i = 0; i < 22; i++) {
+      var bar = el('i');
+      bar.style.setProperty('--h', (30 + ((i * 37) % 70)) + '%');
+      bar.style.animationDelay = (i * 60 % 700) + 'ms';
+      wave.appendChild(bar);
+    }
+    status.appendChild(statusText); status.appendChild(wave);
+    var log = el('div', 'hd-ai__log');
+    log.setAttribute('aria-live', 'polite');
+    log.tabIndex = 0;
+    var chips = el('div', 'hd-ai__chips');
+    var foot = el('div', 'hd-ai__foot');
+    var cont = el('button', 'hd-ai__btn hd-ai__btn--p hd-ai__cont', AI.cont);
+    cont.type = 'button';
+    var form = el('form', 'hd-ai__form');
+    form.hidden = true;
+    var input = el('input');
+    input.type = 'text'; input.placeholder = AI.ph; input.setAttribute('aria-label', AI.ph); input.maxLength = 200;
+    var send = el('button', 'hd-ai__send', '↑');
+    send.type = 'submit'; send.setAttribute('aria-label', AI.send);
+    form.appendChild(input); form.appendChild(send);
+    var demo = el('a', 'hd-ai__demo', AI.demo + ' ↗');
+    demo.href = UC_PAGES.UC07; demo.target = '_blank'; demo.rel = 'noopener';
+    foot.appendChild(cont); foot.appendChild(form); foot.appendChild(demo);
+    var note = el('div', 'hd-ai__note');
+    note.appendChild(el('span', 'media-truth', AI.note));
+    // iPhone-style device: bezel, Dynamic Island, status bar, home indicator
+    var device = el('div', 'hd-phone');
+    var screen = el('div', 'hd-phone__screen');
+    var island = el('span', 'hd-phone__island');
+    island.setAttribute('aria-hidden', 'true');
+    var bar = el('div', 'hd-phone__bar');
+    bar.setAttribute('aria-hidden', 'true');
+    bar.innerHTML = '<span>9:41<\/span><span class="hd-phone__icons">' +
+      '<svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><\/svg>' +
+      '<svg viewBox="0 0 16 12" width="16" height="12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.5 6.9a6.4 6.4 0 0 1 9 0l-1.4 1.4a4.4 4.4 0 0 0-6.2 0z"/><path d="M1.3 4.7a9.5 9.5 0 0 1 13.4 0l-1.4 1.4a7.5 7.5 0 0 0-10.6 0z"/><\/svg>' +
+      '<svg viewBox="0 0 27 13" width="27" height="13"><rect x=".5" y=".5" width="22" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.5" y="2.5" width="16" height="8" rx="2"/><path d="M24.5 4.5v4a2 2 0 0 0 0-4z" opacity=".45"/><\/svg><\/span>';
+    var home = el('div', 'hd-phone__home');
+    home.setAttribute('aria-hidden', 'true');
+    [bar, head, who, title, status, log, chips, foot, home].forEach(function (n) { phone.appendChild(n); });
+    screen.appendChild(island); screen.appendChild(phone);
+    device.appendChild(screen);
+    var wrap = el('div', 'hd-phone-wrap');
+    wrap.appendChild(device); wrap.appendChild(note);
+
+    var asked = {}, busy = false, timer;
+    function scrollLog() { log.scrollTop = log.scrollHeight; }
+    function bubble(kind, label, text) {
+      var b = el('div', 'hd-ai__msg hd-ai__msg--' + kind);
+      if (label) b.appendChild(el('span', 'hd-ai__who-l', label));
+      var p = el('p', null, text || '');
+      b.appendChild(p);
+      log.appendChild(b);
+      scrollLog();
+      return b;
+    }
+    function typeInto(p, text, done) {
+      if (reduced) { p.textContent = text; scrollLog(); done(); return; }
+      var words = text.split(' '), n = 0;
+      (function tick() {
+        n++;
+        p.textContent = words.slice(0, n).join(' ');
+        scrollLog();
+        if (n < words.length) timer = setTimeout(tick, 38);
+        else done();
+      })();
+    }
+    function think(fn) {
+      busy = true;
+      phone.classList.add('is-writing');
+      statusText.textContent = AI.writing;
+      renderChips();
+      var dots = bubble('ai hd-ai__msg--dots', null, '');
+      dots.querySelector('p').innerHTML = '<i><\/i><i><\/i><i><\/i>';
+      timer = setTimeout(function () {
+        dots.remove();
+        fn(function () {
+          busy = false;
+          phone.classList.remove('is-writing');
+          statusText.textContent = AI.ready;
+          renderChips();
+        });
+      }, reduced ? 0 : 650);
+    }
+    function ask(q, key) {
+      if (busy) return;
+      key = key || aiTopic(q);
+      bubble('q', AI.you, q);
+      if (key !== 'none') asked[key] = true;
+      think(function (done) {
+        var b = bubble('ai', 'Higherd AI', '');
+        typeInto(b.querySelector('p'), AI.a[key], done);
+      });
+    }
+    function showJobs() {
+      if (busy) return;
+      bubble('q', AI.you, AI.jobs);
+      think(function (done) {
+        var b = bubble('ai', 'Higherd AI', AI.jobsIntro);
+        AI.roles.forEach(function (r) {
+          var c = el('div', 'hd-ai__role');
+          var h = el('div', 'hd-ai__role-h');
+          h.appendChild(el('b', null, r[0]));
+          h.appendChild(el('small', null, r[1]));
+          c.appendChild(h);
+          var ul = el('ul');
+          r[2].forEach(function (t) { ul.appendChild(el('li', null, t)); });
+          c.appendChild(ul);
+          b.appendChild(c);
+        });
+        scrollLog();
+        done();
+      });
+    }
+    function showLock() {
+      if (busy) return;
+      bubble('q', AI.you, AI.full);
+      think(function (done) {
+        var b = bubble('ai hd-ai__msg--lock', '🔒 Higherd AI', AI.lock);
+        var a = el('a', 'hd-ai__btn hd-ai__btn--p', AI.book + ' →');
+        a.href = AI.contact;
+        b.appendChild(a);
+        scrollLog();
+        done();
+      });
+    }
+    function chip(label, fn, cls) {
+      var b = el('button', 'hd-ai__btn' + (cls ? ' ' + cls : ''), label);
+      b.type = 'button';
+      b.disabled = busy;
+      b.addEventListener('click', fn);
+      chips.appendChild(b);
+    }
+    function renderChips() {
+      chips.textContent = '';
+      var next = AI.qs.filter(function (q) { return !asked[q[0]]; })[0];
+      if (next) chip(next[1], function () { ask(next[1], next[0]); }, 'hd-ai__btn--p');
+      else chip(AI.again, reset, 'hd-ai__btn--p');
+      chip('🔒 ' + AI.full, showLock);
+      chip(AI.jobs, showJobs);
+    }
+    function reset() {
+      clearTimeout(timer);
+      busy = false; asked = {};
+      phone.classList.remove('is-writing');
+      log.textContent = '';
+      statusText.textContent = AI.listen;
+      ask(AI.qs[0][1], 'reg');
+    }
+    cont.addEventListener('click', function () {
+      cont.hidden = true; form.hidden = false; input.focus();
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = input.value.trim();
+      if (!q || busy) return;
+      input.value = '';
+      ask(q);
+    });
+
+    frame.parentNode.replaceChild(wrap, frame);
+    // first answer appears as the phone scrolls into view
+    asked.reg = true;
+    bubble('q', AI.you, AI.qs[0][1]);
+    var first = bubble('ai', 'Higherd AI', reduced ? AI.a.reg : '');
+    renderChips();
+    if (!reduced && 'IntersectionObserver' in window) {
+      busy = true; renderChips();
+      var io = new IntersectionObserver(function (es) {
+        if (!es[0].isIntersecting) return;
+        io.disconnect();
+        phone.classList.add('is-writing');
+        statusText.textContent = AI.writing;
+        typeInto(first.querySelector('p'), AI.a.reg, function () {
+          busy = false; phone.classList.remove('is-writing'); statusText.textContent = AI.ready; renderChips();
+        });
+      }, { threshold: .4 });
+      io.observe(phone);
+    } else first.querySelector('p').textContent = AI.a.reg;
+  }
+
+  function start() {
+    document.documentElement.classList.add('hd-js');
+    initAiPhone();
+    if (reduced) document.documentElement.classList.add('hd-reduced');
+    initUcLinks();
+    Array.prototype.forEach.call(document.querySelectorAll('.r4-gallery-section'), initFlow);
+    initProgress();
+    initHotspots();
+    var panels = document.querySelectorAll('[data-roi-model]');
+    // the R4 script sets up the calculator first; wait for it
+    var tries = 0;
+    (function wait() {
+      var ready = Array.prototype.every.call(panels, function (p) { return p.dataset.roiInitialized === 'true'; });
+      if (ready || tries++ > 40) Array.prototype.forEach.call(panels, initRoi);
+      else setTimeout(wait, 50);
+    })();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
 </script></body></html>
