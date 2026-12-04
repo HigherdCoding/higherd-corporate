@@ -213,7 +213,37 @@ h1{font-size:32px;margin:0 0 8px}p{color:#475569;margin:0 0 24px}a{display:inlin
         '' if all(legal_ok.values()) else '; legal pages held back: ' + ', '.join(k for k, v in legal_ok.items() if not v)))
 
 
+# ---------------------------------------------------------------- export under a sub-address
+def export(dst, base):
+    """Copies the built site into dst for serving under base (e.g. /site on hi-gherd.com):
+    every root-relative link (/, /en/, /assets/…) gets the base in front. The domain file,
+    404 page, sitemap and robots stay with www.higherd.de."""
+    base = '/' + base.strip('/')
+    tops = sorted((n for n in os.listdir(OUT) if n not in ('CNAME', '.nojekyll', '404.html', 'sitemap.xml', 'robots.txt')),
+                  key=len, reverse=True)
+    # a known top-level folder after a quote, or a bare "/" as a link target (not split('/') in scripts)
+    root_ref = re.compile(r'''(["'(]|url=)/(?=(?:%s)(?:[/"'?#)]|$))|(href=["']|url=)/(?=["'])''' % '|'.join(map(re.escape, tops)))
+    shutil.rmtree(dst, ignore_errors=True)
+    n = 0
+    for name in tops:
+        src = os.path.join(OUT, name)
+        if os.path.isdir(src):
+            shutil.copytree(src, os.path.join(dst, name))
+        else:
+            os.makedirs(dst, exist_ok=True)
+            shutil.copy(src, os.path.join(dst, name))
+    for folder, _, files in os.walk(dst):
+        for f in files:
+            if f.endswith('.html'):
+                p = os.path.join(folder, f)
+                write(p, root_ref.sub(lambda m: (m.group(1) or m.group(2)) + base + '/', read(p)))
+                n += 1
+    print('exported %d pages to %s under %s/' % (n, dst, base))
+
+
 if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == '--import':
         import_bundle(os.path.abspath(sys.argv[2]))
     build()
+    if len(sys.argv) == 5 and sys.argv[1] == '--export':
+        export(os.path.abspath(sys.argv[2]), sys.argv[4] if sys.argv[3] == '--base' else '/site')
