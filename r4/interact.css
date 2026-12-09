@@ -211,3 +211,8 @@
 .hd-phone__home::before{content:"";width:128px;height:5px;border-radius:3px;background:#0f172a}
 .hd-phone-wrap>.hd-ai__note{border:0;padding:14px 0 0;display:flex;justify-content:center}
 @media (max-width:640px){.hd-phone{padding:8px;border-radius:48px}.hd-phone__screen{border-radius:40px}.hd-phone__bar{padding:4px 24px 0 28px}}
+
+/* Dropi sits above the floating progress strip where the strip reaches the right edge */
+@media (max-width: 900px) {
+  body:has(.hd-progress.is-visible) .dropi { bottom: 78px; }
+}

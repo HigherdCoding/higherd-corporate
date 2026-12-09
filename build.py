@@ -122,6 +122,34 @@ def build():
     refine += '\n' + read(os.path.join(R4, 'interact.css'))
     interact = read(os.path.join(R4, 'interact.js'))  # workflow rail, hotspots, ROI sliders
 
+    # Dropi, the Higherd customer assistant (same files as job-export.com): one tip per page,
+    # the ways on this site first, other Higherd sites only as the fallback
+    refine += '\n' + read(os.path.join(R4, 'dropi', 'dropi.css'))
+    dropi_js = read(os.path.join(R4, 'dropi', 'dropi.js'))
+    dropi_cfg = json.loads(read(os.path.join(R4, 'dropi', 'dropi.json')))
+    shutil.copy(os.path.join(R4, 'dropi', 'dropi.webp'), os.path.join(OUT, 'assets', 'dropi.webp'))
+
+    def dropi(slug, lang):
+        d, e = dropi_cfg[lang], html.escape
+        tip = d['tips'].get(slug, d['default_tip'])
+        img = '<img src="/assets/dropi.webp" alt="" width="%d" height="%d">'
+        routes = ''.join('<li><a href="%s" data-dropi-route="%s">%s</a></li>' % (url(r['slug'], lang), r['slug'], e(r['label']))
+                         for r in d['routes'] if r['slug'] in published)
+        other = ''.join('<li><a href="%s" target="_blank" rel="noopener" data-dropi-route="%s">%s</a></li>'
+                        % (e(o['href']), e(o['href']), e(o['label'])) for o in d['elsewhere'] if o.get('live'))
+        more = '<p class="dropi__more">%s</p><ul class="dropi__else">%s</ul>' % (e(d['more']), other) if other else ''
+        return ('<div class="dropi" data-dropi data-page="%s" hidden>'
+                '<div class="dropi__panel" id="dropi-panel" role="dialog" aria-labelledby="dropi-title" hidden>'
+                '<button class="dropi__x" type="button" data-dropi-close aria-label="%s">×</button>'
+                '<div class="dropi__head">%s<p class="dropi__title" id="dropi-title">%s</p></div>'
+                '<p class="dropi__text">%s</p><ul class="dropi__routes">%s</ul>%s</div>'
+                '<div class="dropi__bubble" role="status" hidden>'
+                '<button class="dropi__tip" type="button" data-dropi-open>%s<strong>%s →</strong></button>'
+                '<button class="dropi__x" type="button" data-dropi-quiet aria-label="%s">×</button></div>'
+                '<button class="dropi__btn" type="button" aria-controls="dropi-panel" aria-expanded="false" aria-label="%s">%s</button>'
+                '</div>') % (slug, e(d['close']), img % (38, 48), e(d['hello']), e(tip), routes, more,
+                             e(tip), e(d['show']), e(d['quiet']), e(d['open']), img % (64, 81))
+
     def roi_model(lang):
         """The full ROI calculator block from the Workforce & Matching Performance page."""
         s = read(os.path.join(R4, 'pages', lang, 'workforce-matching-performance.html'))
@@ -151,6 +179,7 @@ def build():
                 if not n:
                     print('warning: ROI teaser not found on business-impact', lang)
             s = s.replace('</body>', '<script>%s</script></body>' % interact.replace('</', '<\\/'), 1)
+            s = s.replace('</body>', '%s<script>%s</script></body>' % (dropi(p['slug'], lang), dropi_js.replace('</', '<\\/')), 1)
 
             s = asset_ref.sub(lambda m: '/assets/' + assets[m.group(1)], s)
             s = lang_link.sub(lambda m: url(m.group(2), m.group(1)), s)

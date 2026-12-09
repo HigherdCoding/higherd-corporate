@@ -1,0 +1,107 @@
+{
+  "_note": "Dropi, the Higherd customer assistant. dropi.js / dropi.css / dropi.webp are the same files as in the Job Export site (src/static); keep them in sync. Set live: true on an 'elsewhere' link once that site is public.",
+  "DE": {
+    "open": "Dropi öffnen – Wegweiser",
+    "close": "Schließen",
+    "quiet": "Hinweis ausblenden",
+    "hello": "Hallo, ich bin Dropi.",
+    "show": "Zeig mir den Weg",
+    "default_tip": "Wonach suchen Sie? Ich zeige Ihnen den kürzesten Weg.",
+    "tips": {
+      "home": "Sie suchen etwas Bestimmtes? Ich zeige Ihnen den kürzesten Weg.",
+      "solutions": "Welche Lösung passt zu Ihrem Projekt? Ich bringe Sie zum passenden Bereich.",
+      "higherd-way": "So arbeitet Higherd – und wo Sie direkt einsteigen können.",
+      "engineering-recruiting": "Sie suchen Ingenieure oder Techniker? Sprechen Sie direkt mit uns.",
+      "talent-matching": "Sie wollen Matching für Ihre offenen Rollen? Fragen Sie ein Gespräch an.",
+      "our-work": "Echte Projekte, echte Ergebnisse – oder direkt zum Gespräch.",
+      "business-impact": "Rechnen Sie Ihren Nutzen selbst aus – oder sprechen Sie mit uns.",
+      "contact": "Ein paar Angaben genügen, wir melden uns."
+    },
+    "routes": [
+      {
+        "label": "Gespräch anfragen",
+        "slug": "contact"
+      },
+      {
+        "label": "Lösungen im Überblick",
+        "slug": "solutions"
+      },
+      {
+        "label": "Ingenieure & Fachkräfte finden",
+        "slug": "engineering-recruiting"
+      },
+      {
+        "label": "Projekte digital steuern",
+        "slug": "project-management"
+      },
+      {
+        "label": "Unsere Arbeit",
+        "slug": "our-work"
+      },
+      {
+        "label": "Nutzen berechnen",
+        "slug": "business-impact"
+      }
+    ],
+    "more": "Nicht dabei? Die anderen Higherd-Bereiche:",
+    "elsewhere": [
+      {
+        "label": "Fachkräftevermittlung – job-export.com",
+        "href": "https://www.job-export.com/de/",
+        "live": false
+      }
+    ]
+  },
+  "EN": {
+    "open": "Open Dropi – guide",
+    "close": "Close",
+    "quiet": "Hide tip",
+    "hello": "Hi, I'm Dropi.",
+    "show": "Show me the way",
+    "default_tip": "What are you looking for? I'll show you the shortest way.",
+    "tips": {
+      "home": "Looking for something specific? I'll show you the shortest way.",
+      "solutions": "Which solution fits your project? I'll take you to the right section.",
+      "higherd-way": "How Higherd works – and where you can start right away.",
+      "engineering-recruiting": "Looking for engineers or technicians? Talk to us directly.",
+      "talent-matching": "Want matching for your open roles? Request a call.",
+      "our-work": "Real projects, real results – or go straight to a call.",
+      "business-impact": "Work out your benefit yourself – or talk to us.",
+      "contact": "A few details are enough, we'll get back to you."
+    },
+    "routes": [
+      {
+        "label": "Request a call",
+        "slug": "contact"
+      },
+      {
+        "label": "Solutions overview",
+        "slug": "solutions"
+      },
+      {
+        "label": "Find engineers & specialists",
+        "slug": "engineering-recruiting"
+      },
+      {
+        "label": "Run projects digitally",
+        "slug": "project-management"
+      },
+      {
+        "label": "Our work",
+        "slug": "our-work"
+      },
+      {
+        "label": "Calculate the benefit",
+        "slug": "business-impact"
+      }
+    ],
+    "more": "Not here? The other Higherd sites:",
+    "elsewhere": [
+      {
+        "label": "Specialist placement – job-export.com",
+        "href": "https://www.job-export.com/en/",
+        "live": false
+      }
+    ]
+  }
+}
