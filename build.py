@@ -86,6 +86,41 @@ def import_bundle(bundle):
 
 
 # ---------------------------------------------------------------- build
+# ---------------------------------------------------------------- Higherd sites menu
+# The same menu as on hi-gherd.com and job-export.com: the three sites plus Log in and Book a demo.
+SITES = {
+    'DE': dict(label='Higherd Websites', workforce='Workforce Software', wf='https://hi-gherd.com/site/', projects='Projekte',
+               here='Sie sind hier', people='Menschen und Jobs', soon='öffnet bald', login='Anmelden', demo='Demo buchen'),
+    'EN': dict(label='Higherd sites', workforce='Workforce software', wf='https://hi-gherd.com/site/en/', projects='Projects',
+               here='You are here', people='People and jobs', soon='opens soon', login='Log in', demo='Book a demo'),
+}
+CHEV = ('<svg class="hg-menu__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>')
+
+
+def sites_menu(s, lang, home):
+    t = SITES[lang]
+    acts = ('<div class="hg-menu__acts"><a href="%slogin/">%s</a><a class="hg-menu__demo" href="%sdemo/">%s</a></div>'
+            % (t['wf'], t['login'], t['wf'], t['demo']))
+    panel = ('<div class="hg-menu__panel"><ul class="hg-menu__list">'
+             '<li><a class="hg-menu__item" href="%s"><b>%s</b><small>hi-gherd.com</small></a></li>'
+             '<li><a class="hg-menu__item" href="%s" aria-current="true"><b>%s</b><small>higherd.de · %s</small></a></li>'
+             '<li><span class="hg-menu__item hg-menu__item--soon"><b>%s</b><small>job-export.com · %s</small></span></li></ul>%s</div>'
+             % (t['wf'], t['workforce'], home, t['projects'], t['here'], t['people'], t['soon'], acts))
+    right = '<div class="hidden items-center gap-1 lg:flex">'
+    if s.count(right) != 1:
+        print('warning: header right side not found', lang)
+        return s
+    s = s.replace(right, right + '<details class="hg-menu hg-menu--site hg-menu--right"><summary>%s%s</summary>%s</details>'
+                  % (t['label'], CHEV, panel), 1)
+    mob = ('<div class="hg-mob"><p>%s</p><a href="%s">%s · hi-gherd.com</a><span>%s · job-export.com (%s)</span>%s</div>'
+           % (t['label'], t['wf'], t['workforce'], t['people'], t['soon'], acts))
+    s, n = re.subn(r'(<nav id="mobile-navigation"[^>]*>.*?)(</nav>)', lambda m: m.group(1) + mob + m.group(2), s, count=1, flags=re.S)
+    if not n:
+        print('warning: mobile navigation not found', lang)
+    return s
+
+
 def build():
     site = json.loads(read(os.path.join(ROOT, 'site.json')))
     sitemap = json.loads(read(os.path.join(R4, 'sitemap.json')))
@@ -120,6 +155,8 @@ def build():
 
     refine = read(os.path.join(R4, 'refine.css'))  # visual polish on top of the R4 styles
     refine += '\n' + read(os.path.join(R4, 'interact.css'))
+    refine += '\n' + read(os.path.join(R4, 'sites-menu', 'menu.css'))
+    menu_js = read(os.path.join(R4, 'sites-menu', 'menu.js'))
     interact = read(os.path.join(R4, 'interact.js'))  # workflow rail, hotspots, ROI sliders
 
     # Dropi, the Higherd customer assistant (same files as job-export.com): one tip per page,
@@ -180,6 +217,8 @@ def build():
                     print('warning: ROI teaser not found on business-impact', lang)
             s = s.replace('</body>', '<script>%s</script></body>' % interact.replace('</', '<\\/'), 1)
             s = s.replace('</body>', '%s<script>%s</script></body>' % (dropi(p['slug'], lang), dropi_js.replace('</', '<\\/')), 1)
+            s = sites_menu(s, lang, url('home', lang))
+            s = s.replace('</body>', '<script>%s</script></body>' % menu_js.replace('</', '<\\/'), 1)
 
             s = asset_ref.sub(lambda m: '/assets/' + assets[m.group(1)], s)
             s = lang_link.sub(lambda m: url(m.group(2), m.group(1)), s)

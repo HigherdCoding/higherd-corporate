@@ -1,0 +1,43 @@
+/* Higherd sites menu: the same menu on hi-gherd.com, higherd.de and job-export.com. */
+.hg-menu{position:relative;font-family:inherit}
+.hg-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;border-radius:8px}
+.hg-menu>summary::-webkit-details-marker{display:none}
+.hg-menu>summary .hg-menu__chev{width:16px;height:16px;transition:transform .18s ease}
+.hg-menu[open]>summary .hg-menu__chev{transform:rotate(180deg)}
+.hg-menu__panel{position:absolute;z-index:50;top:calc(100% + 10px);left:0;width:min(320px,calc(100vw - 32px));padding:10px;background:#fff;color:#0f172a;border:1px solid #e2e8f0;border-radius:16px;box-shadow:0 18px 40px rgba(26,5,51,.22)}
+.hg-menu--right .hg-menu__panel{left:auto;right:0}
+.hg-menu__list{list-style:none;margin:0;padding:0}
+.hg-menu__item{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;color:inherit;line-height:1.35}
+a.hg-menu__item:hover{background:#f5f3ff}
+.hg-menu__item b{display:block;font-size:15px;font-weight:600}
+.hg-menu__item small{display:block;font-size:13px;color:#475569}
+.hg-menu__item--soon b{color:#475569}
+.hg-menu__acts{display:flex;gap:8px;margin-top:8px;padding:10px 2px 2px;border-top:1px solid #e2e8f0}
+.hg-menu__acts a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid #cbd5e1;font-size:14px;font-weight:600;text-decoration:none;color:#0f172a}
+.hg-menu__acts a:hover{background:#f8fafc}
+.hg-menu__acts a.hg-menu__demo{background:#4f46e5;border-color:#4f46e5;color:#fff}
+.hg-menu__acts a.hg-menu__demo:hover{background:#4338ca}
+.hg-menu a:focus-visible,.hg-menu summary:focus-visible{outline:3px solid #4f46e5;outline-offset:2px;box-shadow:none}
+/* header */
+.hg-menu--site>summary{padding:8px 12px;font-size:14px;font-weight:500;color:#475569;white-space:nowrap}
+.hg-menu--site>summary:hover{background:#f1f5f9;color:#0f172a}
+/* menu on phones */
+#mobile-navigation .hg-mob{margin:10px 0 0;padding-top:12px;border-top:1px solid #e2e8f0}
+#mobile-navigation .hg-mob p{margin:0 0 4px;font-size:13px;font-weight:600;color:#64748b}
+#mobile-navigation .hg-mob span{display:block;padding:10px 0;color:#64748b}
+#mobile-navigation .hg-mob .hg-menu__acts{border-top:0;padding:8px 0 0}
+#mobile-navigation .hg-mob .hg-menu__acts a{display:flex;padding:0 12px}
+#mobile-navigation .hg-mob .hg-menu__acts a.hg-menu__demo{color:#fff}
+#mobile-navigation{max-height:calc(100vh - 64px);overflow-y:auto}
+/* header between tablet and desktop: keep every entry on one line */
+header>div>a[aria-label^="Higherd"]{flex-shrink:0}
+header nav.flex>a{white-space:nowrap}
+@media (min-width:1024px) and (max-width:1239px){
+  header>div.mx-auto{gap:8px}
+  header nav.flex{gap:0}
+  header nav.flex>a{padding-left:8px;padding-right:8px;font-size:15px}
+  .hg-menu--site>summary,header .lg\:flex>a.text-slate-600{padding-left:7px;padding-right:7px}
+}
+.hg-menu__item[aria-current]{background:#f8fafc}
+/* the main button keeps one line next to the sites menu */
+header .lg\:flex>a.bg-primary{white-space:nowrap}
