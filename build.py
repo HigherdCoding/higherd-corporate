@@ -89,9 +89,9 @@ def import_bundle(bundle):
 # ---------------------------------------------------------------- Higherd sites menu
 # The same menu as on hi-gherd.com and job-export.com: the three sites plus Log in and Book a demo.
 SITES = {
-    'DE': dict(label='Higherd Websites', workforce='Workforce Software', wf='https://hi-gherd.com/site/', projects='Projekte',
+    'DE': dict(label='Higherd Websites', workforce='Workforce Software', wf='https://hi-gherd.com/de/', projects='Projekte',
                here='Sie sind hier', people='Menschen und Jobs', soon='öffnet bald', login='Anmelden', demo='Demo buchen'),
-    'EN': dict(label='Higherd sites', workforce='Workforce software', wf='https://hi-gherd.com/site/en/', projects='Projects',
+    'EN': dict(label='Higherd sites', workforce='Workforce software', wf='https://hi-gherd.com/', projects='Projects',
                here='You are here', people='People and jobs', soon='opens soon', login='Log in', demo='Book a demo'),
 }
 CHEV = ('<svg class="hg-menu__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
@@ -157,6 +157,27 @@ def build():
     refine += '\n' + read(os.path.join(R4, 'interact.css'))
     refine += '\n' + read(os.path.join(R4, 'sites-menu', 'menu.css'))
     menu_js = read(os.path.join(R4, 'sites-menu', 'menu.js'))
+    # home: film strip of use cases + "explore use cases / book a call" after "Higherd in Aktion";
+    # film.js also adds the small film strip on the footer social icon of every page
+    demos_dir = os.path.join(R4, 'home-demos')
+    refine += '\n' + read(os.path.join(demos_dir, 'home-demos.css'))
+    sys.path.insert(0, os.path.join(R4, 'try-own'))
+    sys.path.insert(0, R4)
+    from PIL import Image
+    import photo_rights  # concept pictures in place of photos without a documented right of use
+    import tryown  # "Try your own", the carousel cards and the quiet links (shared with hi-gherd.com)
+    refine += '\n' + tryown.css()
+    case_page = {i: c['slug'] for i, c in tryown.CASES.items() if c['biz'] == 'pi'}  # this site shows Project Intelligence only
+    job_export = os.environ.get('HG_JOB_EXPORT') or site.get('jobExport')  # employer request page; None = "opens soon"
+    film_js = read(os.path.join(demos_dir, 'film.js'))
+
+    def film_frames(lang):
+        return tryown.frames('pi', lang, lambda i: url(case_page[i], lang), '/assets/video/')
+
+    os.makedirs(os.path.join(OUT, 'assets', 'video'), exist_ok=True)
+    for f in os.listdir(demos_dir):
+        if f.endswith(('.mp4', '.webp')):
+            shutil.copy(os.path.join(demos_dir, f), os.path.join(OUT, 'assets', 'video', f))
     interact = read(os.path.join(R4, 'interact.js'))  # workflow rail, hotspots, ROI sliders
 
     # Dropi, the Higherd customer assistant (same files as job-export.com): one tip per page,
@@ -202,6 +223,18 @@ def build():
         for p in pages:
             s = read(os.path.join(R4, 'pages', lang, p['slug'] + '.html'))
             s = re.sub(r'<!--.*?-->\s*', '', s, flags=re.S)  # capture comments (e.g. hosting notes)
+            s = photo_rights.clear(s, p['slug'], lang, lambda f: Image.open(os.path.join(OUT, 'assets', assets[f])).size)
+            # project pages stay with projects: links whose label does not say that they lead to workforce pages
+            if p['slug'] in ('project-intelligence', 'project-management'):
+                head, main = s.split('<main', 1)
+                for old, new, label in (('ai-complex-projects.html', 'signature-plan-process.html', 'Higherd AI'),
+                                        ('strategic-personal-planning.html', 'signature-plan-process.html', '02'),
+                                        ('workforce-matching-performance.html', 'project-workflow-performance.html', '03'),
+                                        ('workforce-matching-performance.html#outcome', 'project-workflow-performance.html#outcome', 'Assess the impact|Wirkung prüfen')):
+                    main = re.sub(r'(<a\b[^>]*href=")%s("[^>]*>\s*(?:<[^>]+>\s*)*(?:%s))' % (re.escape(old), label), lambda m: m.group(1) + new + m.group(2), main)
+                s = head + '<main' + main
+            # main button of this site (brief of 17 Dec 2026)
+            s = re.sub(r'(<a\b[^>]*href="contact\.html"[^>]*>\s*)(?:Get Started|Gespräch anfragen)(?=\s*<)', lambda m: m.group(1) + ('Discuss Your Project' if lang == 'EN' else 'Projekt besprechen'), s)
 
             # unpublished legal pages: drop their links rather than link to a placeholder
             s = legal_links.sub(lambda m: '' if not legal_ok[m.group(1)] else m.group(0), s)
@@ -215,7 +248,49 @@ def build():
                                lambda m: '<div class="hd-roi-host">' + roi_model(lang) + '</div>', s, count=1, flags=re.S)
                 if not n:
                     print('warning: ROI teaser not found on business-impact', lang)
+            if p['slug'] == 'home':
+                i = s.find('id="product-preview"')
+                end = -1
+                if i >= 0:  # insert after the closing tag of the product-preview section
+                    start, depth = s.rindex('<section', 0, i), 0
+                    for m in re.finditer(r'<(/?)section\b[^>]*>', s[start:]):
+                        depth += -1 if m.group(1) else 1
+                        if depth == 0:
+                            end = start + m.end()
+                            break
+                if end < 0:
+                    print('warning: product-preview not found on home', lang)
+                else:
+                    s = s[:end] + read(os.path.join(demos_dir, lang + '.html')).replace('{{frames}}', film_frames(lang)) + s[end:]
+                # hero: the UC05 demo video instead of the rail photo (muted loop, no player bar; click or Enter/Space pauses)
+                label = {'DE': ('Demo: Gleiche Pläne. Andere Anforderungen.', 'Illustratives Demo · Beispieldaten'),
+                         'EN': ('Demo: Same plans. Different requirements.', 'Illustrative demo · sample data')}[lang]
+                hero_video = ('<video class="hd-hero-video" autoplay muted loop playsinline disablepictureinpicture preload="metadata" '
+                              'tabindex="0" onclick="this.paused?this.play():this.pause()" '
+                              'onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();this.click()}" '
+                              'poster="/assets/video/uc05-poster.webp" aria-label="%s" data-media-role="hero">'
+                              '<source src="/assets/video/uc05-demo.mp4" type="video/mp4"></video>'
+                              '<div class="r4-inline-caption"><span class="media-truth">%s</span></div>') % label
+                s, n = re.subn(r'<img\b[^>]*data-media-role="hero"[^>]*>\s*<div class="r4-inline-caption">.*?</div>',
+                               lambda m: hero_video, s, count=1, flags=re.S)
+                if not n:
+                    print('warning: hero image not found on home', lang)
+                s = s.replace('<section class="relative overflow-hidden bg-[#f5f5f7]" data-site-section="1">',
+                              '<section class="relative overflow-hidden hd-hero" data-site-section="1">', 1)
+                if 'hd-hero"' not in s:
+                    print('warning: hero section not found on home', lang)
             s = s.replace('</body>', '<script>%s</script></body>' % interact.replace('</', '<\\/'), 1)
+            n = 0 if lang == 'EN' else 1
+            reel = json.dumps([{'id': c['media'], 'href': url(c['slug'], lang), 'title': html.escape(c['title'][n])}
+                               for c in tryown.CASES.values() if c['biz'] == 'pi'], ensure_ascii=False)
+            for cid, slug in case_page.items():
+                if slug == p['slug']:
+                    # an enquiry from a PI case stays a PI enquiry
+                    s = s.replace('contact.html?interest=project-management', 'contact.html?interest=project-intelligence')
+                    s = tryown.insert(s, cid, lang, 'higherd.de', url('contact', lang), site.get('scenarioFlow'))
+            s = s.replace('<footer', tryown.elsewhere('pi', lang, job_export) + '<footer', 1)
+            s = s.replace('</body>', '<script>%s</script></body>' % tryown.js('pi', lang), 1)
+            s = s.replace('</body>', '<script>%s</script></body>' % film_js.replace('/*CASES*/[]', reel).replace('</', '<\\/'), 1)
             s = s.replace('</body>', '%s<script>%s</script></body>' % (dropi(p['slug'], lang), dropi_js.replace('</', '<\\/')), 1)
             s = sites_menu(s, lang, url('home', lang))
             s = s.replace('</body>', '<script>%s</script></body>' % menu_js.replace('</', '<\\/'), 1)
@@ -242,6 +317,8 @@ def build():
                    '<style id="higherd-refine">' + refine.replace('{', '{{').replace('}', '}}') + '</style>').format(
                 o=origin, me=url(p['slug'], lang), de=url(p['slug'], 'DE'), en=url(p['slug'], 'EN'))
             s = s.replace('</head>', seo + '</head>', 1)
+            root = url('home', lang)
+            s = s.replace('</head>', tryown.jsonld(origin, root, url(p['slug'], lang)[len(root):], lang, s) + '</head>', 1)
 
             leftover = re.findall(r'(?<![\w/.:-])[a-z-]+\.html', re.sub(r'<script\b.*?</script>', '', s, flags=re.S))
             if leftover:
@@ -276,6 +353,10 @@ h1{font-size:32px;margin:0 0 8px}p{color:#475569;margin:0 0 24px}a{display:inlin
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
         write(os.path.join(OUT, 'robots.txt'), 'User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % origin)
 
+    for f, _ in photo_rights.SWAP.values():  # kept in the git history until cleared
+        p = os.path.join(OUT, 'assets', assets[f])
+        if os.path.exists(p):
+            os.remove(p)
     print('built %d pages x 2 languages, %d redirects%s' % (
         len(pages), len(aliases) * 2,
         '' if all(legal_ok.values()) else '; legal pages held back: ' + ', '.join(k for k, v in legal_ok.items() if not v)))

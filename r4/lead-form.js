@@ -98,6 +98,7 @@
       done.tabIndex = -1;
       done.className = 'mt-6 rounded-2xl border border-slate-200 bg-white p-6';
       done.innerHTML = '<p class="text-lg font-semibold text-slate-900"></p><p class="mt-2 text-sm text-slate-600"></p>';
+      form.dispatchEvent(new Event('hg:sent')); // confirmed by the lead flow, counted in try-own/tryown.js
       done.children[0].textContent = T.doneTitle;
       done.children[1].textContent = T.done;
       form.hidden = true;

@@ -124,3 +124,8 @@ main div.aspect-4\/3>img[src*="7639042845c2f137"]{height:560px!important;width:a
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}
   .r4-story-card:hover,.r4-hub-link:hover,.r4-loop-nav a:hover,main a.bg-primary:hover,.r4-action:hover,form [type=submit]:hover{transform:none}
 }
+
+/* small laptops: room for the longer main button in the header */
+@media (min-width:1024px) and (max-width:1199px){
+  header nav a,header nav button,header>div a,header>div button{padding-left:.5rem;padding-right:.5rem;font-size:.8125rem;white-space:nowrap}
+}
